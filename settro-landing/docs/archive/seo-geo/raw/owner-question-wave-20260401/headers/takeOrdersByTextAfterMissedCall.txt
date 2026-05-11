@@ -1,0 +1,19 @@
+URL: https://settro.net/take-orders-by-text-after-a-missed-call
+Status: 200
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+cf-ray: 9e5979b01c922e74-EWR
+connection: keep-alive
+content-encoding: br
+content-type: text/html; charset=utf-8
+date: Wed, 01 Apr 2026 17:57:17 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xSC2ETDXtC3rAj56htk57HLa%2Bfmg4Gtl%2FH7HJ6NfOdMCrKqeoY3iOk4jprtKPAA17LduixNEG4BWNiAKyKIONaUhDKmCGqd%2BsF9vh4cOJUp%2BcZuxp8JHildvRh0L"}]}
+server: cloudflare
+transfer-encoding: chunked
+x-cache: MISS
+x-cache-hits: 0
+x-railway-cdn-edge: fastly/cache-lga21992-LGA
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: wCqF6ImhSJitiiZ5O8poTA
+x-served-by: cache-lga21992-LGA

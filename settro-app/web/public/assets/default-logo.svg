@@ -1,0 +1,8 @@
+<svg width="640" height="220" viewBox="0 0 640 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="220" rx="20" fill="#111827"/>
+  <circle cx="96" cy="110" r="44" fill="#F59E0B"/>
+  <path d="M80 106h32v8H80z" fill="#111827"/>
+  <path d="M92 94h8v32h-8z" fill="#111827"/>
+  <text x="165" y="102" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="44" font-weight="700">Settro</text>
+  <text x="165" y="142" fill="#D1D5DB" font-family="Arial, sans-serif" font-size="20">A2P Website</text>
+</svg>

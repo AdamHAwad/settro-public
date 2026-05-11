@@ -1,0 +1,128 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test-results/
+
+# Temporary files
+tmp/
+temp/
+agent/__pycache__/
+payment_private.pem
+payment_public.pem
+
+# AI tool configs
+.agent/
+.agents/
+.cline/
+.codebuddy/
+.codex/
+!.codex/
+!.codex/scripts/
+!.codex/scripts/settro_runtime.sh
+!.codex/skills/
+!.codex/skills/commit/
+!.codex/skills/commit/SKILL.md
+!.codex/skills/pull/
+!.codex/skills/pull/SKILL.md
+!.codex/skills/push/
+!.codex/skills/push/SKILL.md
+!.codex/skills/land/
+!.codex/skills/land/SKILL.md
+!.codex/skills/land/land_watch.py
+!.codex/skills/linear/
+!.codex/skills/linear/SKILL.md
+!.codex/skills/playwright-interactive/
+!.codex/skills/playwright-interactive/SKILL.md
+.codex/runtime/
+.codex/**/.DS_Store
+.commandcode/
+.continue/
+.crush/
+.cursor/
+.factory/
+.gemini/
+.goose/
+.kilocode/
+.kiro/
+.mcpjam/
+.mux/
+.neovate/
+.opencode/
+.openhands/
+.pi/
+.qoder/
+.qwen/
+.roo/
+.trae/
+.windsurf/
+.zencoder/
+.venv/
+
+# Credentials (NEVER commit)
+CREDENTIALS_FOR_WEBSITES*.md
+*credentials*.md
+
+# Development artifacts
+*.tsbuildinfo
+.playwright-cli/
+HARs/
+*.har
+baseline_*.png
+test_*.png
+create-user.cjs
+list-users.cjs
+update-user.cjs
+opencode.jsonc.json
+remote_public_schema.sql
+supabase/.temp/
+video/
+dashboard/
+!web/src/lib/dashboard/
+!web/src/lib/dashboard/*.ts
+!web/src/app/dashboard/
+!web/src/app/dashboard/*.tsx
+!web/src/app/(dashboard)/dashboard/
+!web/src/app/(dashboard)/dashboard/DashboardPage.tsx
+skills/
+order.toasttab.com-*/
+ToastTab Delivery Webpages/
+Client Example Website*/
+playwright-report/
+ngrok.yml

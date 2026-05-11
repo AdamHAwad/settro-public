@@ -1,0 +1,7 @@
+my_domain: settro.net
+competitor_domain: sauceapp.com
+location: 2840
+
+No keyword gaps found
+
+Tip: Focus on keywords with high volume and low difficulty where competitor ranks in top 10

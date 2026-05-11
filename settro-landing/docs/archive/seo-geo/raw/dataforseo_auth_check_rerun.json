@@ -1,0 +1,11 @@
+=== auth_check ===
+{
+    "version": "0.1.20260209",
+    "status_code": 40400,
+    "status_message": "Not Found.",
+    "time": "0 sec.",
+    "cost": 0,
+    "tasks_count": 0,
+    "tasks_error": 0,
+    "tasks": null
+}

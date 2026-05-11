@@ -1,0 +1,24 @@
+.git/
+.DS_Store
+.claude/
+.playwright-mcp/
+
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+frontend_backup/
+
+*.log
+*.zip
+
+settrotechnologiesinc_/
+
+docs/
+agents/
+design-docs/
+Media/
+Clover Logos/
+General Setting + DM Setting Psychology/
+Logos/
+New Toast Logos/

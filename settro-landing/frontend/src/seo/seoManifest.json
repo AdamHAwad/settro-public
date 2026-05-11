@@ -1,0 +1,1392 @@
+{
+  "baseUrl": "https://settro.net",
+  "ogImagePath": "/og-image.png",
+  "defaultAuthor": {
+    "name": "Settro Research Team",
+    "url": "https://settro.net/",
+    "sameAs": [
+      "https://www.instagram.com/settro_automation"
+    ]
+  },
+  "routes": {
+    "home": {
+      "path": "/",
+      "title": "Miss fewer orders. Get more sales. | Settro",
+      "description": "Settro's AI texts back missed callers, takes orders by text message, Facebook, & Instagram, and sends each one straight to your POS. It also helps create promo videos that lead to real orders.",
+      "ogTitle": "Miss fewer orders. Get more sales. | Settro",
+      "ogDescription": "Settro's AI texts back missed callers, takes orders by text message, Facebook, & Instagram, and sends each one straight to your POS. It also helps create promo videos that lead to real orders.",
+      "twitterTitle": "Miss fewer orders. Get more sales. | Settro",
+      "twitterDescription": "Settro's AI texts back missed callers, takes orders by text message, Facebook, & Instagram, and sends each one straight to your POS. It also helps create promo videos that lead to real orders.",
+      "h1": "Miss fewer orders. Get more sales.",
+      "webPageName": "Settro - Miss fewer orders. Get more sales.",
+      "webPageDescription": "Settro's AI texts back missed callers, takes orders by text message, Facebook, & Instagram, and sends each one straight to your POS. It also helps create promo videos that lead to real orders.",
+      "datePublished": "2026-02-17",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        }
+      ],
+      "schema": {
+        "organization": true,
+        "webSite": true,
+        "softwareApplication": true,
+        "faqPage": true
+      },
+      "keywordTargets": {
+        "primary": "restaurant ai ordering",
+        "secondary": [
+          "missed call text back restaurant",
+          "sms ordering for restaurants",
+          "restaurant phone order automation",
+          "instagram dm ordering",
+          "social media ordering for restaurants",
+          "ai video generator for restaurants"
+        ]
+      }
+    },
+    "calculator": {
+      "path": "/calculator",
+      "title": "Restaurant Missed Call Revenue Loss Calculator | Settro",
+      "description": "Estimate monthly and annual restaurant revenue loss from missed calls, then model how AI missed-call recovery can improve conversion.",
+      "ogTitle": "Settro Revenue Loss Calculator for Restaurants",
+      "ogDescription": "Calculate how much missed calls cost your restaurant and quantify recovery opportunities.",
+      "twitterTitle": "Restaurant Missed Call Revenue Calculator",
+      "twitterDescription": "Use Settro's calculator to quantify phone-order revenue leakage and recovery potential.",
+      "h1": "Revenue Loss Calculator",
+      "webPageName": "Settro Revenue Loss Calculator",
+      "webPageDescription": "Interactive calculator for estimating revenue lost to missed restaurant calls and evaluating missed-call recovery opportunities.",
+      "datePublished": "2026-02-17",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Revenue Loss Calculator",
+          "path": "/calculator"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": false
+      },
+      "keywordTargets": {
+        "primary": "restaurant missed call revenue loss calculator",
+        "secondary": [
+          "missed call revenue calculator restaurant",
+          "phone order loss calculator",
+          "restaurant conversion loss from missed calls"
+        ]
+      }
+    },
+    "stopLosingPhoneOrdersDuringRush": {
+      "path": "/stop-losing-phone-orders-during-rush",
+      "title": "How do I stop losing phone orders during rush? | Settro",
+      "description": "Direct operator answer on how to stop losing restaurant phone orders during rush, including what to change first and what to measure.",
+      "ogTitle": "How do I stop losing phone orders during rush? | Settro",
+      "ogDescription": "Direct answer for restaurant owners trying to stop rush-hour phone-order loss and missed-call leakage.",
+      "twitterTitle": "How do I stop losing phone orders during rush?",
+      "twitterDescription": "Direct answer for restaurant owners trying to stop rush-hour phone-order loss.",
+      "h1": "How do I stop losing phone orders during rush?",
+      "webPageName": "How do I stop losing phone orders during rush?",
+      "webPageDescription": "Answer resource for restaurant owners trying to reduce rush-hour phone-order loss and missed-call leakage.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How do I stop losing phone orders during rush?",
+          "path": "/stop-losing-phone-orders-during-rush"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      },
+      "keywordTargets": {
+        "primary": "how do I stop losing phone orders during rush",
+        "secondary": [
+          "stop losing restaurant phone orders during rush",
+          "restaurant rush hour missed calls",
+          "how to reduce missed phone orders restaurant"
+        ]
+      }
+    },
+    "missedCallTextBackWorthIt": {
+      "path": "/is-missed-call-text-back-worth-it",
+      "title": "Is missed-call text back worth it for a restaurant? | Settro",
+      "description": "Direct operator answer on when missed-call text back is worth it for a restaurant and how owners should judge the tradeoff.",
+      "ogTitle": "Is missed-call text back worth it for a restaurant? | Settro",
+      "ogDescription": "Direct answer for restaurant owners evaluating whether missed-call text back is worth it.",
+      "twitterTitle": "Is missed-call text back worth it for a restaurant?",
+      "twitterDescription": "Direct answer for restaurant owners evaluating missed-call text back.",
+      "h1": "Is missed-call text back worth it for a restaurant?",
+      "webPageName": "Is missed-call text back worth it for a restaurant?",
+      "webPageDescription": "Answer resource explaining when missed-call text back is worth it for a restaurant and what to measure first.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Is missed-call text back worth it for a restaurant?",
+          "path": "/is-missed-call-text-back-worth-it"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      },
+      "keywordTargets": {
+        "primary": "is missed-call text back worth it for a restaurant",
+        "secondary": [
+          "missed call text back worth it restaurant",
+          "restaurant missed-call text back roi",
+          "should restaurants use missed-call text back"
+        ]
+      }
+    },
+    "missedCallTextBackVsVoicemail": {
+      "path": "/missed-call-text-back-vs-voicemail",
+      "title": "Should I use missed-call text back, voicemail, or callbacks? | Settro",
+      "description": "Direct operator answer comparing missed-call text back, voicemail, and callbacks for restaurant phone-order recovery.",
+      "ogTitle": "Should I use missed-call text back, voicemail, or callbacks? | Settro",
+      "ogDescription": "Direct answer comparing voicemail, callbacks, and missed-call text back for restaurants.",
+      "twitterTitle": "Should I use missed-call text back, voicemail, or callbacks?",
+      "twitterDescription": "Direct operator comparison of voicemail, callbacks, and missed-call text back.",
+      "h1": "Should I use missed-call text back, voicemail, or callbacks?",
+      "webPageName": "Should I use missed-call text back, voicemail, or callbacks?",
+      "webPageDescription": "Answer resource comparing voicemail, callbacks, and missed-call text back for restaurant owners.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Should I use missed-call text back, voicemail, or callbacks?",
+          "path": "/missed-call-text-back-vs-voicemail"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      },
+      "keywordTargets": {
+        "primary": "missed-call text back vs voicemail",
+        "secondary": [
+          "restaurant missed-call text back vs callbacks",
+          "voicemail or text back for restaurant orders",
+          "callbacks vs text back restaurant"
+        ]
+      }
+    },
+    "takeOrdersByTextAfterMissedCall": {
+      "path": "/take-orders-by-text-after-a-missed-call",
+      "title": "Can restaurants take orders by text after a missed call? | Settro",
+      "description": "Direct operator answer on whether restaurants can take orders by text after a missed call and what the workflow has to support.",
+      "ogTitle": "Can restaurants take orders by text after a missed call? | Settro",
+      "ogDescription": "Direct answer on taking restaurant orders by text after a missed call.",
+      "twitterTitle": "Can restaurants take orders by text after a missed call?",
+      "twitterDescription": "Direct operator answer on text ordering after a missed restaurant call.",
+      "h1": "Can restaurants take orders by text after a missed call?",
+      "webPageName": "Can restaurants take orders by text after a missed call?",
+      "webPageDescription": "Answer resource on how restaurants can take orders by text after a missed call and what to verify operationally.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Can restaurants take orders by text after a missed call?",
+          "path": "/take-orders-by-text-after-a-missed-call"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      },
+      "keywordTargets": {
+        "primary": "can restaurants take orders by text after a missed call",
+        "secondary": [
+          "restaurant text ordering after missed call",
+          "take phone orders by text restaurant",
+          "missed call text order flow restaurant"
+        ]
+      }
+    },
+    "measureLostPhoneOrderRevenue": {
+      "path": "/how-to-measure-lost-phone-order-revenue",
+      "title": "How do I measure lost phone-order revenue? | Settro",
+      "description": "Direct operator answer on how to measure lost phone-order revenue, what inputs matter first, and when to use the calculator.",
+      "ogTitle": "How do I measure lost phone-order revenue? | Settro",
+      "ogDescription": "Direct answer on measuring lost restaurant phone-order revenue and missed-call leakage.",
+      "twitterTitle": "How do I measure lost phone-order revenue?",
+      "twitterDescription": "Direct operator answer on measuring lost phone-order revenue.",
+      "h1": "How do I measure lost phone-order revenue?",
+      "webPageName": "How do I measure lost phone-order revenue?",
+      "webPageDescription": "Answer resource for measuring restaurant phone-order leakage without overlapping calculator intent.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How do I measure lost phone-order revenue?",
+          "path": "/how-to-measure-lost-phone-order-revenue"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      },
+      "keywordTargets": {
+        "primary": "how do I measure lost phone-order revenue",
+        "secondary": [
+          "measure lost restaurant phone order revenue",
+          "restaurant missed call revenue measurement",
+          "how to calculate lost phone orders restaurant"
+        ]
+      }
+    },
+    "howDoRestaurantsGetMoreOrdersFromSocialMedia": {
+      "path": "/how-do-restaurants-get-more-orders-from-social-media",
+      "title": "How do restaurants get more orders from social media? | Settro",
+      "description": "Direct operator answer on how restaurants get more direct orders from social media without turning the route into another generic software page.",
+      "ogTitle": "How do restaurants get more orders from social media? | Settro",
+      "ogDescription": "Direct answer for restaurant owners trying to turn social attention into more direct orders.",
+      "twitterTitle": "How do restaurants get more orders from social media?",
+      "twitterDescription": "Direct operator answer on turning social attention into more direct orders.",
+      "h1": "How do restaurants get more orders from social media?",
+      "webPageName": "How do restaurants get more orders from social media?",
+      "webPageDescription": "Answer resource for restaurant owners trying to move social attention into direct-order behavior.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How do restaurants get more orders from social media?",
+          "path": "/how-do-restaurants-get-more-orders-from-social-media"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "howDoIGetRestaurantOrdersFromInstagram": {
+      "path": "/how-do-i-get-restaurant-orders-from-instagram",
+      "title": "How do I get restaurant orders from Instagram? | Settro",
+      "description": "Direct operator answer on how restaurant owners can turn Instagram attention into more direct orders.",
+      "ogTitle": "How do I get restaurant orders from Instagram? | Settro",
+      "ogDescription": "Direct answer on turning Instagram attention and DMs into more restaurant orders.",
+      "twitterTitle": "How do I get restaurant orders from Instagram?",
+      "twitterDescription": "Direct operator answer on turning Instagram into a stronger order channel.",
+      "h1": "How do I get restaurant orders from Instagram?",
+      "webPageName": "How do I get restaurant orders from Instagram?",
+      "webPageDescription": "Answer resource for restaurant owners trying to turn Instagram attention into direct-order intent.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How do I get restaurant orders from Instagram?",
+          "path": "/how-do-i-get-restaurant-orders-from-instagram"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "canRestaurantsTakeOrdersThroughInstagramDms": {
+      "path": "/can-restaurants-take-orders-through-instagram-dms",
+      "title": "Can restaurants take orders through Instagram DMs? | Settro",
+      "description": "Direct operator answer on whether restaurants can take orders through Instagram DMs and what the workflow has to support.",
+      "ogTitle": "Can restaurants take orders through Instagram DMs? | Settro",
+      "ogDescription": "Direct answer on taking restaurant orders through Instagram Direct Messages.",
+      "twitterTitle": "Can restaurants take orders through Instagram DMs?",
+      "twitterDescription": "Direct operator answer on Instagram DM ordering for restaurants.",
+      "h1": "Can restaurants take orders through Instagram DMs?",
+      "webPageName": "Can restaurants take orders through Instagram DMs?",
+      "webPageDescription": "Answer resource on whether restaurants can take orders through Instagram DMs and what to verify operationally.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Can restaurants take orders through Instagram DMs?",
+          "path": "/can-restaurants-take-orders-through-instagram-dms"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "canRestaurantsTakeOrdersThroughFacebookMessenger": {
+      "path": "/can-restaurants-take-orders-through-facebook-messenger",
+      "title": "Can restaurants take orders through Facebook Messenger? | Settro",
+      "description": "Direct operator answer on whether restaurants can take orders through Facebook Messenger and what owners should verify first.",
+      "ogTitle": "Can restaurants take orders through Facebook Messenger? | Settro",
+      "ogDescription": "Direct answer on taking restaurant orders through Facebook Messenger.",
+      "twitterTitle": "Can restaurants take orders through Facebook Messenger?",
+      "twitterDescription": "Direct operator answer on Facebook Messenger ordering for restaurants.",
+      "h1": "Can restaurants take orders through Facebook Messenger?",
+      "webPageName": "Can restaurants take orders through Facebook Messenger?",
+      "webPageDescription": "Answer resource on whether restaurants can take orders through Facebook Messenger and what to verify operationally.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Can restaurants take orders through Facebook Messenger?",
+          "path": "/can-restaurants-take-orders-through-facebook-messenger"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "howCanMyRestaurantGetMoreDirectOnlineOrders": {
+      "path": "/how-can-my-restaurant-get-more-direct-online-orders",
+      "title": "How can my restaurant get more direct online orders? | Settro",
+      "description": "Direct operator answer on how restaurants get more direct online orders without overlapping broader commercial route intent.",
+      "ogTitle": "How can my restaurant get more direct online orders? | Settro",
+      "ogDescription": "Direct answer on getting more direct online orders for a restaurant.",
+      "twitterTitle": "How can my restaurant get more direct online orders?",
+      "twitterDescription": "Direct operator answer on getting more direct online orders.",
+      "h1": "How can my restaurant get more direct online orders?",
+      "webPageName": "How can my restaurant get more direct online orders?",
+      "webPageDescription": "Answer resource for restaurant owners trying to increase direct online orders and reduce channel leakage.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How can my restaurant get more direct online orders?",
+          "path": "/how-can-my-restaurant-get-more-direct-online-orders"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "whatIsTheBestOnlineOrderingSystemForSmallRestaurant": {
+      "path": "/what-is-the-best-online-ordering-system-for-a-small-restaurant",
+      "title": "What is the best online ordering system for a small restaurant? | Settro",
+      "description": "Direct operator answer on what small restaurants should prioritize when evaluating an online ordering system.",
+      "ogTitle": "What is the best online ordering system for a small restaurant? | Settro",
+      "ogDescription": "Direct answer on choosing the best online ordering system for a small restaurant.",
+      "twitterTitle": "What is the best online ordering system for a small restaurant?",
+      "twitterDescription": "Direct operator answer on evaluating online ordering systems for small restaurants.",
+      "h1": "What is the best online ordering system for a small restaurant?",
+      "webPageName": "What is the best online ordering system for a small restaurant?",
+      "webPageDescription": "Answer resource for small restaurant owners evaluating online ordering systems in owner language.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "What is the best online ordering system for a small restaurant?",
+          "path": "/what-is-the-best-online-ordering-system-for-a-small-restaurant"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "doesSquareOnlineOrderingWorkForRestaurants": {
+      "path": "/does-square-online-ordering-work-for-restaurants",
+      "title": "Does Square online ordering work for restaurants? | Settro",
+      "description": "Direct operator answer on whether Square online ordering works for restaurants and what the workflow still needs to cover.",
+      "ogTitle": "Does Square online ordering work for restaurants? | Settro",
+      "ogDescription": "Direct answer on whether Square online ordering works for restaurants.",
+      "twitterTitle": "Does Square online ordering work for restaurants?",
+      "twitterDescription": "Direct operator answer on Square online ordering for restaurants.",
+      "h1": "Does Square online ordering work for restaurants?",
+      "webPageName": "Does Square online ordering work for restaurants?",
+      "webPageDescription": "Answer resource for Square restaurants evaluating online ordering in owner language.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Does Square online ordering work for restaurants?",
+          "path": "/does-square-online-ordering-work-for-restaurants"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "doesCloverHaveOnlineOrderingForRestaurants": {
+      "path": "/does-clover-have-online-ordering-for-restaurants",
+      "title": "Does Clover have online ordering for restaurants? | Settro",
+      "description": "Direct operator answer on whether Clover has online ordering for restaurants and how owners should evaluate the workflow.",
+      "ogTitle": "Does Clover have online ordering for restaurants? | Settro",
+      "ogDescription": "Direct answer on whether Clover has online ordering for restaurants.",
+      "twitterTitle": "Does Clover have online ordering for restaurants?",
+      "twitterDescription": "Direct operator answer on Clover online ordering for restaurants.",
+      "h1": "Does Clover have online ordering for restaurants?",
+      "webPageName": "Does Clover have online ordering for restaurants?",
+      "webPageDescription": "Answer resource for Clover restaurants evaluating online ordering in owner language.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Does Clover have online ordering for restaurants?",
+          "path": "/does-clover-have-online-ordering-for-restaurants"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "doINeedAnotherTabletForRestaurantOnlineOrdering": {
+      "path": "/do-i-need-another-tablet-for-restaurant-online-ordering",
+      "title": "Do I need another tablet for restaurant online ordering? | Settro",
+      "description": "Direct operator answer on whether restaurants need another tablet for online ordering and what the better workflow question is.",
+      "ogTitle": "Do I need another tablet for restaurant online ordering? | Settro",
+      "ogDescription": "Direct answer on whether restaurants need another tablet for online ordering.",
+      "twitterTitle": "Do I need another tablet for restaurant online ordering?",
+      "twitterDescription": "Direct operator answer on whether another tablet is actually necessary.",
+      "h1": "Do I need another tablet for restaurant online ordering?",
+      "webPageName": "Do I need another tablet for restaurant online ordering?",
+      "webPageDescription": "Answer resource on whether restaurants need another tablet for online ordering and how to evaluate the workflow instead.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Do I need another tablet for restaurant online ordering?",
+          "path": "/do-i-need-another-tablet-for-restaurant-online-ordering"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "howDoIMakeRestaurantPromoVideos": {
+      "path": "/how-do-i-make-restaurant-promo-videos",
+      "title": "How do I make restaurant promo videos? | Settro",
+      "description": "Direct operator answer on how restaurant owners can make promo videos that fit real weekly marketing needs.",
+      "ogTitle": "How do I make restaurant promo videos? | Settro",
+      "ogDescription": "Direct answer on making restaurant promo videos in owner language.",
+      "twitterTitle": "How do I make restaurant promo videos?",
+      "twitterDescription": "Direct operator answer on making restaurant promo videos.",
+      "h1": "How do I make restaurant promo videos?",
+      "webPageName": "How do I make restaurant promo videos?",
+      "webPageDescription": "Answer resource for restaurant owners trying to create promo videos without heavy production overhead.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How do I make restaurant promo videos?",
+          "path": "/how-do-i-make-restaurant-promo-videos"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "whatIsTheBestAiVideoGeneratorForRestaurants": {
+      "path": "/what-is-the-best-ai-video-generator-for-restaurants",
+      "title": "What is the best AI video generator for restaurants? | Settro",
+      "description": "Direct operator answer on what restaurant owners should prioritize when evaluating an AI video generator.",
+      "ogTitle": "What is the best AI video generator for restaurants? | Settro",
+      "ogDescription": "Direct answer on choosing the best AI video generator for restaurants.",
+      "twitterTitle": "What is the best AI video generator for restaurants?",
+      "twitterDescription": "Direct operator answer on AI video generator evaluation for restaurants.",
+      "h1": "What is the best AI video generator for restaurants?",
+      "webPageName": "What is the best AI video generator for restaurants?",
+      "webPageDescription": "Answer resource for restaurant owners evaluating AI video generators in owner language.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "What is the best AI video generator for restaurants?",
+          "path": "/what-is-the-best-ai-video-generator-for-restaurants"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "howDoICreateRestaurantReelsFaster": {
+      "path": "/how-do-i-create-restaurant-reels-faster",
+      "title": "How do I create restaurant reels faster? | Settro",
+      "description": "Direct operator answer on how restaurant owners can create reels faster without turning every post into a production project.",
+      "ogTitle": "How do I create restaurant reels faster? | Settro",
+      "ogDescription": "Direct answer on creating restaurant reels faster.",
+      "twitterTitle": "How do I create restaurant reels faster?",
+      "twitterDescription": "Direct operator answer on creating restaurant reels faster.",
+      "h1": "How do I create restaurant reels faster?",
+      "webPageName": "How do I create restaurant reels faster?",
+      "webPageDescription": "Answer resource for restaurant owners trying to reduce reel production time.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How do I create restaurant reels faster?",
+          "path": "/how-do-i-create-restaurant-reels-faster"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "whatKindOfRestaurantReelsActuallyLeadToOrders": {
+      "path": "/what-kind-of-restaurant-reels-actually-lead-to-orders",
+      "title": "What kind of restaurant reels actually lead to orders? | Settro",
+      "description": "Direct operator answer on what kinds of restaurant reels tend to create more direct-order intent.",
+      "ogTitle": "What kind of restaurant reels actually lead to orders? | Settro",
+      "ogDescription": "Direct answer on what kinds of restaurant reels actually lead to orders.",
+      "twitterTitle": "What kind of restaurant reels actually lead to orders?",
+      "twitterDescription": "Direct operator answer on what kinds of restaurant reels tend to convert better.",
+      "h1": "What kind of restaurant reels actually lead to orders?",
+      "webPageName": "What kind of restaurant reels actually lead to orders?",
+      "webPageDescription": "Answer resource for restaurant owners trying to connect reels to direct-order behavior.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "What kind of restaurant reels actually lead to orders?",
+          "path": "/what-kind-of-restaurant-reels-actually-lead-to-orders"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "howDoIWinBackInactiveRestaurantCustomers": {
+      "path": "/how-do-i-win-back-inactive-restaurant-customers",
+      "title": "How do I win back inactive restaurant customers? | Settro",
+      "description": "Direct operator answer on how to win back inactive restaurant customers with clearer targeting and reporting.",
+      "ogTitle": "How do I win back inactive restaurant customers? | Settro",
+      "ogDescription": "Direct answer on winning back inactive restaurant customers.",
+      "twitterTitle": "How do I win back inactive restaurant customers?",
+      "twitterDescription": "Direct operator answer on reactivating inactive restaurant customers.",
+      "h1": "How do I win back inactive restaurant customers?",
+      "webPageName": "How do I win back inactive restaurant customers?",
+      "webPageDescription": "Answer resource for restaurant owners trying to reactivate inactive customers.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How do I win back inactive restaurant customers?",
+          "path": "/how-do-i-win-back-inactive-restaurant-customers"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "whatRestaurantTextMessageCampaignsActuallyWork": {
+      "path": "/what-restaurant-text-message-campaigns-actually-work",
+      "title": "What restaurant text message campaigns actually work? | Settro",
+      "description": "Direct operator answer on what kinds of restaurant text-message campaigns actually work and what owners should measure.",
+      "ogTitle": "What restaurant text message campaigns actually work? | Settro",
+      "ogDescription": "Direct answer on what restaurant text-message campaigns actually work.",
+      "twitterTitle": "What restaurant text message campaigns actually work?",
+      "twitterDescription": "Direct operator answer on SMS campaign ideas and evaluation for restaurants.",
+      "h1": "What restaurant text message campaigns actually work?",
+      "webPageName": "What restaurant text message campaigns actually work?",
+      "webPageDescription": "Answer resource for restaurant owners evaluating SMS campaign types and performance.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "What restaurant text message campaigns actually work?",
+          "path": "/what-restaurant-text-message-campaigns-actually-work"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "howDoITrackRestaurantCampaignPerformance": {
+      "path": "/how-do-i-track-restaurant-campaign-performance",
+      "title": "How do I track restaurant campaign performance? | Settro",
+      "description": "Direct operator answer on how restaurant owners should track campaign performance beyond simple send counts.",
+      "ogTitle": "How do I track restaurant campaign performance? | Settro",
+      "ogDescription": "Direct answer on tracking restaurant campaign performance.",
+      "twitterTitle": "How do I track restaurant campaign performance?",
+      "twitterDescription": "Direct operator answer on campaign performance tracking for restaurants.",
+      "h1": "How do I track restaurant campaign performance?",
+      "webPageName": "How do I track restaurant campaign performance?",
+      "webPageDescription": "Answer resource for restaurant owners trying to track campaign performance clearly.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How do I track restaurant campaign performance?",
+          "path": "/how-do-i-track-restaurant-campaign-performance"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "whatRestaurantMarketingKpisShouldITrack": {
+      "path": "/what-restaurant-marketing-kpis-should-i-track",
+      "title": "What restaurant marketing KPIs should I track? | Settro",
+      "description": "Direct operator answer on what restaurant marketing KPIs owners should actually track and why.",
+      "ogTitle": "What restaurant marketing KPIs should I track? | Settro",
+      "ogDescription": "Direct answer on which restaurant marketing KPIs owners should actually track.",
+      "twitterTitle": "What restaurant marketing KPIs should I track?",
+      "twitterDescription": "Direct operator answer on practical restaurant marketing KPIs.",
+      "h1": "What restaurant marketing KPIs should I track?",
+      "webPageName": "What restaurant marketing KPIs should I track?",
+      "webPageDescription": "Answer resource for restaurant owners trying to choose a tighter, more useful KPI scorecard.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "What restaurant marketing KPIs should I track?",
+          "path": "/what-restaurant-marketing-kpis-should-i-track"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "howDoIKnowIfInstagramOrFacebookIsDrivingOrders": {
+      "path": "/how-do-i-know-if-instagram-or-facebook-is-driving-orders",
+      "title": "How do I know if Instagram or Facebook is driving orders? | Settro",
+      "description": "Direct operator answer on how restaurant owners can separate Instagram and Facebook order impact in reporting.",
+      "ogTitle": "How do I know if Instagram or Facebook is driving orders? | Settro",
+      "ogDescription": "Direct answer on separating Instagram and Facebook order impact in restaurant reporting.",
+      "twitterTitle": "How do I know if Instagram or Facebook is driving orders?",
+      "twitterDescription": "Direct operator answer on Instagram versus Facebook order attribution.",
+      "h1": "How do I know if Instagram or Facebook is driving orders?",
+      "webPageName": "How do I know if Instagram or Facebook is driving orders?",
+      "webPageDescription": "Answer resource for restaurant owners trying to separate Instagram and Facebook order impact more clearly.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1",
+        ".owner-question-short-answer",
+        ".owner-question-meta",
+        ".owner-question-decision-intro"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How do I know if Instagram or Facebook is driving orders?",
+          "path": "/how-do-i-know-if-instagram-or-facebook-is-driving-orders"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": true
+      }
+    },
+    "missedCallSoftware": {
+      "path": "/missed-call-text-back-software-for-restaurants",
+      "title": "Missed Call Text Back Software for Restaurants | Settro",
+      "description": "Recover restaurant phone-order revenue with missed-call text back software that replies instantly, continues the order by text, and keeps operations moving.",
+      "ogTitle": "Missed Call Text Back Software for Restaurants | Settro",
+      "ogDescription": "See how Settro helps restaurants recover missed calls, continue orders by text, and protect direct-order revenue.",
+      "twitterTitle": "Missed Call Text Back Software for Restaurants",
+      "twitterDescription": "Recover direct restaurant orders after a missed call with text-back ordering workflows.",
+      "h1": "Missed call text back software for restaurants",
+      "webPageName": "Settro missed-call text back software for restaurants",
+      "webPageDescription": "Answer-first landing page for restaurant missed-call recovery and text-back ordering workflows.",
+      "datePublished": "2026-03-08",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Missed Call Text Back Software for Restaurants",
+          "path": "/missed-call-text-back-software-for-restaurants"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": true,
+        "faqPage": false
+      },
+      "keywordTargets": {
+        "primary": "missed call text back software",
+        "secondary": [
+          "auto missed call text back software",
+          "restaurant missed call recovery",
+          "restaurant text back software"
+        ]
+      }
+    },
+    "phoneOrderingSystem": {
+      "path": "/restaurant-phone-ordering-system",
+      "title": "Restaurant Phone Ordering System | Settro",
+      "description": "Run a restaurant phone ordering system that recovers missed calls, continues orders by text, and reduces manual callback work during service.",
+      "ogTitle": "Restaurant Phone Ordering System | Settro",
+      "ogDescription": "Learn how Settro helps restaurants keep phone orders moving when calls are missed during peak service windows.",
+      "twitterTitle": "Restaurant Phone Ordering System",
+      "twitterDescription": "Recover phone-order revenue and keep orders moving with Settro's direct-order workflow.",
+      "h1": "Restaurant phone ordering system",
+      "webPageName": "Settro restaurant phone ordering system",
+      "webPageDescription": "Landing page focused on restaurant phone ordering, missed-call recovery, and direct-order workflow design.",
+      "datePublished": "2026-03-08",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Restaurant Phone Ordering System",
+          "path": "/restaurant-phone-ordering-system"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": true,
+        "faqPage": false
+      },
+      "keywordTargets": {
+        "primary": "restaurant phone ordering system",
+        "secondary": [
+          "restaurant phone order automation",
+          "phone system for restaurant orders",
+          "automated phone system for small restaurant"
+        ]
+      }
+    },
+    "squareOnlineOrdering": {
+      "path": "/square-online-ordering-for-restaurants",
+      "title": "Square Online Ordering for Restaurants | Settro",
+      "description": "Connect missed-call recovery, text ordering, and direct guest conversations to your Square restaurant workflow with Settro.",
+      "ogTitle": "Square Online Ordering for Restaurants | Settro",
+      "ogDescription": "See how Settro supports Square restaurants with missed-call recovery and direct-order workflow improvements.",
+      "twitterTitle": "Square Online Ordering for Restaurants",
+      "twitterDescription": "For Square restaurants that want stronger direct-order recovery and cleaner phone-order workflows.",
+      "h1": "Square online ordering for restaurants",
+      "webPageName": "Settro Square online ordering for restaurants",
+      "webPageDescription": "Landing page focused on Square-connected restaurant ordering and missed-call recovery workflows.",
+      "datePublished": "2026-03-08",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Square Online Ordering for Restaurants",
+          "path": "/square-online-ordering-for-restaurants"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": true,
+        "faqPage": false
+      },
+      "keywordTargets": {
+        "primary": "square pos for restaurant online ordering",
+        "secondary": [
+          "square restaurant online ordering",
+          "square online ordering for restaurants",
+          "square pos restaurant online ordering"
+        ]
+      }
+    },
+    "cloverOnlineOrdering": {
+      "path": "/clover-online-ordering-for-restaurants",
+      "title": "Clover Online Ordering for Restaurants | Settro",
+      "description": "Improve Clover restaurant ordering with missed-call recovery, text ordering, and direct-order workflows that reduce manual callback friction.",
+      "ogTitle": "Clover Online Ordering for Restaurants | Settro",
+      "ogDescription": "See how Settro supports Clover restaurants with direct-order recovery and cleaner guest order workflows.",
+      "twitterTitle": "Clover Online Ordering for Restaurants",
+      "twitterDescription": "For Clover restaurants that want stronger direct-order recovery and better phone-order workflows.",
+      "h1": "Clover online ordering for restaurants",
+      "webPageName": "Settro Clover online ordering for restaurants",
+      "webPageDescription": "Landing page focused on Clover-connected restaurant ordering and missed-call recovery workflows.",
+      "datePublished": "2026-03-08",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Clover Online Ordering for Restaurants",
+          "path": "/clover-online-ordering-for-restaurants"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": true,
+        "faqPage": false
+      },
+      "keywordTargets": {
+        "primary": "clover restaurant online ordering",
+        "secondary": [
+          "clover online ordering for restaurants",
+          "clover pos system online ordering",
+          "does clover have online ordering"
+        ]
+      }
+    },
+    "aiVideoGenerator": {
+      "path": "/ai-video-generator-for-restaurants",
+      "title": "AI Video Generator for Restaurants | Settro",
+      "description": "Generate short-form restaurant promo reels in minutes from a photo and publish faster without relying on repeated outside video-editing workflows.",
+      "ogTitle": "AI Video Generator for Restaurants | Settro",
+      "ogDescription": "See how Settro helps restaurants create promo reels quickly and connect that content to message-based customer engagement.",
+      "twitterTitle": "AI Video Generator for Restaurants",
+      "twitterDescription": "Create restaurant promo reels faster and connect content to a direct-order path.",
+      "h1": "AI video generator for restaurants",
+      "webPageName": "Settro AI video generator for restaurants",
+      "webPageDescription": "Landing page focused on restaurant promo reel generation and social-content workflows.",
+      "datePublished": "2026-03-08",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "AI Video Generator for Restaurants",
+          "path": "/ai-video-generator-for-restaurants"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": true,
+        "faqPage": true
+      },
+      "keywordTargets": {
+        "primary": "ai video generator for restaurants",
+        "secondary": [
+          "restaurant promo reel maker",
+          "restaurant reels generator",
+          "restaurant short video generator"
+        ]
+      }
+    },
+    "socialMediaOrdering": {
+      "path": "/social-media-ordering-for-restaurants",
+      "title": "Social Media Ordering for Restaurants | Settro",
+      "description": "Let customers order through Instagram DMs and Facebook Messenger with a restaurant workflow designed to reduce friction and keep direct-order intent moving.",
+      "ogTitle": "Social Media Ordering for Restaurants | Settro",
+      "ogDescription": "See how Settro helps restaurants turn Instagram and Facebook message conversations into cleaner direct-order workflows.",
+      "twitterTitle": "Social Media Ordering for Restaurants",
+      "twitterDescription": "Help customers order through Instagram and Facebook message channels with less channel friction.",
+      "h1": "Social media ordering for restaurants",
+      "webPageName": "Settro social media ordering for restaurants",
+      "webPageDescription": "Landing page focused on Instagram and Facebook message ordering workflows for restaurants.",
+      "datePublished": "2026-03-08",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Social Media Ordering for Restaurants",
+          "path": "/social-media-ordering-for-restaurants"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": true,
+        "faqPage": true
+      },
+      "keywordTargets": {
+        "primary": "social media ordering for restaurants",
+        "secondary": [
+          "instagram dm ordering for restaurants",
+          "facebook messenger ordering for restaurants",
+          "restaurant social ordering"
+        ]
+      }
+    },
+    "restaurantOnlineOrderingSystem": {
+      "path": "/restaurant-online-ordering-system",
+      "title": "Restaurant Online Ordering System | Settro",
+      "description": "Run a restaurant online ordering system that keeps direct orders, phone recovery, and message-based demand closer to one operational workflow.",
+      "ogTitle": "Restaurant Online Ordering System | Settro",
+      "ogDescription": "See how Settro frames direct online ordering across web, phone recovery, and message-based demand.",
+      "twitterTitle": "Restaurant Online Ordering System",
+      "twitterDescription": "Keep direct online ordering, phone recovery, and message-based demand closer to one workflow.",
+      "h1": "Restaurant online ordering system",
+      "webPageName": "Settro restaurant online ordering system",
+      "webPageDescription": "Landing page focused on direct online ordering, POS-connected workflow design, and direct-order recovery.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Restaurant Online Ordering System",
+          "path": "/restaurant-online-ordering-system"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": true,
+        "faqPage": true
+      }
+    },
+    "restaurantReEngagementCampaigns": {
+      "path": "/restaurant-re-engagement-campaigns",
+      "title": "Restaurant Re-engagement Campaigns | Settro",
+      "description": "Run restaurant re-engagement campaigns with clearer audience targeting, channel selection, delivery reporting, and dashboard-level visibility.",
+      "ogTitle": "Restaurant Re-engagement Campaigns | Settro",
+      "ogDescription": "See how Settro frames restaurant re-engagement campaigns, reporting, and channel-level proof publicly.",
+      "twitterTitle": "Restaurant Re-engagement Campaigns",
+      "twitterDescription": "Target restaurant re-engagement campaigns more clearly and review delivery plus reporting.",
+      "h1": "Restaurant re-engagement campaigns",
+      "webPageName": "Settro restaurant re-engagement campaigns",
+      "webPageDescription": "Landing page focused on restaurant re-engagement campaigns, channel selection, and reporting workflows.",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Restaurant Re-engagement Campaigns",
+          "path": "/restaurant-re-engagement-campaigns"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": true,
+        "faqPage": true
+      }
+    },
+    "socialOrderingPlaybook": {
+      "path": "/restaurant-social-ordering-playbook",
+      "title": "Restaurant Social Ordering Playbook | Settro",
+      "description": "A factual Settro playbook showing how restaurant promo reels, Instagram or Facebook DMs, and direct-order workflows can connect in one operational system.",
+      "ogTitle": "Restaurant Social Ordering Playbook | Settro",
+      "ogDescription": "See the reel to DM to order workflow, what Settro publicly supports today, and what restaurants should measure.",
+      "twitterTitle": "Restaurant Social Ordering Playbook",
+      "twitterDescription": "A factual workflow page for reel generation, DM ordering, and restaurant order operations.",
+      "h1": "Restaurant reel-to-DM ordering playbook",
+      "webPageName": "Settro restaurant social ordering playbook",
+      "webPageDescription": "Support resource explaining how promo reels and social DM ordering can fit one restaurant workflow.",
+      "datePublished": "2026-03-08",
+      "dateModified": "2026-04-01",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Restaurant Social Ordering Playbook",
+          "path": "/restaurant-social-ordering-playbook"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": false
+      },
+      "keywordTargets": {
+        "primary": "restaurant social ordering playbook",
+        "secondary": [
+          "restaurant reel to dm ordering workflow",
+          "instagram dm ordering workflow restaurant",
+          "restaurant social ordering workflow"
+        ]
+      }
+    },
+    "privacy": {
+      "path": "/privacy",
+      "title": "Restaurant AI Privacy Policy | Settro",
+      "description": "Read Settro's privacy policy for restaurant AI ordering, SMS consent handling, and customer data protection practices.",
+      "ogTitle": "Settro Privacy Policy",
+      "ogDescription": "Privacy and data handling terms for Settro's restaurant communication automation platform.",
+      "twitterTitle": "Settro Privacy Policy",
+      "twitterDescription": "How Settro handles restaurant and customer data.",
+      "h1": "Privacy Policy",
+      "webPageName": "Settro Privacy Policy",
+      "webPageDescription": "Privacy policy for Settro's restaurant AI and messaging services.",
+      "datePublished": "2025-11-13",
+      "dateModified": "2026-02-26",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Privacy Policy",
+          "path": "/privacy"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": false
+      },
+      "keywordTargets": {
+        "primary": "restaurant ai privacy policy",
+        "secondary": [
+          "restaurant sms compliance tcpa",
+          "restaurant customer data policy",
+          "a2p 10dlc privacy policy restaurant"
+        ]
+      }
+    },
+    "terms": {
+      "path": "/terms",
+      "title": "Restaurant AI Terms Of Service | Settro",
+      "description": "Review Settro's terms of service, compliance obligations, messaging policies, billing terms, and legal responsibilities.",
+      "ogTitle": "Settro Terms of Service",
+      "ogDescription": "Terms and service conditions for Settro's AI ordering and messaging platform.",
+      "twitterTitle": "Settro Terms of Service",
+      "twitterDescription": "Legal terms for using Settro's restaurant AI platform.",
+      "h1": "Terms of Service",
+      "webPageName": "Settro Terms of Service",
+      "webPageDescription": "Terms governing Settro's AI ordering and restaurant automation services.",
+      "datePublished": "2025-11-13",
+      "dateModified": "2026-02-26",
+      "cssSelectors": [
+        "h1"
+      ],
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Terms of Service",
+          "path": "/terms"
+        }
+      ],
+      "schema": {
+        "organization": false,
+        "webSite": false,
+        "softwareApplication": false,
+        "faqPage": false
+      },
+      "keywordTargets": {
+        "primary": "restaurant ai terms of service",
+        "secondary": [
+          "restaurant sms terms and conditions",
+          "restaurant automation service terms",
+          "ai ordering legal terms restaurant"
+        ]
+      }
+    }
+  }
+}

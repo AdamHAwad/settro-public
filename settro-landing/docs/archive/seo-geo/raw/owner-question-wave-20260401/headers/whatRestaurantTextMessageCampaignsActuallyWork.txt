@@ -1,0 +1,19 @@
+URL: https://settro.net/what-restaurant-text-message-campaigns-actually-work
+Status: 200
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+cf-ray: 9e5979b4eb5c2e74-EWR
+connection: keep-alive
+content-encoding: br
+content-type: text/html; charset=utf-8
+date: Wed, 01 Apr 2026 17:57:18 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9Fbp45u2mPQxGbr9OlVTFht%2BVh3HALUpj4RCryTC9C9qvoTwyzPiE3cFBcOQ9N8piGFqB3N7xEI%2FiOOmCVd6%2B6%2F42x6p20Bf3Ogg8YUbSZGiVPXGUW7%2FhpwDt1Vi"}]}
+server: cloudflare
+transfer-encoding: chunked
+x-cache: MISS
+x-cache-hits: 0
+x-railway-cdn-edge: fastly/cache-lga21939-LGA
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: TLfQJ6WZRxGJQumjPvyhXg
+x-served-by: cache-lga21939-LGA

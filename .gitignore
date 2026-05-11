@@ -1,0 +1,69 @@
+.DS_Store
+settro-mcp/dist/
+settro-mcp/node_modules/
+**/xcuserdata/
+**/*.xcuserstate
+
+# Local secrets and private files
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!.env.*.example
+!**/.env.example
+!**/.env.*.example
+*.pem
+*.p12
+*.doc
+*.docx
+*.zip
+*.mobileprovision
+*credentials*
+railway-env-vars.txt
+settrotechnologiesinc_/
+settrotechnologiesinc_.zip
+
+# Agent/tool local state
+.agents/
+**/.agents/
+.claude/
+**/.claude/
+.codex/
+**/.codex/
+.codex-artifacts/
+**/.stitch/
+**/.gemini-clipboard/
+**/.playwright-mcp/
+AGENTS.md
+CLAUDE.md
+codex_scratchpad*.md
+skills-lock.json
+
+# Generated output, reports, and local backups
+dist/
+**/dist/
+build/
+**/build/
+.next/
+**/.next/
+coverage/
+**/coverage/
+playwright-report/
+**/playwright-report/
+test-results/
+**/test-results/
+frontend_backup/
+**/frontend_backup/
+DerivedData/
+**/DerivedData/
+tmp/
+tmp-ios-debug/
+
+# Raw marketing media source files. Keep optimized runtime assets under public/.
+settro-landing/Media/
+
+# BEGIN ADGENT
+runs/*/images/*
+runs/*/video/*
+# END ADGENT

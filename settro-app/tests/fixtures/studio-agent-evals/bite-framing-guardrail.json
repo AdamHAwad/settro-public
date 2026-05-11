@@ -1,0 +1,29 @@
+{
+  "input": {
+    "existingCreativePackage": {
+      "question_answers": {
+        "business_objective": "Drive direct orders",
+        "creative_refinement": "Show the sandwich assembly and then a diner taking a bite."
+      }
+    },
+    "imageAnalysis": {
+      "subject_name": "Falafel pita sandwich",
+      "dish_type": "Falafel pita sandwich",
+      "texture_signals": ["crisp fried exterior", "soft pita"],
+      "plausible_motion_moments": ["assembly", "bite payoff"]
+    }
+  },
+  "expectations": {
+    "preservedPatterns": ["below the nose", "mouth"],
+    "bannedPatterns": [
+      "viral-first with conversion lock",
+      "unidentifiable"
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true,
+    "historyUsed": false,
+    "researchUsed": true,
+    "performanceDataAvailable": false,
+    "trendResearchAvailable": true
+  }
+}

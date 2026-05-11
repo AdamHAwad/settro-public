@@ -1,0 +1,43 @@
+{
+  "selectedCreativeMode": "Punchy Fast",
+  "input": {
+    "existingCreativePackage": {
+      "question_answers": {
+        "creative_mode": "Punchy Fast",
+        "business_objective": "Highlight the falafel pita",
+        "creative_refinement": "Make it fast, premium, and finish on the same sandwich."
+      }
+    },
+    "restaurantContextSnapshot": {
+      "restaurant_name": "Big Chungus Diner",
+      "cuisine_type": "Lebanese",
+      "summary": "Big Chungus Diner is a lebanese restaurant with a warm, authentic, community-focused brand voice. Instagram + Facebook connected."
+    },
+    "imageAnalysis": {
+      "subject_name": "Falafel pita sandwich",
+      "dish_type": "Falafel pita sandwich",
+      "texture_signals": ["crisp fried exterior", "tahini gloss"],
+      "plausible_motion_moments": ["sauce being drizzled into the pita"],
+      "plating_style": "restaurant plating"
+    }
+  },
+  "expectations": {
+    "preservedPatterns": [
+      "Create one 9\\.0s 9:16 vertical restaurant billion-dollar food commercial",
+      "Optimization policy:",
+      "Dish continuity lock:",
+      "Premium production target: billion-dollar food-ad polish",
+      "Beat map:",
+      "sauce being drizzled into the pita"
+    ],
+    "bannedPatterns": [
+      "hero plate lock-off",
+      "\"title\"",
+      "\"shot_list\"",
+      "\"restaurant_context\"",
+      "\"physical_continuity_contract\""
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true
+  }
+}

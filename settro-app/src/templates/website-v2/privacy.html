@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - {{BUSINESS_NAME}}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #5865F2;
+      --primary-dark: #4752C4;
+      --text-dark: #29293a;
+      --text-muted: #828590;
+      --bg-light: #FCF6FF;
+      --bg-white: #ffffff;
+      --border-color: #ddd;
+      --link-color: #155eef;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Roboto', 'Open Sans', sans-serif;
+      color: var(--text-dark);
+      background-color: #ffffff;
+      line-height: 1.8;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* Navigation */
+    .navbar {
+      background: var(--bg-white);
+      padding: 1rem 2rem;
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 1170px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+    }
+
+    .nav-menu {
+      display: flex;
+      gap: 0.5rem;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      padding: 0.5rem 1rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      transition: color 0.3s;
+    }
+
+    .nav-menu a:hover { color: var(--primary); }
+
+    /* Content */
+    .page-header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      background: var(--bg-white);
+    }
+
+    .page-header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .effective-date {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+      background-color: #ffffff;
+    }
+
+    .content p {
+      margin-bottom: 1rem;
+    }
+
+    .content h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 2rem 0 1rem;
+      text-align: center;
+    }
+
+    .content strong {
+      font-weight: 600;
+    }
+
+    .highlight-box {
+      background: #fff3cd;
+      padding: 1rem 1.5rem;
+      border-radius: 8px;
+      margin: 1.5rem 0;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-white);
+      padding: 2.5rem 2rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .footer-container {
+      max-width: 1170px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .footer-logo img { max-width: 150px; }
+
+    .footer-social { text-align: center; }
+
+    .footer-social a {
+      display: inline-block;
+      margin: 0 0.5rem;
+      color: var(--text-muted);
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+
+    .footer-social a:hover { color: var(--primary); }
+
+    .footer-links { text-align: right; }
+
+    .footer-links a {
+      display: block;
+      color: var(--link-color);
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-links a:hover { text-decoration: underline; }
+
+    .footer-copyright {
+      text-align: right;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .page-header h1 { font-size: 1.8rem; }
+      .nav-menu { flex-wrap: wrap; justify-content: center; }
+      .nav-menu a { font-size: 0.85rem; padding: 0.4rem 0.6rem; }
+      .footer-container { grid-template-columns: 1fr; text-align: center; }
+      .footer-logo, .footer-links { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="{{NAV_HOME}}">HOME</a></li>
+        <li><a href="{{NAV_PRIVACY}}">PRIVACY</a></li>
+        <li><a href="{{NAV_TERMS}}">TERMS OF SERVICE</a></li>
+        <li><a href="{{NAV_ABOUT}}">ABOUT US</a></li>
+        <li><a href="{{NAV_CONTACT}}">CONTACT US</a></li>
+        {{#if MENU_URL}}<li><a href="{{MENU_URL}}" target="_blank">MENU</a></li>{{/if}}
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="page-header">
+    <h1>Privacy Policy - {{BUSINESS_NAME}}</h1>
+    <p class="effective-date">Effective Date: {{EFFECTIVE_DATE}}</p>
+  </header>
+
+  <!-- Content -->
+  <main class="content">
+    <p>{{BUSINESS_NAME}} ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you interact with our website, services, and SMS messaging program.</p>
+
+    <h2>Information Collection</h2>
+    <p>We collect personal information that you voluntarily provide when you interact with our website, place orders, subscribe to our SMS services, or contact customer support. This information may include:</p>
+    <p><strong>Contact Information:</strong> Name, phone number, and email address</p>
+    <p><strong>SMS Information:</strong> Information provided when you opt into our text messaging program, including message content and consent records</p>
+
+    <h2>How We Use Your Information</h2>
+    <p>We use the information we collect for the following purposes only:</p>
+    <p>To communicate with you, including order updates, pickup or delivery notifications, and customer service messages</p>
+    {{#if MARKETING_CONSENT_ENABLED}}<p>To send promotional messages only when separate marketing consent is provided</p>{{/if}}
+    <p>To improve our services and customer experience</p>
+    <p>To respond to inquiries, requests, or support needs</p>
+
+    <h2>Mobile Information Privacy</h2>
+    <div class="highlight-box">
+      <p><strong>No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</strong></p>
+    </div>
+
+    <h2>Text Messaging Data Protection</h2>
+    <p>Text messaging originator opt-in data and consent will <strong>not</strong> be shared with any third parties, except with trusted service providers (such as SMS aggregators or platform providers) solely to deliver our text messaging services.</p>
+
+    <h2>Opt-In SMS Information</h2>
+    <p>We value your privacy and do not sell, rent, or share your opted-in SMS information with third parties or affiliates for marketing purposes. Your phone number and SMS-related data will only be used to provide messages you have consented to receive, unless disclosure is required by law.</p>
+    <p>By submitting your phone number and opting in, you authorize {{BUSINESS_NAME}} to send you text messages based on this cadence: {{SMS_CADENCE_LANGUAGE}}</p>
+    <p><strong>Message and data rates may apply.</strong></p>
+    <p>You may opt out at any time by replying one of these keywords: <strong>{{OPT_OUT_KEYWORDS}}</strong>.</p>
+
+    <div class="highlight-box">
+      <p><strong>No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</strong></p>
+    </div>
+
+    <h2>Information Usage</h2>
+    <p>Information may be shared with subcontractors or service providers strictly for operational support (such as customer service or SMS delivery)</p>
+    <p>All other use cases exclude SMS opt-in data and consent, which will not be shared</p>
+
+    <h2>Data Security</h2>
+    <p>We use reasonable administrative, technical, and physical safeguards designed to protect your personal information from unauthorized access, disclosure, alteration, or destruction.</p>
+
+    <h2>Cookies and Tracking Technologies</h2>
+    <p>We may use cookies or similar technologies to improve website functionality and user experience. You can manage cookie settings through your browser preferences.</p>
+
+    <h2>Your Rights and Choices</h2>
+    <p>You may request access to, updates to, or deletion of your personal information in accordance with applicable laws.</p>
+    <p>For assistance, please call <strong>{{PHONE_NUMBER}}</strong>.</p>
+
+    <h2>Updates to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect operational or legal changes. The most current version will always be available on our website.</p>
+    <p>Current compliance snapshot: <strong>{{COMPLIANCE_SNAPSHOT_VERSION}}</strong> ({{COMPLIANCE_SNAPSHOT_HASH}}).</p>
+
+    <h2>Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact:</p>
+    <p>Email: {{CONTACT_EMAIL}}</p>
+    <p>Phone: <strong>{{PHONE_NUMBER}}</strong></p>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="{{LOGO_URL}}" alt="{{BUSINESS_NAME}}">
+      </div>
+      <div class="footer-social">
+        {{#if FACEBOOK_URL}}<a href="{{FACEBOOK_URL}}" target="_blank" rel="noopener"><i class="fab fa-facebook"></i></a>{{/if}}
+        {{#if INSTAGRAM_URL}}<a href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>{{/if}}
+        {{#if YELP_URL}}<a href="{{YELP_URL}}" target="_blank" rel="noopener"><i class="fab fa-yelp"></i></a>{{/if}}
+      </div>
+      <div class="footer-links">
+        <a href="{{NAV_TERMS}}">Terms of Service</a>
+        <a href="{{NAV_PRIVACY}}">Privacy Policy</a>
+        <p class="footer-copyright">&copy; Copyright {{CURRENT_YEAR}}. {{BUSINESS_NAME}}. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "selectedCreativeMode": "Punchy Fast",
+  "input": {
+    "existingCreativePackage": {
+      "question_answers": {
+        "creative_mode": "Punchy Fast",
+        "creative_refinement": "Make it fast and bold."
+      }
+    },
+    "recentMessages": [
+      {
+        "role": "user",
+        "content": "Make it fast and bold."
+      },
+      {
+        "role": "assistant",
+        "content": "I can keep it punchy or pivot."
+      },
+      {
+        "role": "user",
+        "content": "Actually switch to a slower birdseye ASMR assembly with a quiet bite payoff."
+      }
+    ]
+  },
+  "expectations": {
+    "preservedPatterns": ["slower|slow", "birdseye", "asmr", "bite"],
+    "bannedPatterns": [
+      "fast-cut hype",
+      "viral-first with conversion lock"
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true,
+    "historyUsed": false,
+    "researchUsed": true,
+    "performanceDataAvailable": false,
+    "trendResearchAvailable": true
+  }
+}

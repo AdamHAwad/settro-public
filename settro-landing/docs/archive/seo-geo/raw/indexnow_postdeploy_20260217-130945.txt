@@ -1,0 +1,6 @@
+
+> frontend2@0.0.0 seo:indexnow
+> node scripts/indexnow-submit.mjs
+
+https://api.indexnow.org/indexnow -> 200 (ok)
+https://www.bing.com/indexnow -> 200 (ok)

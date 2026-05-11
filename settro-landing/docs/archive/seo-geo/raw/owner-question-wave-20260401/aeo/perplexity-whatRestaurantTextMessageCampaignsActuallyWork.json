@@ -1,0 +1,17 @@
+{
+  "routeKey": "whatRestaurantTextMessageCampaignsActuallyWork",
+  "cluster": "campaignsRetentionReporting",
+  "prompt": "What restaurant text message campaigns actually work?",
+  "platform": "perplexity",
+  "cited": false,
+  "citedRoute": "",
+  "intendedRoute": "/what-restaurant-text-message-campaigns-actually-work",
+  "intendedRouteCited": false,
+  "topNonSettroSources": "merchants.doordash.com|www.superphone.io|www.perplexity.com",
+  "classification": "not_cited_but_extractable",
+  "screenshotPath": "<repo>/settro-landing/docs/seo-geo/raw/owner-question-wave-20260401/aeo/perplexity-whatRestaurantTextMessageCampaignsActuallyWork.png",
+  "aiSignal": true,
+  "resultUrl": "https://www.perplexity.ai/search/what-restaurant-text-message-c-B.ZsEVfxS0ypBCZwawf2HQ",
+  "pageTitle": "What restaurant text message campaigns actually work?",
+  "excerpt": "Search\n⌥⌘1\nComputer\n⌥⌘2\nNew thread\n⌘K\nHistory\nDiscover\nSpaces\nFinance\nHealth\nMore\nHistory\nWhat restaurant text message campaigns actually work?\nAnswer\nLinks\nImages\nShare\nDownload Comet\nWhat restaurant text message campaigns actually work?\n\nEffective restaurant text message campaigns leverage high open rates—around 98%—to drive immediate action like reservations or orders.\nget.chownow\n+1\n\nKey Strategies\n\nInclude clear calls to action, such as \"Tap to order now\" or \"Reply YES to confirm,\" to make messages purposeful. Personalize with customer data, like loyalty progress (\"You're 1 order from your reward!\"), and segment lists for relevance. Keep texts short, casual—like a friend texting—and time them for peak hunger hours, such as 11 AM for lunch specials.\nmerchants.doordash\n+3\n\nProven Campaigns\n\nLoyalty reminders: Boost repeat orders; Green Tomato Grill saw a 13% digital order lift and 1.4x reordering from app users.\nmerchants.doordash\n\nReservation confirmations: Reduce no-shows with messages like \"Reply YES for 7 PM table,\" filling off-peak slots.\nsevenrooms\n+1\n\nFlash promotions: Time-sensitive deals (\"$9.99 lunch combo today!\") drive foot traffic without social media reliance.\nsuperphone\n\nBest Practices\n\nSend 2-4 texts monthly to avoid fatigue, include your restaurant name for recognition, and test timing like weekends for brunch alerts. Pair with POS data for targeted upsells, such as \"Loved that item? Try this combo,\" yielding strong ROI like $1,800 per campaign.\nolo\n+1\n\n10 sources\nFollow-ups\nWhat are the best SMS platforms for restaurants in 2026\nHow to write high-converting SMS copy for restaurants\nExamples of failed restaurant text campaigns and why\nHow to comply with SMS marketing regulations like TCPA\nStep-by-step guide to segmenting customers for SMS\n\n\n\n\nAsk a follow-up\nModel\nSign up below to unlock the full potential of Perplexity\nBy continuing, you agree to our privacy policy.\nBack home\nContinue with Google\nContinue with Apple\nContinue with email\nSingle sign-on (SSO)"
+}

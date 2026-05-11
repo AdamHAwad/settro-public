@@ -1,0 +1,17 @@
+{
+  "routeKey": "doINeedAnotherTabletForRestaurantOnlineOrdering",
+  "cluster": "onlineOrderingIntegrations",
+  "prompt": "Do I need another tablet for restaurant online ordering?",
+  "platform": "perplexity",
+  "cited": false,
+  "citedRoute": "",
+  "intendedRoute": "/do-i-need-another-tablet-for-restaurant-online-ordering",
+  "intendedRouteCited": false,
+  "topNonSettroSources": "get.chownow.com|www.perplexity.com",
+  "classification": "not_cited_but_extractable",
+  "screenshotPath": "<repo>/settro-landing/docs/seo-geo/raw/owner-question-wave-20260401/aeo/perplexity-doINeedAnotherTabletForRestaurantOnlineOrdering.png",
+  "aiSignal": true,
+  "resultUrl": "https://www.perplexity.ai/search/do-i-need-another-tablet-for-r-52eRyM.5S_e4yTmzjQ8zYA",
+  "pageTitle": "Do I need another tablet for restaurant online ordering?",
+  "excerpt": "Search\n⌥⌘1\nComputer\n⌥⌘2\nNew thread\n⌘K\nHistory\nDiscover\nSpaces\nFinance\nHealth\nMore\nHistory\nDo I need another tablet for restaurant online ordering?\nAnswer\nLinks\nImages\nShare\nDownload Comet\nDo I need another tablet for restaurant online ordering?\n\nNo, you likely don't need another tablet for restaurant online ordering. Many solutions integrate orders from apps like Uber Eats and DoorDash into a single device or your existing POS system, avoiding extra hardware.\nvgrubs\n+2\n\nKey Options\n\nUnified apps: Tools like vTablet or Otter combine multiple delivery platforms on one tablet or screen, printing orders automatically without switching devices.\nreddit\n+1\n\nPOS integration: Systems such as Chowly, SpotOn, or Toast pull all online orders into your main POS, eliminating third-party tablets entirely.\nget.chownow\n+1\n\nStart small: One dedicated screen often suffices for most restaurants, scaling only with high volume.\nget.chownow\n\nWhen to Add One\n\nConsider a dedicated tablet if you lack POS integration and handle many platforms separately, but aggregation software usually makes it unnecessary. Check your current setup first—many delivery apps work on shared devices with printers.\ndcrs\n+1\n\n10 sources\nFollow-ups\nWhat are the best unified apps for managing multiple delivery platforms\nHow to set up online ordering on an existing tablet\nWhat printers are needed for delivery app orders\nDo DoorDash or UberEats provide free tablets\nWhat are costs of dedicated restaurant ordering tablets\n\n\n\n\nAsk a follow-up\nModel\nSign up below to unlock the full potential of Perplexity\nBy continuing, you agree to our privacy policy.\nBack home\nContinue with Google\nContinue with Apple\nContinue with email\nSingle sign-on (SSO)"
+}

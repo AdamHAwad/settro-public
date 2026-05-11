@@ -1,0 +1,32 @@
+=== / ===
+<title>AI Ordering For Restaurants | Settro Missed Call Recovery
+<meta name="description" content="Settro turns missed calls into confirmed restaurant orders using AI SMS and social messaging workflows that connect directly to your POS.
+<link rel="canonical" href="https://settro.net/
+<meta property="og:title" content="Settro: AI Ordering and Missed-Call Recovery for Restaurants
+<meta name="twitter:title" content="Settro AI Ordering For Restaurants
+"@type":"Answer "@type":"ContactPoint "@type":"FAQPage "@type":"ImageObject "@type":"Offer "@type":"Organization "@type":"Question "@type":"SoftwareApplication "@type":"SpeakableSpecification "@type":"WebPage "@type":"WebSite 
+
+=== /calculator ===
+<title>Restaurant Missed Call Revenue Loss Calculator | Settro
+<meta name="description" content="Estimate monthly and annual restaurant revenue loss from missed calls, then model how AI missed-call recovery can improve conversion.
+<link rel="canonical" href="https://settro.net/calculator
+<meta property="og:title" content="Settro Revenue Loss Calculator for Restaurants
+<meta name="twitter:title" content="Restaurant Missed Call Revenue Calculator
+"@type":"BreadcrumbList "@type":"ImageObject "@type":"ListItem "@type":"Organization "@type":"SpeakableSpecification "@type":"WebPage "@type":"WebSite 
+
+=== /privacy ===
+<title>Restaurant AI Privacy Policy | Settro
+<meta name="description" content="Read Settro's privacy policy for restaurant AI ordering, SMS consent handling, and customer data protection practices.
+<link rel="canonical" href="https://settro.net/privacy
+<meta property="og:title" content="Settro Privacy Policy
+<meta name="twitter:title" content="Settro Privacy Policy
+"@type":"BreadcrumbList "@type":"ImageObject "@type":"ListItem "@type":"Organization "@type":"SpeakableSpecification "@type":"WebPage "@type":"WebSite 
+
+=== /terms ===
+<title>Restaurant AI Terms Of Service | Settro
+<meta name="description" content="Review Settro's terms of service, compliance obligations, messaging policies, billing terms, and legal responsibilities.
+<link rel="canonical" href="https://settro.net/terms
+<meta property="og:title" content="Settro Terms of Service
+<meta name="twitter:title" content="Settro Terms of Service
+"@type":"BreadcrumbList "@type":"ImageObject "@type":"ListItem "@type":"Organization "@type":"SpeakableSpecification "@type":"WebPage "@type":"WebSite 
+

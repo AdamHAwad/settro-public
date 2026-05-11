@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - {{BUSINESS_NAME}}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #5865F2;
+      --primary-dark: #4752C4;
+      --text-dark: #29293a;
+      --text-muted: #828590;
+      --bg-light: #FCF6FF;
+      --bg-white: #ffffff;
+      --border-color: #ddd;
+      --link-color: #155eef;
+      --error-color: #e53e3e;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Roboto', 'Open Sans', sans-serif;
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    a { color: var(--link-color); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Navigation */
+    .navbar {
+      background: var(--bg-white);
+      padding: 1rem 2rem;
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 1170px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+    }
+
+    .nav-menu {
+      display: flex;
+      gap: 0.5rem;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      padding: 0.5rem 1rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      transition: color 0.3s;
+    }
+
+    .nav-menu a:hover { color: var(--primary); text-decoration: none; }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('{{HERO_IMAGE_URL}}') center/cover no-repeat;
+      padding: 4rem 1rem;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-subtitle {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 0.5rem;
+      color: var(--error-color);
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+
+    /* Form Section */
+    .form-section {
+      padding: 0 1rem 3rem;
+      margin-top: -2rem;
+    }
+
+    .status-banner {
+      width: 100%;
+      margin: 0 0 1rem 0;
+      padding: 0.95rem 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      border: 1px solid transparent;
+      display: none;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+    }
+
+    .status-banner.success {
+      background: rgba(220, 252, 231, 0.96);
+      color: #14532d;
+      border-color: rgba(22, 163, 74, 0.45);
+    }
+
+    .form-container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--bg-white);
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .form-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 0.4rem;
+    }
+
+    .form-group label .required {
+      color: var(--error-color);
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .checkbox-group {
+      margin: 1.25rem 0;
+    }
+
+    .checkbox-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .checkbox-item input[type="checkbox"] {
+      margin-top: 0.25rem;
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+
+    .checkbox-item label {
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      cursor: pointer;
+      line-height: 1.4;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 1rem;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .form-links {
+      text-align: center;
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .form-links a {
+      margin: 0 0.25rem;
+    }
+
+    /* Map Section */
+    .map-section {
+      padding: 2rem 1rem;
+      background: var(--bg-white);
+    }
+
+    .map-container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 400px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-white);
+      padding: 2.5rem 2rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .footer-container {
+      max-width: 1170px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .footer-logo img { max-width: 150px; }
+    .footer-social { text-align: center; }
+
+    .footer-social a {
+      display: inline-block;
+      margin: 0 0.5rem;
+      color: var(--text-muted);
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+
+    .footer-social a:hover { color: var(--primary); text-decoration: none; }
+    .footer-links { text-align: right; }
+
+    .footer-links a {
+      display: block;
+      color: var(--link-color);
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-copyright {
+      text-align: right;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 1.8rem; }
+      .nav-menu { flex-wrap: wrap; justify-content: center; }
+      .nav-menu a { font-size: 0.85rem; padding: 0.4rem 0.6rem; }
+      .footer-container { grid-template-columns: 1fr; text-align: center; }
+      .footer-logo, .footer-links { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="{{NAV_HOME}}">HOME</a></li>
+        <li><a href="{{NAV_PRIVACY}}">PRIVACY</a></li>
+        <li><a href="{{NAV_TERMS}}">TERMS OF SERVICE</a></li>
+        <li><a href="{{NAV_ABOUT}}">ABOUT US</a></li>
+        <li><a href="{{NAV_CONTACT}}">CONTACT US</a></li>
+        {{#if MENU_URL}}<li><a href="{{MENU_URL}}" target="_blank">MENU</a></li>{{/if}}
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <p class="hero-subtitle">WE ARE HERE FOR YOU!</p>
+    <h1>Contact us!</h1>
+  </section>
+
+  <!-- Form Section -->
+  <section class="form-section">
+    <div class="form-container">
+      <div id="contact-status-banner" class="status-banner success">Success!</div>
+      <h2 class="form-title">{{BUSINESS_NAME}} - Reminder & Notification List</h2>
+
+      <form id="contact-form" action="{{CONTACT_FORM_ACTION_URL}}" method="POST">
+        <input type="hidden" name="slug" value="{{SLUG}}">
+        <input type="hidden" name="return_url" value="{{CONTACT_RETURN_URL}}">
+        <input type="hidden" name="consent_version" value="{{CONSENT_VERSION}}">
+        <input type="hidden" name="consent_source" value="{{CONSENT_SOURCE}}">
+        <div class="form-group">
+          <label>First Name <span class="required">*</span></label>
+          <input type="text" name="first_name" placeholder="First Name" required>
+        </div>
+        <div class="form-group">
+          <label>Last Name <span class="required">*</span></label>
+          <input type="text" name="last_name" placeholder="Last Name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" name="phone" placeholder="Phone">
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="Email">
+        </div>
+
+        <div class="checkbox-group">
+          <div class="checkbox-item">
+            <input type="checkbox" id="sms-consent" name="sms_consent">
+            <label for="sms-consent">{{SMS_CONSENT_TEXT}}</label>
+          </div>
+
+          {{#if MARKETING_CONSENT_ENABLED}}
+          <div class="checkbox-item">
+            <input type="checkbox" id="marketing-consent" name="marketing_consent">
+            <label for="marketing-consent">{{MARKETING_CONSENT_TEXT}}</label>
+          </div>
+          {{/if}}
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="submit-btn">Submit</button>
+
+        <div id="form-message" style="display: none; margin-top: 1rem; padding: 1rem; border-radius: 4px; text-align: center;"></div>
+
+        <div class="form-links">
+          <a href="{{NAV_PRIVACY}}">Privacy Policy</a> | <a href="{{NAV_TERMS}}">Terms of Service</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      const form = document.getElementById('contact-form');
+      if (!form) return;
+
+      const submitBtn = document.getElementById('submit-btn');
+      const params = new URLSearchParams(window.location.search);
+      const status = params.get('contact_status');
+      const error = params.get('contact_error');
+
+      if (status === 'success') {
+        showStatusBanner('Success!');
+        form.reset();
+      } else if (status === 'error') {
+        showMessage(error || 'Unable to submit form. Please try again.', 'error');
+      }
+
+      form.addEventListener('submit', function (e) {
+        const firstName = form.querySelector('input[name="first_name"]').value.trim();
+        const lastName = form.querySelector('input[name="last_name"]').value.trim();
+        const phone = form.querySelector('input[name="phone"]').value.trim();
+        const email = form.querySelector('input[name="email"]').value.trim();
+        const smsConsent = form.querySelector('input[name="sms_consent"]');
+        const marketingConsent = form.querySelector('input[name="marketing_consent"]');
+
+        if (!firstName || !lastName) {
+          e.preventDefault();
+          showMessage('Please enter your first and last name.', 'error');
+          return;
+        }
+
+        if (!phone && !email) {
+          e.preventDefault();
+          showMessage('Please provide either a phone number or email address.', 'error');
+          return;
+        }
+
+        if (smsConsent && smsConsent.checked && !phone) {
+          e.preventDefault();
+          showMessage('Please provide a phone number when consenting to SMS notifications.', 'error');
+          return;
+        }
+
+        if (phone && smsConsent && !smsConsent.checked) {
+          e.preventDefault();
+          showMessage('Please check the SMS consent box to sign up with a phone number.', 'error');
+          return;
+        }
+
+        if (marketingConsent && marketingConsent.checked && (!phone || !smsConsent || !smsConsent.checked)) {
+          e.preventDefault();
+          showMessage('Please provide a phone number and accept SMS consent before opting into marketing messages.', 'error');
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting...';
+      });
+
+      function showMessage(text, type) {
+        const messageDiv = document.getElementById('form-message');
+        messageDiv.textContent = text;
+        messageDiv.style.display = 'block';
+        messageDiv.style.backgroundColor = type === 'success' ? '#d4edda' : '#f8d7da';
+        messageDiv.style.color = type === 'success' ? '#155724' : '#721c24';
+        messageDiv.style.border = type === 'success' ? '1px solid #c3e6cb' : '1px solid #f5c6cb';
+      }
+
+      function showStatusBanner(text) {
+        const banner = document.getElementById('contact-status-banner');
+        if (!banner) return;
+        banner.textContent = text;
+        banner.style.display = 'block';
+      }
+    })();
+  </script>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps?q={{FULL_ADDRESS_ENCODED}}&output=embed"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="{{LOGO_URL}}" alt="{{BUSINESS_NAME}}">
+      </div>
+      <div class="footer-social">
+        {{#if FACEBOOK_URL}}<a href="{{FACEBOOK_URL}}" target="_blank" rel="noopener"><i class="fab fa-facebook"></i></a>{{/if}}
+        {{#if INSTAGRAM_URL}}<a href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>{{/if}}
+        {{#if YELP_URL}}<a href="{{YELP_URL}}" target="_blank" rel="noopener"><i class="fab fa-yelp"></i></a>{{/if}}
+      </div>
+      <div class="footer-links">
+        <a href="{{NAV_TERMS}}">Terms of Service</a>
+        <a href="{{NAV_PRIVACY}}">Privacy Policy</a>
+        <p class="footer-copyright">&copy; Copyright {{CURRENT_YEAR}}. {{BUSINESS_NAME}}. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

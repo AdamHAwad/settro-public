@@ -1,0 +1,1099 @@
+{
+  "missedCallSoftware": {
+    "eyebrow": "Missed-call recovery",
+    "title": "Missed call text back software for restaurants",
+    "lead": "Settro helps restaurants reply instantly after a missed call, continue the order by text, and push the finished order into the POS without forcing staff to re-key it during service.",
+    "quickTakeItems": [
+      "An automatic text goes out right after the restaurant misses a call.",
+      "The customer can place the order in plain English by text instead of calling back repeatedly.",
+      "The AI reads menu items, modifiers, and special requests before building the cart.",
+      "The customer reviews the order summary before payment or kitchen handoff."
+    ],
+    "secondaryCta": {
+      "label": "Use the revenue calculator",
+      "path": "/calculator"
+    },
+    "fitItems": [
+      "Restaurants that lose orders when the phone rings during lunch or dinner rush.",
+      "Operators that want direct-order recovery without paying marketplace commissions on every order.",
+      "Teams already using Square or Clover and trying to keep order operations in one workflow."
+    ],
+    "steps": [
+      {
+        "title": "Catch the missed call fast",
+        "body": "If the team cannot answer, Settro texts the caller right away and invites them to continue the order by text."
+      },
+      {
+        "title": "Handle the ordering conversation",
+        "body": "The customer can send items, modifiers, and special requests in normal language instead of navigating a rigid menu flow."
+      },
+      {
+        "title": "Confirm before the order moves forward",
+        "body": "The customer sees a full summary before the order is finalized so mistakes can be corrected before the kitchen acts on it."
+      }
+    ],
+    "checklistItems": [
+      "Speed of first response after a missed call",
+      "Ability to handle real modifiers and special instructions",
+      "POS handoff instead of manual re-entry",
+      "Clear customer confirmation before payment or prep",
+      "Month-to-month pricing instead of long lock-in"
+    ],
+    "comparisonRows": [
+      {
+        "criterion": "After-hours or rush-hour response",
+        "generic": "Simple autoresponder that just says the business missed the call",
+        "settro": "Immediate text-back plus an order-ready conversation flow"
+      },
+      {
+        "criterion": "Order capture",
+        "generic": "Customer still has to call again or wait for staff",
+        "settro": "Customer can continue the order by text in the same moment"
+      },
+      {
+        "criterion": "Operations",
+        "generic": "Staff often re-enter details manually",
+        "settro": "Order details are structured for the restaurant workflow"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does this only send a text, or can it actually take the order?",
+        "answer": "The goal is not a bare autoresponder. Settro is positioned to let the customer keep ordering by text and move the conversation toward a confirmed order."
+      },
+      {
+        "question": "What if the caller has a complicated order?",
+        "answer": "Settro is designed around normal restaurant ordering language, including modifiers and special requests, with a confirmation step before the order is finalized."
+      },
+      {
+        "question": "Why not just send callers to a marketplace app?",
+        "answer": "Many operators want to recover the direct order, keep the customer relationship, and avoid adding another commission-driven ordering channel."
+      }
+    ],
+    "bridgeSection": {
+      "title": "How missed-call recovery fits the broader demand workflow",
+      "intro": "Phone recovery is one direct-order entry point, not the only one. Settro's broader operating model is that demand can start on the phone, by text, or through social messages and still land in the same restaurant workflow.",
+      "items": [
+        "A guest may start by phone when they want a quick direct order or have a custom request.",
+        "Another guest may start from Instagram or Facebook after seeing a promo reel or post.",
+        "The point is to route both conversations into one cleaner order flow instead of managing separate systems."
+      ]
+    },
+    "relatedQuestions": [
+      "stopLosingPhoneOrdersDuringRush",
+      "missedCallTextBackWorthIt",
+      "missedCallTextBackVsVoicemail",
+      "takeOrdersByTextAfterMissedCall",
+      "measureLostPhoneOrderRevenue"
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant phone ordering system",
+        "path": "/restaurant-phone-ordering-system"
+      },
+      {
+        "label": "Revenue loss calculator",
+        "path": "/calculator"
+      },
+      {
+        "label": "Square online ordering for restaurants",
+        "path": "/square-online-ordering-for-restaurants"
+      },
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context around restaurant ordering and off-premises demand."
+      },
+      {
+        "label": "Stanford AI Index 2025",
+        "href": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+        "note": "Reference point for current business AI adoption and deployment."
+      },
+      {
+        "label": "Settro missed-call recovery playbook",
+        "href": "https://settro.net/settro-missed-call-recovery-playbook.pdf",
+        "note": "Settro's public operator-facing resource for the workflow."
+      },
+      {
+        "label": "Settro social media ordering page",
+        "href": "https://settro.net/social-media-ordering-for-restaurants",
+        "note": "Public workflow page showing that direct-order demand can also originate in Instagram and Facebook messages."
+      }
+    ]
+  },
+  "phoneOrderingSystem": {
+    "eyebrow": "Phone ordering",
+    "title": "Restaurant phone ordering system",
+    "lead": "A restaurant phone ordering system should do more than ring at the host stand. Settro is built to turn missed calls into text conversations, keep orders moving, and keep the operation anchored to the restaurant's POS.",
+    "quickTakeItems": [
+      "Phone demand still matters when guests want a direct order, have a custom request, or need quick clarification.",
+      "Missed calls should not become dead ends when the kitchen and front counter are busy.",
+      "A usable system needs structured order capture, not just voicemail or a generic call tree.",
+      "The workflow should reduce interruptions for staff instead of adding another tablet or inbox."
+    ],
+    "secondaryCta": {
+      "label": "Use the revenue calculator",
+      "path": "/calculator"
+    },
+    "fitItems": [
+      "Counter-service or takeout-heavy restaurants that still rely on phone ordering.",
+      "Operators whose staff cannot answer every call during peak windows.",
+      "Teams trying to keep direct orders in the same operational workflow as POS activity."
+    ],
+    "steps": [
+      {
+        "title": "Keep the order alive after the missed call",
+        "body": "Instead of forcing the guest to redial, the system can continue the conversation over text right after the missed call."
+      },
+      {
+        "title": "Guide the guest through the actual order",
+        "body": "The important part is handling menu questions, modifiers, and special requests cleanly enough that the order is still usable."
+      },
+      {
+        "title": "Hand off a cleaner order to operations",
+        "body": "The system should reduce staff interruption and avoid duplicate entry whenever possible."
+      }
+    ],
+    "checklistItems": [
+      "Can the system recover missed calls instead of just logging them?",
+      "Can it support a real ordering conversation rather than a static menu tree?",
+      "Does it help staff stay in service mode during rush periods?",
+      "Does it align with direct-order economics instead of pushing every order to a third party?"
+    ],
+    "comparisonRows": [
+      {
+        "criterion": "Phone coverage",
+        "generic": "Voicemail, hold music, or a basic phone tree",
+        "settro": "Missed-call recovery that keeps the order moving by text"
+      },
+      {
+        "criterion": "Order details",
+        "generic": "Staff handles them manually on callback",
+        "settro": "Conversation is structured around the guest's order and confirmation"
+      },
+      {
+        "criterion": "Rush-hour operations",
+        "generic": "Calls pile up when staff is tied up on the floor or line",
+        "settro": "Guests can continue without waiting for the next available team member"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why invest in phone ordering if we already have online ordering?",
+        "answer": "Phone ordering still captures guests who prefer direct contact, need help with a custom order, or call during moments when they expect an immediate human response."
+      },
+      {
+        "question": "Does this replace staff?",
+        "answer": "The practical goal is not to remove the team. It is to reduce unnecessary interruptions and keep straightforward orders from being lost."
+      },
+      {
+        "question": "What should restaurants measure first?",
+        "answer": "Start with missed-call volume, response speed, recovered-order count, and how often staff still have to re-enter phone orders manually."
+      }
+    ],
+    "bridgeSection": {
+      "title": "How phone ordering connects to social ordering",
+      "intro": "Restaurants do not need separate operating logic for phone demand and social demand. The stronger setup keeps both in one order system, with different entry points but the same operational destination.",
+      "items": [
+        "Phone demand often starts when a guest wants speed, clarification, or a direct human-feeling touchpoint.",
+        "Social demand often starts after a reel, post, or DM question creates intent.",
+        "Settro's broader value is keeping both conversations usable enough to become structured restaurant orders."
+      ]
+    },
+    "relatedQuestions": [
+      "stopLosingPhoneOrdersDuringRush",
+      "missedCallTextBackWorthIt",
+      "missedCallTextBackVsVoicemail",
+      "takeOrdersByTextAfterMissedCall",
+      "measureLostPhoneOrderRevenue"
+    ],
+    "relatedResources": [
+      {
+        "label": "Missed call text back software for restaurants",
+        "path": "/missed-call-text-back-software-for-restaurants"
+      },
+      {
+        "label": "Revenue loss calculator",
+        "path": "/calculator"
+      },
+      {
+        "label": "Clover online ordering for restaurants",
+        "path": "/clover-online-ordering-for-restaurants"
+      },
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Context on direct ordering and restaurant operating conditions."
+      },
+      {
+        "label": "Stanford AI Index 2025",
+        "href": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+        "note": "Context for how operators evaluate automation and AI-enabled workflows."
+      },
+      {
+        "label": "Settro missed-call recovery playbook",
+        "href": "https://settro.net/settro-missed-call-recovery-playbook.pdf",
+        "note": "Public workflow framing for how missed-call recovery fits a restaurant operation."
+      },
+      {
+        "label": "Settro AI video generator page",
+        "href": "https://settro.net/ai-video-generator-for-restaurants",
+        "note": "Public product page showing how social content can feed into the same direct-order system."
+      }
+    ]
+  },
+  "squareOnlineOrdering": {
+    "eyebrow": "Square integration",
+    "title": "Square online ordering for restaurants",
+    "lead": "If your restaurant runs on Square, the key question is not only whether guests can order online. It is whether missed calls, text conversations, and direct-message orders can stay connected to the same operational workflow instead of forcing staff to juggle disconnected channels.",
+    "quickTakeItems": [
+      "Square restaurants still lose direct orders when calls go unanswered during service.",
+      "Guests often start with the phone, then are willing to finish by text if the response is fast enough.",
+      "A stronger Square workflow keeps the order close to the restaurant's core system instead of adding one more disconnected ordering surface.",
+      "Settro publicly states that Square is a live integration today."
+    ],
+    "secondaryCta": {
+      "label": "See the broader online-ordering hub",
+      "path": "/restaurant-online-ordering-system"
+    },
+    "fitItems": [
+      "Restaurants already operating on Square and trying to recover missed direct orders.",
+      "Teams that want missed-call recovery and text ordering without adding per-order commission pressure.",
+      "Operators looking for a cleaner way to handle guest conversations alongside the POS."
+    ],
+    "steps": [
+      {
+        "title": "Use Square as the operational anchor",
+        "body": "The strongest setup keeps ordering activity tied to the system the restaurant already uses for daily operations."
+      },
+      {
+        "title": "Recover demand whether it starts by phone or social message",
+        "body": "Instead of losing the order entirely, the guest gets a fast path to continue by text or inside an existing message conversation."
+      },
+      {
+        "title": "Reduce manual swivel-chair work",
+        "body": "The point is to keep the order flow cleaner for the team than a callback-and-retype process."
+      }
+    ],
+    "checklistItems": [
+      "Whether the workflow starts from a missed call instead of only a web menu",
+      "Whether menu modifiers and special requests stay usable",
+      "Whether the restaurant avoids another commission-heavy ordering dependency",
+      "Whether Square remains the center of the order operation"
+    ],
+    "comparisonRows": [
+      {
+        "criterion": "Direct-order recovery",
+        "generic": "Guest must go find another ordering channel alone",
+        "settro": "Missed-call recovery can keep the guest in motion immediately"
+      },
+      {
+        "criterion": "Operational fit",
+        "generic": "Separate inboxes or manual handoff",
+        "settro": "Designed around keeping ordering closer to the POS workflow"
+      },
+      {
+        "criterion": "Restaurant economics",
+        "generic": "Extra channel complexity with unclear margin impact",
+        "settro": "Built around direct-order recovery and flat monthly pricing"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is this just for web ordering on Square?",
+        "answer": "No. The opportunity here is the order that starts as a phone call or message and still needs to land cleanly in restaurant operations."
+      },
+      {
+        "question": "Why make a separate page for Square restaurants?",
+        "answer": "Because operators usually search in terms of the systems they already use. The workflow and buying questions are different when the POS is already chosen."
+      },
+      {
+        "question": "What should a Square operator verify during evaluation?",
+        "answer": "Response speed, modifier handling, staff workflow impact, and whether direct-order recovery stays aligned with the POS instead of becoming another manual process."
+      }
+    ],
+    "bridgeSection": {
+      "title": "Square workflow across phone, text, and social messages",
+      "intro": "For Square operators, the important question is not which channel sounds newest. It is whether phone calls, text replies, and Instagram or Facebook message demand can all stay close to the same operational system.",
+      "items": [
+        "A phone call can roll into a text-based order flow when the team misses it.",
+        "A reel or social post can trigger a DM conversation that stays closer to direct order intent.",
+        "Square should remain the operational anchor instead of forcing staff to juggle disconnected channels."
+      ]
+    },
+    "relatedQuestions": [
+      "howCanMyRestaurantGetMoreDirectOnlineOrders",
+      "whatIsTheBestOnlineOrderingSystemForSmallRestaurant",
+      "doesSquareOnlineOrderingWorkForRestaurants",
+      "doesCloverHaveOnlineOrderingForRestaurants",
+      "doINeedAnotherTabletForRestaurantOnlineOrdering"
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant online ordering system",
+        "path": "/restaurant-online-ordering-system"
+      },
+      {
+        "label": "Restaurant phone ordering system",
+        "path": "/restaurant-phone-ordering-system"
+      },
+      {
+        "label": "Missed call text back software for restaurants",
+        "path": "/missed-call-text-back-software-for-restaurants"
+      },
+      {
+        "label": "Revenue loss calculator",
+        "path": "/calculator"
+      },
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Settro homepage",
+        "href": "https://settro.net/",
+        "note": "Public confirmation that Square is a live integration and part of the core offering."
+      },
+      {
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context for off-premises and direct-order demand."
+      },
+      {
+        "label": "Settro missed-call recovery playbook",
+        "href": "https://settro.net/settro-missed-call-recovery-playbook.pdf",
+        "note": "Public guidance tied to Settro's direct-order recovery workflow."
+      },
+      {
+        "label": "Settro social media ordering page",
+        "href": "https://settro.net/social-media-ordering-for-restaurants",
+        "note": "Public page showing that the same ordering system can also start from Instagram and Facebook messages."
+      }
+    ]
+  },
+  "cloverOnlineOrdering": {
+    "eyebrow": "Clover integration",
+    "title": "Clover online ordering for restaurants",
+    "lead": "Clover operators usually do not need more disconnected ordering software. They need a workflow that keeps direct guest conversations moving, recovers missed calls, and fits the restaurant's existing operating system.",
+    "quickTakeItems": [
+      "Clover restaurants still miss revenue when the phone rings during service and no one can answer.",
+      "A direct-order workflow should keep guests moving instead of forcing them to restart the order somewhere else.",
+      "Settro publicly states that Clover is a live integration today.",
+      "The best implementation keeps the POS at the center while reducing manual callbacks and re-entry."
+    ],
+    "secondaryCta": {
+      "label": "See the broader online-ordering hub",
+      "path": "/restaurant-online-ordering-system"
+    },
+    "fitItems": [
+      "Restaurants that already use Clover and want better direct-order recovery.",
+      "Operators that want to capture more phone demand without adding third-party marketplace dependency.",
+      "Teams that need a clearer path from missed call to confirmed order."
+    ],
+    "steps": [
+      {
+        "title": "Recover the guest after the missed call",
+        "body": "Instead of hoping the guest calls again, the workflow gives them a quick next step by text."
+      },
+      {
+        "title": "Keep the order structured across message channels",
+        "body": "The ordering conversation needs to stay usable for a restaurant team dealing with modifiers, special requests, and service pressure, whether it starts by text or social DM."
+      },
+      {
+        "title": "Keep Clover close to the transaction flow",
+        "body": "The restaurant should not have to bounce between scattered systems just to recover a direct order."
+      }
+    ],
+    "checklistItems": [
+      "How quickly the guest hears back after a missed call",
+      "Whether the workflow supports real restaurant order complexity",
+      "Whether Clover stays central to operations",
+      "Whether the process reduces callback friction for staff and guests"
+    ],
+    "comparisonRows": [
+      {
+        "criterion": "Recovery path",
+        "generic": "Guest retries later or abandons the order",
+        "settro": "Guest can continue immediately by text"
+      },
+      {
+        "criterion": "Staff burden",
+        "generic": "Callback and manual cleanup",
+        "settro": "Cleaner operational handoff around the restaurant workflow"
+      },
+      {
+        "criterion": "Channel strategy",
+        "generic": "Another disconnected ordering surface",
+        "settro": "Direct-order recovery tied to the restaurant's existing system"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why focus on missed calls for Clover restaurants?",
+        "answer": "Because the missed call is often where direct-order revenue disappears first. If that part of the workflow is weak, the restaurant still leaks demand even with a good POS."
+      },
+      {
+        "question": "Is this only useful for large restaurant groups?",
+        "answer": "No. Smaller teams often feel the interruption cost most sharply because the same people are answering phones, serving guests, and keeping the line moving."
+      },
+      {
+        "question": "What makes this different from a generic online ordering add-on?",
+        "answer": "The operational difference is the recovery workflow around missed calls and text conversations, not just another menu page."
+      }
+    ],
+    "bridgeSection": {
+      "title": "Clover workflow across direct-order channels",
+      "intro": "Clover operators still need one operational center even when demand begins in different channels. The same system should be able to catch missed calls, continue by text, and handle social message intent without creating separate order silos.",
+      "items": [
+        "Phone demand can be recovered by text when the team misses the call.",
+        "Social demand can start in Instagram or Facebook messages after a post or reel creates interest.",
+        "Clover should remain central to the order workflow instead of becoming one more disconnected endpoint."
+      ]
+    },
+    "relatedQuestions": [
+      "howCanMyRestaurantGetMoreDirectOnlineOrders",
+      "whatIsTheBestOnlineOrderingSystemForSmallRestaurant",
+      "doesSquareOnlineOrderingWorkForRestaurants",
+      "doesCloverHaveOnlineOrderingForRestaurants",
+      "doINeedAnotherTabletForRestaurantOnlineOrdering"
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant online ordering system",
+        "path": "/restaurant-online-ordering-system"
+      },
+      {
+        "label": "Restaurant phone ordering system",
+        "path": "/restaurant-phone-ordering-system"
+      },
+      {
+        "label": "Missed call text back software for restaurants",
+        "path": "/missed-call-text-back-software-for-restaurants"
+      },
+      {
+        "label": "Revenue loss calculator",
+        "path": "/calculator"
+      },
+      {
+        "label": "AI video generator for restaurants",
+        "path": "/ai-video-generator-for-restaurants"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Settro homepage",
+        "href": "https://settro.net/",
+        "note": "Public confirmation that Clover is a live integration and part of the core offering."
+      },
+      {
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context for direct-order operations and demand."
+      },
+      {
+        "label": "Settro missed-call recovery playbook",
+        "href": "https://settro.net/settro-missed-call-recovery-playbook.pdf",
+        "note": "Public workflow framing for missed-call recovery."
+      },
+      {
+        "label": "Settro social media ordering page",
+        "href": "https://settro.net/social-media-ordering-for-restaurants",
+        "note": "Public page showing that direct-order conversations can also begin in Instagram and Facebook messages."
+      }
+    ]
+  },
+  "aiVideoGenerator": {
+    "eyebrow": "Promo reels",
+    "title": "AI video generator for restaurants",
+    "lead": "Settro turns a restaurant photo into a short-form promo reel in minutes so operators can publish fresh social content without booking a full custom video shoot every time they want to promote a menu item or offer.",
+    "quickTakeItems": [
+      "Upload a food photo and generate a short-form video from the Settro workflow.",
+      "The current product language already positions the feature around cinematic reels and direct publishing to Instagram and Facebook.",
+      "For many restaurants, this can reduce the need for outside editing help or repeated custom video shoots.",
+      "The strongest use case is not vanity content. It is creating more promotable moments that can lead directly into message-based ordering."
+    ],
+    "secondaryCta": {
+      "label": "See the reel-to-order playbook",
+      "path": "/restaurant-social-ordering-playbook"
+    },
+    "videoDemo": {
+      "title": "Watch a sample Settro promo reel",
+      "description": "This public demo video is included on the page so the reel workflow and the VideoObject markup point to a real watchable asset.",
+      "src": "/promo-reels-video-1.mp4",
+      "poster": "/promo-reels-image.jpg"
+    },
+    "proofSection": {
+      "title": "Public proof behind the reel workflow",
+      "intro": "This page now surfaces the public proof that already exists for Settro's reel workflow: a live demo asset, dashboard-driven publishing language, and the documented bridge from promo content into DM ordering.",
+      "cards": [
+        {
+          "eyebrow": "Public demo asset",
+          "title": "A real watchable promo reel is on-page",
+          "body": "The reel page includes a public video asset and VideoObject markup so the workflow is grounded in a real example instead of abstract copy."
+        },
+        {
+          "eyebrow": "Publishing workflow",
+          "title": "The public site already frames the feature around dashboard-based publishing",
+          "body": "Settro's homepage and reel page both describe generating short-form content and publishing it to Instagram and Facebook from the product workflow."
+        },
+        {
+          "eyebrow": "Commercial fit",
+          "title": "The public playbook ties reels to conversation and order intent",
+          "body": "Settro's social ordering playbook documents the reel-to-DM-to-order workflow so the reel story stays connected to direct-order behavior."
+        }
+      ]
+    },
+    "fitItems": [
+      "Restaurants that want more social content but do not have in-house editing bandwidth.",
+      "Operators who need faster campaign turnaround for specials, seasonal items, or limited-time offers.",
+      "Teams that want social content tied to a direct-order path instead of content that only drives passive views."
+    ],
+    "steps": [
+      {
+        "title": "Start with a usable menu or product image",
+        "body": "The workflow is designed around the reality that most restaurant operators already have photos on their phone, even if they do not have a full production setup."
+      },
+      {
+        "title": "Generate a short-form promo asset quickly",
+        "body": "Settro's public copy frames the result as a cinematic reel with automated motion and short-form formatting for Instagram and Facebook."
+      },
+      {
+        "title": "Publish where the audience already spends time",
+        "body": "The practical value is speed. Instead of waiting on a custom edit every time, the restaurant gets a faster path from idea to publishable creative."
+      }
+    ],
+    "checklistItems": [
+      "Whether a single photo can produce a usable social asset fast enough for normal restaurant marketing cadence",
+      "Whether the output is good enough for organic social publishing without extra editing work",
+      "Whether the workflow helps the restaurant promote specific items, not just brand aesthetics",
+      "Whether the content path connects to a direct-order or message-based conversion path afterward"
+    ],
+    "comparisonRows": [
+      {
+        "criterion": "Turnaround time",
+        "generic": "Book or brief an outside editor, then wait for revisions",
+        "settro": "Generate a short-form promo asset in minutes from the existing workflow"
+      },
+      {
+        "criterion": "Operational effort",
+        "generic": "More coordination, more editing overhead, more back-and-forth",
+        "settro": "Built for operators who need something fast enough to use in the real week-to-week business"
+      },
+      {
+        "criterion": "Commerce path",
+        "generic": "Content may drive awareness but not a clean ordering path",
+        "settro": "Content can feed into message-based customer engagement inside Settro's broader workflow"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is this a full replacement for a creative agency or professional videographer?",
+        "answer": "Not in every case. The stronger and more credible promise is that it can reduce the need for repeated outside editing work on routine restaurant promo content."
+      },
+      {
+        "question": "What kind of restaurant content fits this best?",
+        "answer": "Menu items, specials, seasonal offers, and other quick-turn promotions where speed matters more than a large bespoke production."
+      },
+      {
+        "question": "Why make this a separate page instead of burying it on the homepage?",
+        "answer": "Because the buyer intent is different. This page is for operators searching for a faster way to generate restaurant video content, not just a general ordering platform."
+      }
+    ],
+    "bridgeSection": {
+      "title": "How reels and DM ordering work together",
+      "intro": "The stronger commercial story is not just making a reel. It is using the reel to start a conversation and keeping the customer in the same social ecosystem long enough to move toward an order.",
+      "items": [
+        "A restaurant publishes a reel promoting a dish, special, or offer.",
+        "The customer responds through Instagram or Facebook instead of bouncing to another channel immediately.",
+        "Settro's message-based ordering workflow can keep the conversation moving toward a direct order path."
+      ]
+    },
+    "relatedQuestions": [
+      "howDoIMakeRestaurantPromoVideos",
+      "whatIsTheBestAiVideoGeneratorForRestaurants",
+      "howDoICreateRestaurantReelsFaster",
+      "whatKindOfRestaurantReelsActuallyLeadToOrders"
+    ],
+    "relatedResources": [
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      },
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      },
+      {
+        "label": "Revenue loss calculator",
+        "path": "/calculator"
+      },
+      {
+        "label": "Homepage",
+        "path": "/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Promo reels section on Settro's public site",
+        "href": "https://settro.net/",
+        "note": "Current public positioning for cinematic reel generation and direct publishing from the dashboard."
+      },
+      {
+        "label": "Stanford AI Index 2025",
+        "href": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+        "note": "Reference point for how businesses are evaluating AI-assisted workflows."
+      },
+      {
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context around operator constraints, margin pressure, and practical efficiency gains."
+      }
+    ]
+  },
+  "socialMediaOrdering": {
+    "eyebrow": "Social ordering",
+    "title": "Social media ordering for restaurants",
+    "lead": "Settro helps restaurants take orders through Instagram Direct Messages and Facebook Messenger so customers can keep moving inside the social conversation instead of abandoning the purchase when they have to switch channels too early.",
+    "quickTakeItems": [
+      "Settro's public site already states that customers can order through Instagram DMs, Facebook Messenger, and text.",
+      "The value is lower friction: the customer starts where they already are instead of being forced into a completely separate ordering flow at the first step.",
+      "The AI handles menu items, modifiers, and special requests in the message conversation.",
+      "The commercial advantage is keeping more direct-order intent alive instead of letting it die in a channel handoff."
+    ],
+    "secondaryCta": {
+      "label": "See the reel-to-order playbook",
+      "path": "/restaurant-social-ordering-playbook"
+    },
+    "fitItems": [
+      "Restaurants with active Instagram or Facebook audiences but weak conversion from social attention into direct orders.",
+      "Operators who get menu questions and order requests in DMs already and want a cleaner operational response.",
+      "Teams trying to connect social engagement to direct-order revenue instead of treating social as pure top-of-funnel activity."
+    ],
+    "steps": [
+      {
+        "title": "Meet the customer in the message thread",
+        "body": "Instead of redirecting every customer immediately, the restaurant can respond in the channel where the intent appeared."
+      },
+      {
+        "title": "Handle the order conversation clearly",
+        "body": "The workflow matters because restaurant orders often include modifiers, questions, and custom requests that do not fit a one-click social CTA."
+      },
+      {
+        "title": "Keep the guest moving without unnecessary channel friction",
+        "body": "The promise is not that every step always stays inside one app forever. The credible benefit is reducing early drop-off caused by abrupt handoffs."
+      }
+    ],
+    "checklistItems": [
+      "Whether the restaurant can actually accept and manage order intent from Instagram and Facebook messages",
+      "Whether message conversations support real menu complexity instead of only simple canned replies",
+      "Whether the workflow keeps direct-order momentum stronger than a hard redirect at the first touch",
+      "Whether staff can monitor the conversation flow from one system instead of juggling accounts manually"
+    ],
+    "comparisonRows": [
+      {
+        "criterion": "First customer touchpoint",
+        "generic": "Customer sees social content, then must find a different order path alone",
+        "settro": "Customer can begin the ordering conversation in the same social channel"
+      },
+      {
+        "criterion": "Conversation quality",
+        "generic": "Manual replies or no response during busy periods",
+        "settro": "AI-assisted ordering conversation built around restaurant menu questions and requests"
+      },
+      {
+        "criterion": "Commercial flow",
+        "generic": "Social drives attention but not a clear direct-order path",
+        "settro": "Social engagement is closer to the ordering workflow instead of living in a separate silo"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does this mean customers literally never leave Instagram or Facebook?",
+        "answer": "That would be too strong as a blanket claim. The credible promise is that Settro reduces early friction by letting the conversation start and progress inside the social message channel."
+      },
+      {
+        "question": "Why make this its own page?",
+        "answer": "Because the buyer searching for social media ordering usually has a different problem from the buyer searching for phone-order recovery or POS-specific workflows."
+      },
+      {
+        "question": "What should restaurants measure here?",
+        "answer": "Response time to social messages, message-to-order progression, recovered direct-order intent, and whether staff spend less time manually triaging DMs."
+      }
+    ],
+    "bridgeSection": {
+      "title": "How social content and DM ordering connect",
+      "intro": "This is where the reel feature and the ordering feature become more valuable together than apart. Content creates intent, and DM ordering gives that intent a lower-friction next step.",
+      "items": [
+        "A restaurant posts a reel or short-form promo video to Instagram or Facebook.",
+        "A customer replies or asks about the item in the same social ecosystem.",
+        "Settro can help turn that message engagement into a more structured direct-order conversation."
+      ]
+    },
+    "relatedQuestions": [
+      "howDoRestaurantsGetMoreOrdersFromSocialMedia",
+      "howDoIGetRestaurantOrdersFromInstagram",
+      "canRestaurantsTakeOrdersThroughInstagramDms",
+      "canRestaurantsTakeOrdersThroughFacebookMessenger"
+    ],
+    "relatedResources": [
+      {
+        "label": "AI video generator for restaurants",
+        "path": "/ai-video-generator-for-restaurants"
+      },
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      },
+      {
+        "label": "Missed call text back software for restaurants",
+        "path": "/missed-call-text-back-software-for-restaurants"
+      },
+      {
+        "label": "Homepage",
+        "path": "/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Settro homepage",
+        "href": "https://settro.net/",
+        "note": "Current public positioning for Instagram DM, Facebook Messenger, and text ordering."
+      },
+      {
+        "label": "Settro terms of service",
+        "href": "https://settro.net/terms",
+        "note": "Public legal language confirming support for Facebook Messenger and Instagram Direct ordering workflows."
+      },
+      {
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context around direct-order economics and off-premises demand."
+      }
+    ]
+  },
+  "restaurantOnlineOrderingSystem": {
+    "eyebrow": "Direct online ordering",
+    "title": "Restaurant online ordering system",
+    "lead": "A restaurant online ordering system should do more than host a menu link. It should keep direct orders, phone recovery, and message-based ordering close to the POS and the same operating workflow, so guests get a clean direct path and staff do not end up managing another disconnected system.",
+    "quickTakeItems": [
+      "Direct online ordering works best when menus, orders, and updates stay close to the POS your team already runs.",
+      "The real workflow often starts outside the website too: a missed phone call, a text reply, or an Instagram or Facebook message.",
+      "Owners usually want fewer devices, fewer inboxes, and fewer manual handoffs, not just one more place to accept orders.",
+      "Settro's public positioning connects direct ordering, Square or Clover compatibility, and direct-order recovery in one workflow."
+    ],
+    "secondaryCta": {
+      "label": "See the Square workflow",
+      "path": "/square-online-ordering-for-restaurants"
+    },
+    "proofSection": {
+      "title": "Public proof behind the online-ordering workflow",
+      "intro": "This hub now surfaces the public proof for Settro's broader online-ordering story: POS-connected ordering claims on the public site, branded Square and Clover workflow pages, and an app screenshot showing ordering configuration managed from the product dashboard.",
+      "cards": [
+        {
+          "eyebrow": "POS-connected workflow",
+          "title": "The public site already says orders are built directly in the POS",
+          "body": "Settro's homepage FAQ states that orders are built directly in the POS and appear like normal online orders, which is the core public proof behind the direct-order system claim."
+        },
+        {
+          "eyebrow": "Live integrations",
+          "title": "Square and Clover are the public integration anchors today",
+          "body": "Settro's public site names Square and Clover as live integrations, and the branded workflow pages show how direct ordering stays close to those systems."
+        },
+        {
+          "eyebrow": "Operational simplicity",
+          "title": "The workflow is framed around fewer moving pieces for staff",
+          "body": "This route explicitly bridges web ordering, missed-call recovery, message-based ordering, and direct-order economics instead of treating each as a separate product silo."
+        }
+      ],
+      "screenshots": [
+        {
+          "src": "/ordering-proof-settings.png",
+          "alt": "Settro ordering configuration dashboard screenshot",
+          "caption": "Public proof image sourced from Settro's app docs, showing ordering configuration managed from the product dashboard rather than a disconnected ordering surface."
+        }
+      ]
+    },
+    "fitItems": [
+      "Restaurants that want a stronger direct-order path without stacking more disconnected order surfaces.",
+      "Operators already on Square or Clover who want the ordering workflow to stay close to the POS.",
+      "Teams that need web ordering to coexist with phone recovery, text ordering, and social message demand."
+    ],
+    "steps": [
+      {
+        "title": "Keep the POS at the center",
+        "body": "The strongest online-ordering system uses the system your staff already trust for menus, orders, and fulfillment settings as the operational anchor."
+      },
+      {
+        "title": "Make the direct path easy from more than one channel",
+        "body": "Guests do not always start on the website first, so the direct-order system should still support demand that begins by phone, text, or social message."
+      },
+      {
+        "title": "Reduce operational sprawl",
+        "body": "The system should reduce extra screens, extra inboxes, and manual order cleanup rather than moving those problems to a different surface."
+      }
+    ],
+    "checklistItems": [
+      "Menu and hours stay synced to the system staff already manage.",
+      "Web, phone, text, and social demand can still feed one cleaner direct-order workflow.",
+      "The team avoids another disconnected tablet, inbox, or manual re-entry step.",
+      "The direct path is simple enough that guests do not default to a marketplace instead."
+    ],
+    "comparisonRows": [
+      {
+        "criterion": "Operational center",
+        "generic": "Separate web menu or extra ordering surface with its own upkeep",
+        "settro": "Direct ordering designed to stay closer to the POS and one restaurant workflow"
+      },
+      {
+        "criterion": "Demand entry points",
+        "generic": "Website only",
+        "settro": "Website plus missed-call recovery and message-based order entry in one system"
+      },
+      {
+        "criterion": "Staff burden",
+        "generic": "More screens, more re-entry, more handoffs",
+        "settro": "Built around reducing operational sprawl for direct-order demand"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why make a separate online-ordering hub if the site already has Square and Clover pages?",
+        "answer": "Because broad direct-order system intent is different from branded POS intent. This page owns the broader workflow question, while the Square and Clover pages own the branded evaluation question."
+      },
+      {
+        "question": "Does this replace phone ordering and DM ordering?",
+        "answer": "No. The stronger workflow usually connects those demand sources to the same direct-order system instead of pretending everything begins on the website."
+      },
+      {
+        "question": "Should I evaluate this page or the branded POS pages first?",
+        "answer": "Start here if your question is broad direct online ordering. Jump to the Square or Clover page when the POS is already chosen and you want a more specific workflow comparison."
+      }
+    ],
+    "bridgeSection": {
+      "title": "How direct online ordering connects to phone and message demand",
+      "intro": "For many restaurants, the website is only one entry point. A stronger direct-order system also decides what happens when the order starts by phone, text, or social message before the web menu is ever involved.",
+      "items": [
+        "A missed phone call can roll into text-based order recovery instead of dying in voicemail.",
+        "A guest who sees a reel or post can start the conversation in Instagram or Facebook and still stay close to direct ordering.",
+        "Square or Clover can remain the operational anchor instead of becoming one more disconnected endpoint."
+      ]
+    },
+    "relatedQuestions": [
+      "howCanMyRestaurantGetMoreDirectOnlineOrders",
+      "whatIsTheBestOnlineOrderingSystemForSmallRestaurant",
+      "doesSquareOnlineOrderingWorkForRestaurants",
+      "doesCloverHaveOnlineOrderingForRestaurants",
+      "doINeedAnotherTabletForRestaurantOnlineOrdering"
+    ],
+    "relatedResources": [
+      {
+        "label": "Square online ordering for restaurants",
+        "path": "/square-online-ordering-for-restaurants"
+      },
+      {
+        "label": "Clover online ordering for restaurants",
+        "path": "/clover-online-ordering-for-restaurants"
+      },
+      {
+        "label": "Restaurant phone ordering system",
+        "path": "/restaurant-phone-ordering-system"
+      },
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Settro homepage",
+        "href": "https://settro.net/",
+        "note": "Public homepage proof for POS-connected order building, pricing direction, and live Square or Clover integrations."
+      },
+      {
+        "label": "Square online ordering for restaurants",
+        "href": "https://settro.net/square-online-ordering-for-restaurants",
+        "note": "Public Settro workflow page for Square-specific direct ordering."
+      },
+      {
+        "label": "Clover online ordering for restaurants",
+        "href": "https://settro.net/clover-online-ordering-for-restaurants",
+        "note": "Public Settro workflow page for Clover-specific direct ordering."
+      },
+      {
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context for direct-order demand and off-premises restaurant economics."
+      }
+    ]
+  },
+  "restaurantReEngagementCampaigns": {
+    "eyebrow": "Retention and reporting",
+    "title": "Restaurant re-engagement campaigns",
+    "lead": "Restaurant re-engagement campaigns work best when owners can target the right audience, send through the right channel, and see delivery plus downstream results without guessing. Settro's public campaign hub is built to frame that workflow clearly: targeted outreach, channel selection, delivery reporting, and dashboard-level visibility into what happened next.",
+    "quickTakeItems": [
+      "Restaurants usually get better campaign results when they segment the audience instead of blasting the full customer list.",
+      "The app workflow now surfaced publicly includes Instagram, Facebook, and SMS campaign channels with delivery reporting.",
+      "Campaign performance should be tracked in layers: audience, channel, delivery, and downstream order behavior.",
+      "The public proof on this page is meant to support owner questions about retention and reporting without pretending every campaign result is guaranteed."
+    ],
+    "proofSection": {
+      "title": "Public proof behind Settro's campaign workflow",
+      "intro": "This hub now surfaces public proof from the app workflow before the detailed campaign question pages rely on those claims. The proof includes dashboard screenshots from Settro's app docs and exact capability language already present in the product surface.",
+      "cards": [
+        {
+          "eyebrow": "Audience targeting",
+          "title": "The campaign flow includes behavior-based audience segments",
+          "body": "Settro's campaign creation flow includes all customers, repeat customers, inactive customers, high value, and new customers as explicit audience options."
+        },
+        {
+          "eyebrow": "Channel selection",
+          "title": "Instagram, Facebook, and SMS are separate campaign targets",
+          "body": "The public proof on this page is based on Settro's app workflow, which supports Instagram DM, Facebook DM, and SMS channel targeting with plan-aware entitlements."
+        },
+        {
+          "eyebrow": "Delivery reporting",
+          "title": "Campaign reporting tracks recipients, sent, delivered, and failed counts",
+          "body": "Settro's campaign detail workflow exposes delivery metrics and completion status so owners can separate campaign activity from campaign outcome."
+        },
+        {
+          "eyebrow": "Dashboard summary",
+          "title": "The reporting story extends past campaigns into the broader dashboard",
+          "body": "Settro's dashboard loads missed-call recovery, order sources, busy-hour signals, and other summary views that help owners tie campaign work back to operating results."
+        }
+      ],
+      "screenshots": [
+        {
+          "src": "/campaign-proof-dashboard.png",
+          "alt": "Settro dashboard overview screenshot",
+          "caption": "Public proof image sourced from Settro's app docs, showing the dashboard summary view used to ground reporting claims on this page."
+        }
+      ]
+    },
+    "fitItems": [
+      "Restaurants trying to reactivate inactive or repeat customers without sending the same message to everyone.",
+      "Operators who want campaign reporting that separates channel activity, delivery, and downstream business results.",
+      "Teams already using Instagram, Facebook, or SMS and trying to make retention marketing more operationally consistent."
+    ],
+    "steps": [
+      {
+        "title": "Choose a real audience segment",
+        "body": "Campaigns perform better when the restaurant defines who the message is for before writing the message itself."
+      },
+      {
+        "title": "Send through the right channel mix",
+        "body": "Instagram, Facebook, and SMS should be selected intentionally based on entitlement, customer behavior, and the kind of campaign being run."
+      },
+      {
+        "title": "Review delivery and downstream results together",
+        "body": "The restaurant needs to see what was sent, what was delivered, and what happened after the campaign so the next campaign improves."
+      }
+    ],
+    "checklistItems": [
+      "Audience segments are defined clearly enough to compare campaign results over time.",
+      "Channel targets are selected intentionally instead of being blended together by default.",
+      "Delivery reporting shows sent, delivered, and failed results separately.",
+      "The dashboard helps connect campaign work back to broader restaurant performance signals."
+    ],
+    "comparisonRows": [
+      {
+        "criterion": "Audience strategy",
+        "generic": "Blast the full list when sales feel slow",
+        "settro": "Targeted segments such as inactive, repeat, or high-value customers"
+      },
+      {
+        "criterion": "Channel reporting",
+        "generic": "One blended social result bucket",
+        "settro": "Instagram, Facebook, and SMS handled as distinct campaign channels"
+      },
+      {
+        "criterion": "Performance review",
+        "generic": "Total sends with little downstream context",
+        "settro": "Delivery metrics plus dashboard-level reporting signals"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why publish app proof on this page first?",
+        "answer": "Because the campaign question pages should cite claims that are already surfaced publicly on settro.net instead of relying on private product truth alone."
+      },
+      {
+        "question": "Does this page claim every campaign will drive revenue?",
+        "answer": "No. The point is to show the workflow and the reporting surface clearly enough that owners can evaluate whether the system matches how they want to run campaigns."
+      },
+      {
+        "question": "Should I start with this page or the campaign question pages?",
+        "answer": "Start here if you are evaluating the campaign workflow itself. Start with the question pages if you want an answer about inactive customers, KPIs, attribution, or specific campaign types first."
+      }
+    ],
+    "bridgeSection": {
+      "title": "How campaigns connect to the rest of the direct-order system",
+      "intro": "Re-engagement campaigns are strongest when they are not isolated from the rest of the restaurant's demand system. The same business also needs phone recovery, social ordering, and clear reporting so campaign activity can be interpreted in context.",
+      "items": [
+        "A guest may first enter the system from a missed phone call, a DM conversation, or an earlier order.",
+        "Campaigns can bring that guest back through Instagram, Facebook, or SMS when the targeting is clear.",
+        "Dashboard reporting matters because it helps the owner compare campaign activity with broader order-source and performance signals."
+      ]
+    },
+    "relatedQuestions": [
+      "howDoIWinBackInactiveRestaurantCustomers",
+      "whatRestaurantTextMessageCampaignsActuallyWork",
+      "howDoITrackRestaurantCampaignPerformance",
+      "whatRestaurantMarketingKpisShouldITrack",
+      "howDoIKnowIfInstagramOrFacebookIsDrivingOrders"
+    ],
+    "relatedResources": [
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      },
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      },
+      {
+        "label": "AI video generator for restaurants",
+        "path": "/ai-video-generator-for-restaurants"
+      },
+      {
+        "label": "Restaurant phone ordering system",
+        "path": "/restaurant-phone-ordering-system"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Settro homepage",
+        "href": "https://settro.net/",
+        "note": "Public homepage proof for pricing direction, supported channels, and the broader ordering system story."
+      },
+      {
+        "label": "Settro pricing section",
+        "href": "https://settro.net/#pricing",
+        "note": "Public pricing proof for campaign and reporting features mentioned on the Scale plan."
+      },
+      {
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context for campaign source and attribution reporting."
+      },
+      {
+        "label": "Google Analytics reports overview",
+        "href": "https://support.google.com/analytics/answer/9212670?hl=en-NA",
+        "note": "Industry context for acquisition and reporting structures owners can adapt to campaign review."
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "settro",
+  "version": "1.0.0",
+  "description": "Programmable phone+SMS ordering assistant for restaurants",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:agency": "npm --prefix agency run start",
+    "dev": "node --watch src/index.js",
+    "dev:agency": "npm --prefix agency run dev",
+    "dashboard": "node dashboard/server.js",
+    "worker:backup": "node src/workers/backup-verification.js",
+    "worker:digest": "node src/workers/weekly-digest.js",
+    "db:migrate": "node src/db/migrate.js",
+    "db:seed": "node src/db/seed.js",
+    "auth:workos:import": "node scripts/workos/import-supabase-auth.mjs",
+    "auth:workos:reconcile": "node scripts/reconcile-workos-identity.mjs",
+    "auth:workos:sync-events": "node scripts/workos/sync-events.mjs",
+    "backfill:studio-overlays": "node scripts/backfill-studio-overlay-template-fields.mjs",
+    "report:missing-forward-numbers": "node scripts/report-missing-forward-numbers.mjs",
+    "install:agency": "npm --prefix agency install",
+    "test": "node --test $(find tests -type f -name '*.test.js' | sort)",
+    "test:unit": "node --test $(find tests/unit -type f -name '*.test.js' | sort)",
+    "test:integration": "node --test $(find tests/integration -type f -name '*.test.js' | sort)"
+  },
+  "dependencies": {
+    "@sentry/node": "^10.36.0",
+    "@supabase/supabase-js": "^2.97.0",
+    "@workos-inc/node": "^8.8.0",
+    "bullmq": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.2.1",
+    "https-proxy-agent": "^7.0.6",
+    "ioredis": "^5.3.2",
+    "luxon": "^3.4.4",
+    "pg": "^8.11.3",
+    "resend": "^6.8.0",
+    "square": "^44.0.0",
+    "twilio": "^4.19.0",
+    "undici": "^7.18.2",
+    "uuid": "^9.0.1",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=20.18.1"
+  }
+}

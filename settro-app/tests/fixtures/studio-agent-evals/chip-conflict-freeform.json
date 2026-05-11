@@ -1,0 +1,31 @@
+{
+  "selectedCreativeMode": "Punchy Fast",
+  "input": {
+    "existingCreativePackage": {
+      "question_answers": {
+        "creative_mode": "Punchy Fast",
+        "business_objective": "Highlight the falafel pita",
+        "creative_refinement": "Actually make it slower, more intimate, and ASMR-led with a birdseye assembly before the bite."
+      }
+    },
+    "imageAnalysis": {
+      "subject_name": "Falafel pita sandwich",
+      "dish_type": "Falafel pita sandwich",
+      "texture_signals": ["crisp fried exterior", "soft pita"],
+      "plausible_motion_moments": ["assembly", "bite payoff"]
+    }
+  },
+  "expectations": {
+    "preservedPatterns": ["slower|slow", "asmr", "birdseye"],
+    "bannedPatterns": [
+      "fast-cut hype",
+      "viral-first with conversion lock"
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true,
+    "historyUsed": false,
+    "researchUsed": true,
+    "performanceDataAvailable": false,
+    "trendResearchAvailable": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "input": {
+    "trendSignals": null
+  },
+  "expectations": {
+    "preservedPatterns": ["birria taco"],
+    "bannedPatterns": [
+      "viral-first with conversion lock"
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true,
+    "historyUsed": false,
+    "researchUsed": false,
+    "performanceDataAvailable": false,
+    "trendResearchAvailable": false
+  }
+}

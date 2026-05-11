@@ -1,0 +1,22 @@
+{
+  "name": "@settro/agency",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@crawlee/stagehand": "3.16.0",
+    "crawlee": "3.16.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "fast-xml-parser": "5.5.10",
+    "pg": "^8.16.3",
+    "playwright": "1.59.1",
+    "robots-parser": "3.0.1",
+    "tldts": "7.0.28"
+  }
+}

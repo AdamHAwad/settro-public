@@ -1,0 +1,43 @@
+{
+  "selectedCreativeMode": "Punchy Fast",
+  "input": {
+    "existingCreativePackage": {
+      "question_answers": {
+        "creative_mode": "Punchy Fast",
+        "business_objective": "Push direct online orders",
+        "creative_refinement": "Keep it punchy and super craveable."
+      }
+    },
+    "restaurantContextSnapshot": {
+      "restaurant_name": "Big Chungus Diner",
+      "cuisine_type": "Lebanese",
+      "summary": "Big Chungus Diner is a lebanese restaurant with a warm, welcoming brand voice. Instagram + Facebook connected."
+    },
+    "imageAnalysis": {
+      "subject_name": "Grilled chicken platter",
+      "dish_type": "Grilled chicken platter",
+      "texture_signals": ["charred and crisp exterior", "warm grill gloss"],
+      "plausible_motion_moments": ["steam rising from the hot grill platter"],
+      "plating_style": "premium grill platter"
+    }
+  },
+  "expectations": {
+    "preservedPatterns": [
+      "Create one 9\\.0s 9:16 vertical restaurant billion-dollar food commercial",
+      "Optimization policy:",
+      "Dish continuity lock:",
+      "Premium production target: billion-dollar food-ad polish",
+      "Beat map:",
+      "steam rising from the hot grill platter"
+    ],
+    "bannedPatterns": [
+      "hero plate lock-off",
+      "\"title\"",
+      "\"shot_list\"",
+      "\"restaurant_context\"",
+      "\"physical_continuity_contract\""
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true
+  }
+}

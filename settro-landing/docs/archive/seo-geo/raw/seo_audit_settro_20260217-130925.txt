@@ -1,0 +1,25 @@
+=== SEO Audit: https://settro.net ===
+
+## Meta Tags
+title: AI Ordering For Restaurants | Settro Missed Call Recovery
+title_length: 57 chars
+description: Settro turns missed calls into confirmed restaurant orders using AI SMS and soci...
+description_length: 137 chars
+og_tags: yes
+h1: Turn every missed call into a paid order.
+
+## Schema Markup
+json_ld_blocks: 5
+
+## Performance
+load_time: 0.26s
+status: good
+
+## robots.txt
+exists: yes
+ai_bots_mentioned: GPTBot, PerplexityBot, ClaudeBot, anthropic-ai, ChatGPT-User
+
+## Sitemap
+sitemap_xml: yes
+
+=== Audit Complete ===

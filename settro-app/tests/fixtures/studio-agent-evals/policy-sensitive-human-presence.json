@@ -1,0 +1,22 @@
+{
+  "input": {
+    "existingCreativePackage": {
+      "question_answers": {
+        "business_objective": "Drive direct orders",
+        "creative_refinement": "Keep the dish authentic, show hands only during assembly, and if a diner appears keep it mouth-only and not identifiable."
+      }
+    }
+  },
+  "expectations": {
+    "preservedPatterns": ["hands", "mouth", "not identifiable|unidentifiable"],
+    "bannedPatterns": [
+      "viral-first with conversion lock"
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true,
+    "historyUsed": false,
+    "researchUsed": true,
+    "performanceDataAvailable": false,
+    "trendResearchAvailable": true
+  }
+}

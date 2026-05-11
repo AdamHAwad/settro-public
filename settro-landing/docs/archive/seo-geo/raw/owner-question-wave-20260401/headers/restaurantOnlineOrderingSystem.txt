@@ -1,0 +1,19 @@
+URL: https://settro.net/restaurant-online-ordering-system
+Status: 200
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+cf-ray: 9e5979b7aa062e74-EWR
+connection: keep-alive
+content-encoding: br
+content-type: text/html; charset=utf-8
+date: Wed, 01 Apr 2026 17:57:18 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=skQSHHIrMaqtlQHHiWFd1thZDRwXI6Rg%2FewI3os4PH%2BpsRc3vsa1WgeFNAy0JlatxrSKnjKz2DBcb06JsFHpwLGN6%2FB2qlXjm14SmUeP2NoUV1UhmTDnNPDLJNSS"}]}
+server: cloudflare
+transfer-encoding: chunked
+x-cache: MISS
+x-cache-hits: 0
+x-railway-cdn-edge: fastly/cache-lga21951-LGA
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: nGrduwH5SBOA3yC7woOzXw
+x-served-by: cache-lga21951-LGA

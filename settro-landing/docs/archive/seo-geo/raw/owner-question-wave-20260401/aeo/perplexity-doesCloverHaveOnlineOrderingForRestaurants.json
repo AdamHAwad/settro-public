@@ -1,0 +1,17 @@
+{
+  "routeKey": "doesCloverHaveOnlineOrderingForRestaurants",
+  "cluster": "onlineOrderingIntegrations",
+  "prompt": "Does Clover have online ordering for restaurants?",
+  "platform": "perplexity",
+  "cited": false,
+  "citedRoute": "",
+  "intendedRoute": "/does-clover-have-online-ordering-for-restaurants",
+  "intendedRouteCited": false,
+  "topNonSettroSources": "www.clover.com|www.youtube.com|www.perplexity.com",
+  "classification": "not_cited_but_extractable",
+  "screenshotPath": "<repo>/settro-landing/docs/seo-geo/raw/owner-question-wave-20260401/aeo/perplexity-doesCloverHaveOnlineOrderingForRestaurants.png",
+  "aiSignal": true,
+  "resultUrl": "https://www.perplexity.ai/search/does-clover-have-online-orderi-Y9b.Mli2Qom9acynZKk86w",
+  "pageTitle": "Does Clover have online ordering for restaurants?",
+  "excerpt": "Search\n⌥⌘1\nComputer\n⌥⌘2\nNew thread\n⌘K\nHistory\nDiscover\nSpaces\nFinance\nHealth\nMore\nHistory\nDoes Clover have online ordering for restaurants?\nAnswer\nLinks\nImages\nShare\nDownload Comet\nDoes Clover have online ordering for restaurants?\n\nYes, Clover provides online ordering specifically designed for restaurants. It supports takeout, curbside pickup, delivery, and dine-in options through its POS-integrated system.\nclover\n\nKey Features\n\nClover's online ordering sends orders directly to the kitchen and POS, with no setup or subscription fees for most options (delivery fees may apply). Restaurants manage everything from a single menu synced across in-person and online channels.\nclover\n+1\n\nSetup Process\n\nBusinesses start by selecting a Clover POS configuration, preparing the menu on the dashboard, and launching a custom web page for orders. Orders arrive via notifications, print automatically, and integrate with apps.\nclover\nyoutube\nclover\n\n10 sources\nFollow-ups\nHow do I set up Clover Online Ordering\nWhat are the fees for Clover online ordering\nClover Online Ordering vs DoorDash\nHow to integrate third-party apps with Clover ordering\nBest practices for using Clover online orders in restaurants\n\n\n\n\nAsk a follow-up\nModel\nSign up below to unlock the full potential of Perplexity\nBy continuing, you agree to our privacy policy.\nBack home\nContinue with Google\nContinue with Apple\nContinue with email\nSingle sign-on (SSO)"
+}

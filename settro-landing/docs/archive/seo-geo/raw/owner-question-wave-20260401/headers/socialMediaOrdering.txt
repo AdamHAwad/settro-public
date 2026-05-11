@@ -1,0 +1,19 @@
+URL: https://settro.net/social-media-ordering-for-restaurants
+Status: 200
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+cf-ray: 9e5979b759772e74-EWR
+connection: keep-alive
+content-encoding: br
+content-type: text/html; charset=utf-8
+date: Wed, 01 Apr 2026 17:57:18 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=M6WvCPMhzZI4G8FFAzqWkYriUzuauKkiXa2GAs2edMumRHZUCLPTOnbcu8Tu50Kp%2FR06NRd8zGN6owoTpnX2lzuvkgsFn%2FWYB5yLAd3xF1UjStBx%2B27VoKunMk3R"}]}
+server: cloudflare
+transfer-encoding: chunked
+x-cache: MISS
+x-cache-hits: 0
+x-railway-cdn-edge: fastly/cache-lga21951-LGA
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: 9W1AM4IzTdiHhRgMwoOzXw
+x-served-by: cache-lga21951-LGA

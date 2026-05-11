@@ -1,0 +1,12 @@
+{
+  "text": "Schema.org\nDocumentationSchemasValidateAbout\n\t\npublic\nRun new test\nlanguage_japanese_kana\ninfo\n1\n​\nplay_arrow\nVALIDATE\nTest your structured data\nFetch URL\nCode snippet\npublic\nEnter a URL\nClose\nRun test",
+  "errors": -1,
+  "warnings": -1,
+  "items": -1,
+  "hasWebPage": false,
+  "hasBreadcrumb": false,
+  "hasFAQ": false,
+  "hasSoftware": false,
+  "hasOrganization": false,
+  "hasWebsite": false
+}

@@ -1,0 +1,17 @@
+{
+  "routeKey": "canRestaurantsTakeOrdersThroughFacebookMessenger",
+  "cluster": "socialOrdering",
+  "prompt": "Can restaurants take orders through Facebook Messenger?",
+  "platform": "perplexity",
+  "cited": false,
+  "citedRoute": "",
+  "intendedRoute": "/can-restaurants-take-orders-through-facebook-messenger",
+  "intendedRouteCited": false,
+  "topNonSettroSources": "www.facebook.com|www.perplexity.com",
+  "classification": "not_cited_but_extractable",
+  "screenshotPath": "<repo>/settro-landing/docs/seo-geo/raw/owner-question-wave-20260401/aeo/perplexity-canRestaurantsTakeOrdersThroughFacebookMessenger.png",
+  "aiSignal": true,
+  "resultUrl": "https://www.perplexity.ai/search/can-restaurants-take-orders-th-L3vDOxxNTCSdYxdiYRzO9A",
+  "pageTitle": "Can restaurants take orders through Facebook Messenger?",
+  "excerpt": "Search\n⌥⌘1\nComputer\n⌥⌘2\nNew thread\n⌘K\nHistory\nDiscover\nSpaces\nFinance\nHealth\nMore\nHistory\nCan restaurants take orders through Facebook Messenger?\nAnswer\nLinks\nImages\nShare\nDownload Comet\nCan restaurants take orders through Facebook Messenger?\n\nYes, many restaurants can (and do) take orders through Facebook Messenger, but it depends on how the restaurant has set up its ordering system.\nabout.fb\n+1\n\nHow it typically works\n\nRestaurants usually connect their online‑ordering platform (like DoorDash, ChowNow, Square, BentoBox, or GloriaFood) to their Facebook Page so that when a customer clicks “Start Order” or “Order Food,” they’re taken into a web‑based menu that can be completed inside the Messenger chat or a linked browser window. Some chains (such as Subway, Burger King, and others) have built‑in Messenger bots that let you choose items, customize them, and pay without leaving the app.\nnrn\n+4\n\nWhat you can expect\n\nNot every restaurant offers Messenger ordering; it’s optional and tied to their tech setup.\nabout.fb\n+1\n\nEven if a restaurant doesn’t have a full bot, owners sometimes still take informal orders by letting customers type out their order in Messenger and then confirming by phone or in‑person.\nfacebook\n\nIf you’re asking for a specific restaurant in Toronto, you can usually tell by whether their Facebook page has a “Start Order” or “Order Food” button and whether clicking it opens a menu or just a contact form.\ngloriafood\n+1\n\n10 sources\nFollow-ups\nHow to set up Facebook Messenger bot for restaurant orders\nStep by step add Start Order button to Facebook page\nWhat POS systems integrate with Facebook Messenger ordering\nIs Facebook Messenger food ordering available outside US\nBest alternatives to Facebook for restaurant ordering bots\n\n\n\n\nAsk a follow-up\nModel\nSign up below to unlock the full potential of Perplexity\nBy continuing, you agree to our privacy policy.\nBack home\nContinue with Google\nContinue with Apple\nContinue with email\nSingle sign-on (SSO)"
+}

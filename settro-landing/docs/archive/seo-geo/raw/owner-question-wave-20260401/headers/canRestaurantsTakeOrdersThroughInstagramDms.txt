@@ -1,0 +1,19 @@
+URL: https://settro.net/can-restaurants-take-orders-through-instagram-dms
+Status: 200
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+cf-ray: 9e5979b13f8c2e74-EWR
+connection: keep-alive
+content-encoding: br
+content-type: text/html; charset=utf-8
+date: Wed, 01 Apr 2026 17:57:17 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=iAfJpFu1pqZDWtH2iK0S193t%2F9o%2Fajb%2BvZNH6MyyGMsEcLfl3LeTWFFZ3y2RQDEt5OekqLhaozuYKujEGcYv8khkvqftFTTdNLOziCSIk6NXVRxD9FphFeqe8r%2Bk"}]}
+server: cloudflare
+transfer-encoding: chunked
+x-cache: MISS
+x-cache-hits: 0
+x-railway-cdn-edge: fastly/cache-lga21951-LGA
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: 11apfuvgQnyXOGW7c9o55Q
+x-served-by: cache-lga21951-LGA

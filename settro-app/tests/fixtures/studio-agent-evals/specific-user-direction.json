@@ -1,0 +1,35 @@
+{
+  "selectedCreativeMode": "Punchy Fast",
+  "input": {
+    "existingCreativePackage": {
+      "question_answers": {
+        "creative_mode": "Punchy Fast",
+        "business_objective": "Highlight the falafel pita",
+        "creative_refinement": "Birdseye ASMR assembly and then a quick camera pan into a person taking a bite, no full face shown, not identifiable, mouth only."
+      }
+    },
+    "restaurantContextSnapshot": {
+      "restaurant_name": "Big Chungus Diner",
+      "cuisine_type": "Lebanese / Middle Eastern",
+      "summary": "Big Chungus Diner is a lebanese / middle eastern restaurant with a warm, authentic brand voice. Menu highlights: Falafel Pita. Instagram + Facebook connected."
+    },
+    "imageAnalysis": {
+      "subject_name": "Falafel pita sandwich",
+      "dish_type": "Falafel pita sandwich",
+      "texture_signals": ["crisp fried exterior", "soft pita"],
+      "plausible_motion_moments": ["assembly", "bite payoff"]
+    }
+  },
+  "expectations": {
+    "preservedPatterns": ["birdseye", "asmr", "mouth", "not identifiable|unidentifiable"],
+    "bannedPatterns": [
+      "viral-first with conversion lock"
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true,
+    "historyUsed": false,
+    "researchUsed": true,
+    "performanceDataAvailable": false,
+    "trendResearchAvailable": true
+  }
+}

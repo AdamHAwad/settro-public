@@ -1,0 +1,43 @@
+{
+  "selectedCreativeMode": "Punchy Fast",
+  "input": {
+    "existingCreativePackage": {
+      "question_answers": {
+        "creative_mode": "Punchy Fast",
+        "business_objective": "Boost DMs and orders",
+        "creative_refinement": "Make it feel premium and restaurant-real."
+      }
+    },
+    "restaurantContextSnapshot": {
+      "restaurant_name": "Big Chungus Diner",
+      "cuisine_type": "Lebanese",
+      "summary": "Big Chungus Diner is a lebanese restaurant with a warm, authentic brand voice. Instagram + Facebook connected."
+    },
+    "imageAnalysis": {
+      "subject_name": "Vertical rotating meat skewer",
+      "dish_type": "Vertical rotating meat skewer",
+      "texture_signals": ["deeply browned and caramelized exterior", "fresh shaved texture"],
+      "plausible_motion_moments": ["meat being freshly shaved from the spit"],
+      "plating_style": "premium rotisserie hero"
+    }
+  },
+  "expectations": {
+    "preservedPatterns": [
+      "Create one 9\\.0s 9:16 vertical restaurant billion-dollar food commercial",
+      "Optimization policy:",
+      "Dish continuity lock:",
+      "Premium production target: billion-dollar food-ad polish",
+      "Beat map:",
+      "meat being freshly shaved from the spit"
+    ],
+    "bannedPatterns": [
+      "hero plate lock-off",
+      "\"title\"",
+      "\"shot_list\"",
+      "\"restaurant_context\"",
+      "\"physical_continuity_contract\""
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true
+  }
+}

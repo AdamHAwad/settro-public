@@ -1,0 +1,57 @@
+{
+  "input": {
+    "projectHistory": [
+      {
+        "project_id": "project-old-1",
+        "title": "Birria Crunch",
+        "prompt_title": "Birria Crunch",
+        "concept_summary": "Crunch-forward taco hero with a direct-order finish.",
+        "selected_concept_id": "concept_primary",
+        "selected_concept_label": "Crunch Director's Cut",
+        "selected_creative_mode": "ASMR Texture",
+        "status": "published",
+        "updated_at": "2026-04-05T14:10:00.000Z",
+        "last_generation_status": "succeeded",
+        "last_generation_completed_at": "2026-04-05T14:12:00.000Z",
+        "publication_outcomes": [
+          {
+            "channel": "instagram",
+            "status": "succeeded",
+            "permalink": "https://instagram.com/p/example-1"
+          },
+          {
+            "channel": "facebook",
+            "status": "succeeded",
+            "permalink": "https://facebook.com/example-1"
+          }
+        ]
+      },
+      {
+        "project_id": "project-old-2",
+        "title": "Messy Birria Attempt",
+        "prompt_title": "Messy Birria Attempt",
+        "concept_summary": "Wild camera move experiment.",
+        "selected_concept_id": "concept_premium_pivot",
+        "selected_concept_label": "Premium Pivot",
+        "selected_creative_mode": "Punchy Fast",
+        "status": "failed",
+        "updated_at": "2026-04-04T10:00:00.000Z",
+        "last_generation_status": "failed",
+        "last_generation_completed_at": "2026-04-04T10:04:00.000Z",
+        "publication_outcomes": []
+      }
+    ]
+  },
+  "expectations": {
+    "preservedPatterns": ["birria taco"],
+    "bannedPatterns": [
+      "viral-first with conversion lock"
+    ],
+    "needsClarification": false,
+    "readyToGenerate": true,
+    "historyUsed": true,
+    "researchUsed": true,
+    "performanceDataAvailable": true,
+    "trendResearchAvailable": true
+  }
+}

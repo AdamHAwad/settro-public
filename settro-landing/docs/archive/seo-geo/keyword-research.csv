@@ -1,0 +1,9 @@
+keyword,target_route,primary_or_secondary,intent,difficulty_estimate_us,search_volume_2026_us,data_source,status,notes
+restaurant ai ordering,/,primary,commercial investigation,n/a,n/a,DataForSEO API rerun 2026-02-17 (quoted creds),blocked_auth_40100,API returned unauthorized for this account. See docs/seo-geo/raw/dataforseo_auth_check_rerun.json
+missed call text back restaurant,/,secondary,transactional,n/a,n/a,DataForSEO API rerun 2026-02-17 (quoted creds),blocked_auth_40100,Awaiting API-enabled DataForSEO credentials
+sms ordering for restaurants,/,secondary,commercial investigation,n/a,n/a,DataForSEO API rerun 2026-02-17 (quoted creds),blocked_auth_40100,Awaiting API-enabled DataForSEO credentials
+restaurant phone order automation,/,secondary,commercial investigation,n/a,n/a,DataForSEO API rerun 2026-02-17 (quoted creds),blocked_auth_40100,Awaiting API-enabled DataForSEO credentials
+instagram dm ordering,/,secondary,commercial investigation,n/a,n/a,DataForSEO API rerun 2026-02-17 (quoted creds),blocked_auth_40100,Awaiting API-enabled DataForSEO credentials
+restaurant missed call revenue loss calculator,/calculator,primary,problem-aware + calculator intent,n/a,n/a,DataForSEO API rerun 2026-02-17 (quoted creds),blocked_auth_40100,Awaiting API-enabled DataForSEO credentials
+restaurant sms compliance tcpa,/privacy,secondary,informational compliance,n/a,n/a,DataForSEO API rerun 2026-02-17 (quoted creds),blocked_auth_40100,Awaiting API-enabled DataForSEO credentials
+restaurant ai terms of service,/terms,secondary,informational legal,n/a,n/a,DataForSEO API rerun 2026-02-17 (quoted creds),blocked_auth_40100,Awaiting API-enabled DataForSEO credentials

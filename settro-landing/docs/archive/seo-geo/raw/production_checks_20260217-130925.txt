@@ -1,0 +1,170 @@
+=== HEAD checks ===
+--- https://settro.net
+HTTP/2 200 
+date: Tue, 17 Feb 2026 18:09:26 GMT
+content-type: text/html; charset=utf-8
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Tue, 17 Feb 2026 18:08:14 GMT
+server: cloudflare
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: 14PzAxsSTiKchbbfBhdwDg
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xOaaj0Hr1En8Bhxxy6qNTnitnmfCJ95Pp2WLWlqh4MnVocz1UA9%2BlcrVLZo%2Frdi%2FvCUARNfASptyzK5LWx1PcCQ%2FxXYpDbMv"}]}
+cf-cache-status: DYNAMIC
+--- https://settro.net/calculator
+HTTP/2 200 
+date: Tue, 17 Feb 2026 18:09:26 GMT
+content-type: text/html; charset=utf-8
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Tue, 17 Feb 2026 18:08:14 GMT
+server: cloudflare
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: aMscglOGTLqcMcy_BhdwDg
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=i%2BL86FRG7PB7%2Bq%2B%2BgMelBWSz2FWbUuNqlY9epltFlP9FroFbpc2WWz0NDnIvh7QB2K4jvREpMSg3UnmZkrog4xJPBSlw1bZ9"}]}
+cf-cache-status: DYNAMIC
+--- https://settro.net/privacy
+HTTP/2 200 
+date: Tue, 17 Feb 2026 18:09:26 GMT
+content-type: text/html; charset=utf-8
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Tue, 17 Feb 2026 18:08:15 GMT
+server: cloudflare
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: MTbmWONwT_eT0tumBT7zVQ
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=HqenqFV7YVRXaLYICWdHklRbc3BUNS3zT3pKK9Q3sTEJQtqzyhL8inaEHiYo2TRixKlXVC8p%2BUFDJF0VyVnScocjodP88Wop2zg%3D"}]}
+cf-cache-status: DYNAMIC
+--- https://settro.net/terms
+HTTP/2 200 
+date: Tue, 17 Feb 2026 18:09:26 GMT
+content-type: text/html; charset=utf-8
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Tue, 17 Feb 2026 18:08:15 GMT
+server: cloudflare
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: J0ro-GJJRv68RhybBT7zVQ
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZuuUmFYYTFukDrTa%2BjhuRe2Xa%2BkYmUaFUPzwHBTRxKPbQhAzhjNMiZ14uC0eW3%2Be6e4FIVJGysvgc%2BJ184sk4xrN86vHYVQW1VI%3D"}]}
+cf-cache-status: DYNAMIC
+--- https://settro.net/robots.txt
+HTTP/2 200 
+date: Tue, 17 Feb 2026 18:09:26 GMT
+content-type: text/plain; charset=utf-8
+content-length: 479
+accept-ranges: bytes
+etag: "dgh1hm976br4db"
+last-modified: Tue, 17 Feb 2026 06:56:46 GMT
+server: cloudflare
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: 7Q3Elak0Qj2gM402c9o55Q
+--- https://settro.net/sitemap.xml
+HTTP/2 200 
+date: Tue, 17 Feb 2026 18:09:27 GMT
+content-type: text/xml; charset=utf-8
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Tue, 17 Feb 2026 18:08:14 GMT
+server: cloudflare
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: 9ShheBNsRBioFycdCx5-qw
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tn6e0a%2FFJdnBOD9m11Am2v6Q4d1lub4aqYgk8GB3NcehIdMR1dxJZjG6vgSLu7jJyfTN0ecNu31l644GBmSj10%2B5060gfC%2FCWYQ%3D"}]}
+cf-cache-status: DYNAMIC
+--- https://www.settro.net
+HTTP/2 200 
+date: Tue, 17 Feb 2026 18:09:27 GMT
+content-type: text/html; charset=utf-8
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Tue, 17 Feb 2026 18:08:14 GMT
+server: cloudflare
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: MlPEOUs4ReibC-dTc9o55Q
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4cMO3dP05%2ByrVfqQM9TQCGOiThn7mVDtfFwe45WzuVIuVsVm%2BQy7bigOlNfk1PA2wBLOuGCobnNLY%2F3fTjPQFfrnczn%2FrPw84ENmRtoI"}]}
+cf-cache-status: DYNAMIC
+=== Home schema types ===
+"@type":"Answer
+"@type":"ContactPoint
+"@type":"FAQPage
+"@type":"ImageObject
+"@type":"Offer
+"@type":"Organization
+"@type":"Question
+"@type":"SoftwareApplication
+"@type":"SpeakableSpecification
+"@type":"WebPage
+"@type":"WebSite
+=== robots.txt ===
+# Settro crawl directives
+
+User-agent: *
+Content-Signal: search=yes,ai-input=yes,ai-train=no
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://settro.net/sitemap.xml
+=== sitemap first lines ===
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://settro.net/</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://settro.net/calculator</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://settro.net/privacy</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://settro.net/terms</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

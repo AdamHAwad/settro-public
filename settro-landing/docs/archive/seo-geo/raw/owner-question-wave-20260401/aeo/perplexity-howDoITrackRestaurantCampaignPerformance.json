@@ -1,0 +1,17 @@
+{
+  "routeKey": "howDoITrackRestaurantCampaignPerformance",
+  "cluster": "campaignsRetentionReporting",
+  "prompt": "How do I track restaurant campaign performance?",
+  "platform": "perplexity",
+  "cited": false,
+  "citedRoute": "",
+  "intendedRoute": "/how-do-i-track-restaurant-campaign-performance",
+  "intendedRouteCited": false,
+  "topNonSettroSources": "www.perplexity.com",
+  "classification": "not_cited_but_extractable",
+  "screenshotPath": "<repo>/settro-landing/docs/seo-geo/raw/owner-question-wave-20260401/aeo/perplexity-howDoITrackRestaurantCampaignPerformance.png",
+  "aiSignal": true,
+  "resultUrl": "https://www.perplexity.ai/search/how-do-i-track-restaurant-camp-bWWdeZvhQ4mYhhtNcVsFIw",
+  "pageTitle": "How do I track restaurant campaign performance?",
+  "excerpt": "Search\n⌥⌘1\nComputer\n⌥⌘2\nNew thread\n⌘K\nHistory\nDiscover\nSpaces\nFinance\nHealth\nMore\nHistory\nHow do I track restaurant campaign performance?\nAnswer\nLinks\nImages\nShare\nDownload Comet\nHow do I track restaurant campaign performance?\n\nTrack restaurant campaign performance by monitoring key metrics like redemption rates, sales uplift, and customer engagement tied to your promotions. Integrate your POS system, analytics tools, and promo codes for accurate tracking. This helps optimize future efforts and measure ROI effectively.\n\nCore Metrics\n\nTrack redemption rates and coupon code usage to directly attribute sales to campaigns. Analyze payment data for increases in check size, visit frequency, and tips, often via POS integration. Monitor ROAS (Return on Ad Spend) by comparing revenue generated against campaign costs.\nqsrweb\n+1\n\nDigital Tracking\n\nUse Google Analytics for website traffic and conversions from online ads. Follow social media metrics like likes, shares, comments, and sentiment on platforms such as Instagram or Facebook. Employ trackable links, promo codes, or UTM tags for multi-platform campaigns.\nget.chownow\n+2\n\nCustomer Insights\n\nCollect feedback via post-visit surveys to gauge satisfaction and campaign impact. Review online ratings on Google, Yelp, or TripAdvisor for trends during campaign periods. Track reservation/booking rates and foot traffic from ads using tools like Google or Facebook location features.\nlightspeedhq\n+3\n\nTools and Tips\n\nLeverage POS systems for real-time sales data and CRM software for customer segmentation. Popular options include Google Analytics, social platform dashboards, and integrated platforms like CallRail for calls. Compare performance across similar periods or locations, and run A/B tests to refine strategies.\nreddit\n+2\n\n10 sources\nFollow-ups\nHow to calculate ROAS for restaurant campaigns\nBest POS systems for tracking marketing performance\nFree tools to track promo code redemptions\nHow to improve low campaign redemption rates\nCompare Google Analytics vs social media tools for restaurants\n\n\n\n\nAsk a follow-up\nModel\nSign up below to unlock the full potential of Perplexity\nBy continuing, you agree to our privacy policy.\nBack home\nContinue with Google\nContinue with Apple\nContinue with email\nSingle sign-on (SSO)"
+}

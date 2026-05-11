@@ -1,0 +1,9 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#0F172A"/>
+  <rect x="120" y="120" width="960" height="560" rx="24" fill="#111827" stroke="#1F2937"/>
+  <text x="180" y="220" fill="#F3F4F6" font-family="Arial, sans-serif" font-size="56" font-weight="700">Menu Preview</text>
+  <text x="180" y="280" fill="#9CA3AF" font-family="Arial, sans-serif" font-size="30">Use your hosted Settro menu link for live items.</text>
+  <rect x="180" y="350" width="840" height="220" rx="12" fill="#1F2937"/>
+  <text x="220" y="430" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="34">Tap MENU above to see full live catalog.</text>
+  <text x="220" y="490" fill="#D1D5DB" font-family="Arial, sans-serif" font-size="26">This fallback image is shown when no custom menu image is available.</text>
+</svg>

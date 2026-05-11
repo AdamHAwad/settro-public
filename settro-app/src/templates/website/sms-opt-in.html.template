@@ -1,0 +1,117 @@
+<!-- SMS Opt-In Disclosure Section Template -->
+<!-- This section should be included on any page where customers can opt-in to SMS messaging -->
+
+<div class="sms-opt-in-section" id="sms-opt-in">
+  <h3>SMS/Text Messaging Consent</h3>
+
+  <div class="sms-opt-in-form">
+    <label class="checkbox-label">
+      <input type="checkbox" name="sms_consent" id="sms_consent" required>
+      <span class="checkbox-text">
+        I agree to receive automated text messages from {{BUSINESS_NAME}} at the phone number provided.
+        I understand that consent is not a condition of purchase.
+      </span>
+    </label>
+  </div>
+
+  <div class="sms-disclosure">
+    <p class="disclosure-text">
+      <strong>SMS Terms:</strong> By checking the box above, you consent to receive recurring automated
+      promotional and personalized marketing text messages (e.g., cart reminders, order updates, and special offers)
+      from {{BUSINESS_NAME}} at the cell phone number used when signing up.
+    </p>
+
+    <p class="disclosure-text">
+      <strong>Message Frequency:</strong> Message frequency varies.
+    </p>
+
+    <p class="disclosure-text">
+      <strong>Message and Data Rates:</strong> Message and data rates may apply.
+    </p>
+
+    <p class="disclosure-text">
+      <strong>Opt-Out:</strong> Reply STOP to cancel at any time.
+    </p>
+
+    <p class="disclosure-text">
+      <strong>Help:</strong> Reply HELP for help or contact us at {{PHONE_NUMBER}}.
+    </p>
+
+    <p class="disclosure-text">
+      By opting in, you also agree to our
+      <a href="/privacy" target="_blank">Privacy Policy</a> and
+      <a href="/terms" target="_blank">Terms of Service</a>.
+    </p>
+  </div>
+</div>
+
+<style>
+.sms-opt-in-section {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.sms-opt-in-section h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.sms-opt-in-form {
+  margin-bottom: 15px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  margin-right: 10px;
+  margin-top: 3px;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.checkbox-text {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #333;
+}
+
+.sms-disclosure {
+  border-top: 1px solid #e9ecef;
+  padding-top: 15px;
+  margin-top: 15px;
+}
+
+.disclosure-text {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.disclosure-text:last-child {
+  margin-bottom: 0;
+}
+
+.disclosure-text strong {
+  color: #333;
+}
+
+.disclosure-text a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.disclosure-text a:hover {
+  text-decoration: underline;
+}
+</style>

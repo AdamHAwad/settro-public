@@ -1,0 +1,17 @@
+{
+  "routeKey": "takeOrdersByTextAfterMissedCall",
+  "cluster": "phoneSms",
+  "prompt": "Can restaurants take orders by text after a missed call?",
+  "platform": "perplexity",
+  "cited": false,
+  "citedRoute": "",
+  "intendedRoute": "/take-orders-by-text-after-a-missed-call",
+  "intendedRouteCited": false,
+  "topNonSettroSources": "www.perplexity.com",
+  "classification": "not_cited_but_extractable",
+  "screenshotPath": "<repo>/settro-landing/docs/seo-geo/raw/owner-question-wave-20260401/aeo/perplexity-takeOrdersByTextAfterMissedCall.png",
+  "aiSignal": true,
+  "resultUrl": "https://www.perplexity.ai/search/can-restaurants-take-orders-by-EgdUMahWRaudeaZCqmQMQg",
+  "pageTitle": "Can restaurants take orders by text after a missed call?",
+  "excerpt": "Search\n⌥⌘1\nComputer\n⌥⌘2\nNew thread\n⌘K\nHistory\nDiscover\nSpaces\nFinance\nHealth\nMore\nHistory\nCan restaurants take orders by text after a missed call?\nAnswer\nLinks\nImages\nShare\nDownload Comet\nCan restaurants take orders by text after a missed call?\n\nYes — restaurants can use a missed-call text-back system to text customers after an unanswered call, and those texts can include an ordering link, menu, reservation details, or a request to text back.\nenzak\n+2\n\nHow it works\n\nA caller dials the restaurant, the call is missed, and an automatic text is sent immediately with a next step such as “place your order here” or “reply with your order.” Some systems are built to take orders directly by text, while others use the text to route customers to online ordering.\nswipe\n+3\n\nLegal note\n\nAutomated texts to customers can be legal when the restaurant has the customer’s number from an existing relationship or a legitimate business context, such as prior orders or signups, rather than random outreach. Random or unsolicited robotic texting is still not allowed.\nescapehatchdallas\n+1\n\nPractical takeaway\n\nIf you want this for a restaurant, the simplest setup is: missed call → instant text → ordering link or “reply with your order.”\nget.beyondmenu\n+1\n\n10 sources\nFollow-ups\nIs missed call texting legal in all US states\nWhat are the best missed call text services for restaurants\nHow to set up Enzak for restaurant missed calls\nWhat text message do restaurants send after missed calls\nDoes SWIPEBY handle full text-based orders\n\n\n\n\nAsk a follow-up\nModel\nSign up below to unlock the full potential of Perplexity\nBy continuing, you agree to our privacy policy.\nBack home\nContinue with Google\nContinue with Apple\nContinue with email\nSingle sign-on (SSO)"
+}

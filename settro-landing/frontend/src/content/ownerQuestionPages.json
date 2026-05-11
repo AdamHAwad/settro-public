@@ -1,0 +1,2463 @@
+{
+  "stopLosingPhoneOrdersDuringRush": {
+    "cluster": "phoneSms",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "phoneOrderingSystem",
+    "question": "How do I stop losing phone orders during rush?",
+    "shortAnswer": "Treat missed calls like an active order channel, not a voicemail problem. The fastest fix is an immediate text response that lets the guest keep ordering while your staff stays on the floor. Then track missed-call volume, response speed, and recovered orders so you know whether the rush-hour change is actually protecting revenue.",
+    "ownerPain": "Rush-hour phone loss creates two operating costs at once: the order never lands, and staff later burn time on callbacks, voicemails, and manual cleanup. Owners feel it as slower service, frustrated guests, and direct-order revenue that disappears before it ever reaches the POS.",
+    "directAnswerBullets": [
+      "Measure missed calls by daypart, not only by weekly total.",
+      "Respond immediately after the missed call so the guest does not have to redial to stay in the order.",
+      "Use a workflow that can handle menu items, modifiers, and timing instead of a generic apology text.",
+      "Track whether recovered orders still require manual re-entry, because rush fixes only help if operations can use them."
+    ],
+    "decisionSection": {
+      "title": "What to change before the next rush",
+      "intro": "The first fix depends on where the order dies today. Use this table to decide whether your problem is response speed, follow-up labor, or order handoff quality.",
+      "columns": [
+        "If this is happening",
+        "Change first",
+        "Why it matters"
+      ],
+      "rows": [
+        {
+          "label": "Calls ring out during lunch or dinner spikes",
+          "recommendation": "Send an immediate text so the guest can keep ordering without redialing.",
+          "why": "Same-session response is what preserves takeout intent."
+        },
+        {
+          "label": "Staff work callback lists from memory or paper notes",
+          "recommendation": "Move missed-call recovery into one workflow instead of manual chase lists.",
+          "why": "Rush windows are exactly when manual follow-up becomes least reliable."
+        },
+        {
+          "label": "Recovered orders still have to be re-entered by hand",
+          "recommendation": "Prioritize structured order capture before the order reaches operations.",
+          "why": "A recovered order that adds more chaos at the counter does not hold up in peak service."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Review missed-call volume by lunch, dinner, and after-hours instead of only by week.",
+      "Time how long it currently takes to respond after a missed call.",
+      "Confirm whether the guest can continue the order immediately instead of waiting for a callback.",
+      "Check whether modifiers and special requests remain usable when the order reaches staff.",
+      "Compare recovered orders against the labor cost of callbacks and re-entry."
+    ],
+    "faq": [
+      {
+        "question": "Should I just add more labor instead?",
+        "answer": "Extra labor may help at the margin, but many stores still need a way to keep missed-call intent alive when the same rush also pulls staff to the counter, expo, and line."
+      },
+      {
+        "question": "Is voicemail enough during peak periods?",
+        "answer": "Voicemail can capture a message, but it usually does not preserve same-session ordering intent when the guest wants food now and does not know when you will call back."
+      },
+      {
+        "question": "What should I measure after making a change?",
+        "answer": "Track missed-call rate, time to first response, recovered-order count, and how often staff still have to clean up the order manually before it reaches the POS."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on off-premises demand and restaurant operating pressure."
+      },
+      {
+        "category": "Industry context",
+        "label": "Stanford AI Index 2025",
+        "href": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+        "note": "Industry context on how operators evaluate automation where response speed and workflow reliability matter."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Settro missed-call recovery playbook",
+        "href": "https://settro.net/settro-missed-call-recovery-playbook.pdf",
+        "note": "Public Settro workflow resource focused on missed-call recovery for restaurants."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant phone ordering system",
+        "href": "https://settro.net/restaurant-phone-ordering-system",
+        "note": "Public Settro page for the broader phone-order workflow."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant phone ordering system",
+        "path": "/restaurant-phone-ordering-system"
+      },
+      {
+        "label": "Missed call text back software for restaurants",
+        "path": "/missed-call-text-back-software-for-restaurants"
+      },
+      {
+        "label": "Revenue loss calculator",
+        "path": "/calculator"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the phone-order workflow",
+      "description": "If the problem shows up during lunch, dinner, or after-hours, the next step is to look at a workflow that responds immediately and keeps the guest in the order.",
+      "label": "See the phone-order workflow",
+      "path": "/restaurant-phone-ordering-system"
+    }
+  },
+  "missedCallTextBackWorthIt": {
+    "cluster": "phoneSms",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "missedCallSoftware",
+    "question": "Is missed-call text back worth it for a restaurant?",
+    "shortAnswer": "Missed-call text back is usually worth it when calls cluster during lunch, dinner, or after-hours and those callers represent real order intent. If your team answers nearly every call, it matters less. If missed calls turn into voicemail and callbacks, the revenue and labor leakage is often large enough to justify fixing.",
+    "ownerPain": "Owners usually ask this when the problem feels expensive but still fuzzy. They know orders are slipping away, but they do not want another tool unless it clearly improves conversion, reduces callback work, or protects direct-order economics.",
+    "directAnswerBullets": [
+      "It matters most when missed calls happen in bursts, not as isolated misses.",
+      "The value is not only recovered revenue. It is also fewer callback lists, fewer interruptions, and less manual order cleanup.",
+      "A simple apology text is not enough to prove ROI. The flow has to help the guest continue the order right away.",
+      "The fastest way to judge fit is to size current leakage, then compare it with your existing follow-up process."
+    ],
+    "decisionSection": {
+      "title": "When it is worth fixing now",
+      "intro": "The decision usually comes down to call volume, response speed, and whether missed callers still represent real order demand for your store.",
+      "columns": [
+        "Signal",
+        "Likely answer",
+        "Why it matters"
+      ],
+      "rows": [
+        {
+          "label": "Missed calls mostly happen during lunch, dinner, or close",
+          "recommendation": "Yes, it is usually worth evaluating now.",
+          "why": "Peak-period misses are the most likely to represent ready-to-order guests."
+        },
+        {
+          "label": "Staff already answers nearly every call",
+          "recommendation": "Probably not urgent.",
+          "why": "If coverage is already strong, the incremental recovery opportunity is smaller."
+        },
+        {
+          "label": "Callbacks happen later and guests rarely answer",
+          "recommendation": "Yes, the current process is leaking both revenue and labor.",
+          "why": "Delayed follow-up is a weak match for same-session takeout intent."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Estimate missed calls per week and isolate rush-hour windows.",
+      "Check how many missed callers actually receive a same-day callback now.",
+      "Review average order value for phone and text-friendly orders.",
+      "Look at how much staff time is spent chasing missed-call recovery manually.",
+      "Decide whether the real goal is faster response, better order capture, or both."
+    ],
+    "faq": [
+      {
+        "question": "Does this only matter for large restaurants?",
+        "answer": "No. Smaller stores can feel the pain faster because a few missed calls during one short rush can represent a meaningful share of direct-order demand."
+      },
+      {
+        "question": "If we already have online ordering, is text back still relevant?",
+        "answer": "It can be. Guests who call often want a direct answer, a custom order, or a fast path without navigating another system after the phone goes unanswered."
+      },
+      {
+        "question": "What if my staff prefers callbacks?",
+        "answer": "Callbacks can still work for low-volume overflow, but they are harder to execute consistently when the same shift is already overloaded."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on restaurant traffic, off-premises demand, and direct-order pressure."
+      },
+      {
+        "category": "Industry context",
+        "label": "Princeton GEO research",
+        "href": "https://arxiv.org/abs/2311.09735",
+        "note": "Industry context on why answer-first, extractable content performs better in retrieval and citation environments."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Settro revenue loss calculator",
+        "href": "https://settro.net/calculator",
+        "note": "Public Settro resource for sizing missed-call revenue leakage."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Missed call text back software for restaurants",
+        "href": "https://settro.net/missed-call-text-back-software-for-restaurants",
+        "note": "Public Settro page outlining the missed-call recovery workflow."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Missed call text back software for restaurants",
+        "path": "/missed-call-text-back-software-for-restaurants"
+      },
+      {
+        "label": "How do I measure lost phone-order revenue?",
+        "path": "/how-to-measure-lost-phone-order-revenue"
+      },
+      {
+        "label": "Revenue loss calculator",
+        "path": "/calculator"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Quantify the upside before you buy",
+      "description": "If the real question is whether the economics support a change, size the current leakage first and then compare it with the workflow you want to replace.",
+      "label": "Estimate the revenue leakage",
+      "path": "/calculator"
+    }
+  },
+  "missedCallTextBackVsVoicemail": {
+    "cluster": "phoneSms",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "missedCallSoftware",
+    "question": "Should I use missed-call text back, voicemail, or callbacks?",
+    "shortAnswer": "If missed calls happen rarely, callbacks can work. If they spike during rush or after-hours, voicemail alone is usually too slow to recover intent. Missed-call text back is strongest when you need an immediate response and want guests to keep the order moving without waiting for staff to call later.",
+    "ownerPain": "Most stores end up with a patchwork: voicemail catches some callers, callbacks recover a few, and the rest disappear. Owners ask this when they want to know which option reduces order loss without creating even more phone work for the team.",
+    "directAnswerBullets": [
+      "Voicemail records a problem, but it rarely solves a same-session order problem on its own.",
+      "Callbacks can recover some demand, but they depend on labor that is usually tight during the same periods calls are missed.",
+      "Missed-call text back is strongest when the guest can continue immediately instead of waiting for a return call.",
+      "The right choice depends on how often calls are missed, how fast staff can follow up, and whether the recovered order is operationally usable."
+    ],
+    "decisionSection": {
+      "title": "How the three options compare",
+      "intro": "Use this comparison to decide whether you need message capture, a manual overflow process, or a workflow that keeps the order alive right after the missed call.",
+      "columns": [
+        "Option",
+        "Best use case",
+        "Tradeoff"
+      ],
+      "rows": [
+        {
+          "label": "Voicemail",
+          "recommendation": "Low call volume and non-urgent messages.",
+          "why": "It captures intent, but it is usually too slow for customers who want food now."
+        },
+        {
+          "label": "Callbacks",
+          "recommendation": "Occasional overflow when staff can return calls quickly.",
+          "why": "It adds manual chase work and gets inconsistent when the same shift stays busy."
+        },
+        {
+          "label": "Missed-call text back",
+          "recommendation": "Rush windows, after-hours, and takeout-heavy demand where response speed matters.",
+          "why": "It works best when the guest can keep ordering immediately instead of re-entering the queue."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Count how many missed callers currently leave a voicemail versus hanging up.",
+      "Measure callback delay during your busiest windows.",
+      "Check whether callbacks produce a usable order or another round of phone tag.",
+      "Decide if your goal is message capture, order recovery, or a lower-interruption workflow for staff.",
+      "Choose the option that matches peak-period behavior, not only quiet hours."
+    ],
+    "faq": [
+      {
+        "question": "Can I use voicemail and text back together?",
+        "answer": "Yes, but they solve different parts of the problem. Voicemail is passive capture. Text back is an active recovery path."
+      },
+      {
+        "question": "Are callbacks ever the best option?",
+        "answer": "They can be for low-volume or high-touch situations where staff can truly return calls quickly, but they tend to break down when missed calls happen in clusters."
+      },
+      {
+        "question": "What matters most in this decision?",
+        "answer": "Response speed, the labor available for follow-up, and whether the recovered order still arrives in a form the restaurant can use."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on direct ordering and off-premises demand."
+      },
+      {
+        "category": "Industry context",
+        "label": "Stanford AI Index 2025",
+        "href": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+        "note": "Industry context on why operators compare automation against manual workflows."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Missed call text back software for restaurants",
+        "href": "https://settro.net/missed-call-text-back-software-for-restaurants",
+        "note": "Public Settro page for the missed-call recovery workflow."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Settro missed-call recovery playbook",
+        "href": "https://settro.net/settro-missed-call-recovery-playbook.pdf",
+        "note": "Public Settro resource framing missed-call recovery in owner language."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Missed call text back software for restaurants",
+        "path": "/missed-call-text-back-software-for-restaurants"
+      },
+      {
+        "label": "How do I stop losing phone orders during rush?",
+        "path": "/stop-losing-phone-orders-during-rush"
+      },
+      {
+        "label": "Restaurant phone ordering system",
+        "path": "/restaurant-phone-ordering-system"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "See the workflow built for peak periods",
+      "description": "If your decision comes down to same-session recovery instead of message capture alone, review the workflow designed for rush windows and after-hours demand.",
+      "label": "Review missed-call recovery",
+      "path": "/missed-call-text-back-software-for-restaurants"
+    }
+  },
+  "takeOrdersByTextAfterMissedCall": {
+    "cluster": "phoneSms",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "missedCallSoftware",
+    "question": "Can restaurants take orders by text after a missed call?",
+    "shortAnswer": "Yes, if the text workflow can handle real menu items, modifiers, timing, and confirmation instead of just sending an apology. The operational question is whether the guest can keep moving immediately after the missed call and whether the finished order reaches staff in a usable form.",
+    "ownerPain": "Owners ask this when they do not want missed callers to disappear, but they also do not want a text channel that creates more cleanup than it saves. A weak text flow still leaves staff fixing orders by hand later.",
+    "directAnswerBullets": [
+      "A basic apology text is not enough. The guest still needs a real ordering path.",
+      "The flow has to support modifiers, special requests, and timing questions that show up in normal restaurant orders.",
+      "The finished order needs confirmation before prep or payment so the guest and staff see the same thing.",
+      "Text ordering only helps if the restaurant receives a structured handoff instead of another loose conversation to clean up."
+    ],
+    "decisionSection": {
+      "title": "What the text workflow has to support",
+      "intro": "Use this checklist table to separate a real ordering flow from a generic missed-call autoresponder.",
+      "columns": [
+        "Capability",
+        "What good looks like",
+        "What to watch for"
+      ],
+      "rows": [
+        {
+          "label": "Actual order capture",
+          "recommendation": "Guests can continue the order by text immediately after the missed call.",
+          "why": "If the guest still has to call back or switch channels too early, the same demand leak remains."
+        },
+        {
+          "label": "Restaurant order complexity",
+          "recommendation": "Menu items, modifiers, and special requests are handled cleanly.",
+          "why": "Most phone-friendly orders are not simple one-line tickets."
+        },
+        {
+          "label": "Operational handoff",
+          "recommendation": "The order reaches staff in a structured, confirmable format.",
+          "why": "Recovered revenue is less useful if staff still need to reconstruct the order manually."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Verify that the text flow can handle real menu questions and modifiers.",
+      "Check whether the guest sees a final order summary before the order moves forward.",
+      "Measure how often staff still have to re-enter or clarify the order manually.",
+      "Compare response speed after a missed call against your callback process.",
+      "Confirm that text ordering fits the same direct-order workflow as the rest of the operation."
+    ],
+    "faq": [
+      {
+        "question": "Does text ordering replace phone ordering entirely?",
+        "answer": "No. For many restaurants it works best as a recovery path after a missed call, not as a total replacement for every live phone conversation."
+      },
+      {
+        "question": "What if the order is complicated?",
+        "answer": "That is exactly the test. If the workflow cannot handle modifiers and clarifications, it is not a strong restaurant ordering flow yet."
+      },
+      {
+        "question": "Should the guest pay by text too?",
+        "answer": "That depends on the workflow, but the more important issue first is whether the order can be captured, confirmed, and handed off cleanly."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on off-premises and direct-order demand."
+      },
+      {
+        "category": "Industry context",
+        "label": "Stanford AI Index 2025",
+        "href": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+        "note": "Industry context for evaluating AI-assisted workflows against manual processes."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Missed call text back software for restaurants",
+        "href": "https://settro.net/missed-call-text-back-software-for-restaurants",
+        "note": "Public Settro page describing a text-back workflow after missed calls."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant phone ordering system",
+        "href": "https://settro.net/restaurant-phone-ordering-system",
+        "note": "Public Settro page on the broader phone-ordering system the text flow fits into."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Missed call text back software for restaurants",
+        "path": "/missed-call-text-back-software-for-restaurants"
+      },
+      {
+        "label": "Should I use missed-call text back, voicemail, or callbacks?",
+        "path": "/missed-call-text-back-vs-voicemail"
+      },
+      {
+        "label": "Restaurant phone ordering system",
+        "path": "/restaurant-phone-ordering-system"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the text-back order flow",
+      "description": "If you want to see what text ordering after a missed call actually has to do operationally, start with the missed-call workflow page rather than a generic autoresponder claim.",
+      "label": "See the text-back order flow",
+      "path": "/missed-call-text-back-software-for-restaurants"
+    }
+  },
+  "measureLostPhoneOrderRevenue": {
+    "cluster": "phoneSms",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "phoneOrderingSystem",
+    "question": "How do I measure lost phone-order revenue?",
+    "shortAnswer": "Start with three inputs: phone calls per week, missed-call rate, and average order value. That gives you a directional estimate of monthly and annual leakage. Then separate measurement from solution evaluation: use the formula to size the loss first, and use the calculator when you want to model different assumptions quickly.",
+    "ownerPain": "Owners usually know they are missing calls, but they do not know whether the loss is a rounding error or a real budget line. Without a simple measurement method, every workflow decision feels like guesswork.",
+    "directAnswerBullets": [
+      "Use missed calls per week, not only total inbound calls.",
+      "Pair the missed-call rate with average order value so the estimate reflects actual ticket size.",
+      "Keep missed-call revenue modeling separate from social, promo, or campaign demand.",
+      "Use the calculator to stress-test assumptions after you have the baseline inputs."
+    ],
+    "decisionSection": {
+      "title": "What to measure first",
+      "intro": "The point of this page is to answer the method question first. The calculator is the next step when you want faster scenario planning, not the starting point.",
+      "columns": [
+        "Input",
+        "Why it matters",
+        "What to avoid"
+      ],
+      "rows": [
+        {
+          "label": "Calls per week",
+          "recommendation": "Use real inbound call volume for the store or phone line you are evaluating.",
+          "why": "A high missed-call rate on a low-volume line means something very different from the same rate on a heavy direct-order line."
+        },
+        {
+          "label": "Missed-call rate",
+          "recommendation": "Measure overall first, then break out lunch, dinner, and after-hours if the problem is concentrated.",
+          "why": "Rush windows often drive the real revenue loss."
+        },
+        {
+          "label": "Average order value",
+          "recommendation": "Use your direct-order average, not a blended average that includes unrelated channels.",
+          "why": "The estimate should reflect the type of order you actually lose when the phone goes unanswered."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Pull weekly inbound call volume from the line or provider you actually use for orders.",
+      "Estimate missed-call rate overall, then by peak daypart if possible.",
+      "Use direct-order average order value instead of marketplace-heavy blended AOV.",
+      "Keep missed-call leakage separate from social or campaign-generated demand.",
+      "Use the calculator only after the baseline assumptions are clear."
+    ],
+    "faq": [
+      {
+        "question": "Should I count every missed call as a lost order?",
+        "answer": "Not necessarily. The formula is a directional estimate, so use your best understanding of how much of that call volume represents real order intent."
+      },
+      {
+        "question": "Why not just go straight to the calculator?",
+        "answer": "Because the calculator is only as good as the assumptions. Owners usually get better answers once they first clarify which numbers belong in the model."
+      },
+      {
+        "question": "Does this page measure social or text-order demand too?",
+        "answer": "No. This route owns the phone-order revenue question only. Social, DM, and campaign demand should be measured separately."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on direct ordering and off-premises demand."
+      },
+      {
+        "category": "Industry context",
+        "label": "Princeton GEO research",
+        "href": "https://arxiv.org/abs/2311.09735",
+        "note": "Industry context on clear answer-first documentation and extractable formulas."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Settro revenue loss calculator",
+        "href": "https://settro.net/calculator",
+        "note": "Public Settro calculator for missed-call leakage and recovery modeling."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant phone ordering system",
+        "href": "https://settro.net/restaurant-phone-ordering-system",
+        "note": "Public Settro page for the phone-order workflow this measurement supports."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Revenue loss calculator",
+        "path": "/calculator"
+      },
+      {
+        "label": "Is missed-call text back worth it for a restaurant?",
+        "path": "/is-missed-call-text-back-worth-it"
+      },
+      {
+        "label": "Restaurant phone ordering system",
+        "path": "/restaurant-phone-ordering-system"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Run the numbers once the inputs are clear",
+      "description": "If you already know calls per week, missed-call rate, and average order value, use the calculator to turn that baseline into monthly and annual leakage estimates.",
+      "label": "Open the calculator",
+      "path": "/calculator"
+    }
+  },
+  "howDoRestaurantsGetMoreOrdersFromSocialMedia": {
+    "cluster": "socialOrdering",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "socialMediaOrdering",
+    "question": "How do restaurants get more orders from social media?",
+    "shortAnswer": "Restaurants usually get more orders from social media by shortening the distance between attention and the order conversation. Posts and reels create demand, but the operational win comes from giving guests a fast next step inside Instagram, Facebook, or SMS instead of forcing a hard channel switch before intent is warm.",
+    "ownerPain": "Owners are not usually short on posts. They are short on conversion. Social content gets views, questions, and DMs, but too many restaurants still make customers hunt for a separate ordering path before the order is ready to happen.",
+    "directAnswerBullets": [
+      "Treat social as a demand-capture channel, not only a branding channel.",
+      "Use content that promotes a specific item, special, or offer instead of generic awareness posts.",
+      "Give the guest a message-first next step while intent is still fresh.",
+      "Measure message-to-order progression, not just views, likes, or reach."
+    ],
+    "decisionSection": {
+      "title": "Where social orders usually break",
+      "intro": "Most restaurants do not have a content problem first. They have a handoff problem between social attention and a usable direct-order workflow.",
+      "columns": [
+        "If this is happening",
+        "Adjust first",
+        "Why it helps"
+      ],
+      "rows": [
+        {
+          "label": "Posts get attention but few direct orders",
+          "recommendation": "Promote one clear item, special, or offer with a lower-friction next step.",
+          "why": "Generic awareness content rarely produces immediate order intent."
+        },
+        {
+          "label": "Guests DM with questions but staff answers slowly",
+          "recommendation": "Tighten the message response workflow before making more content.",
+          "why": "Social demand cools quickly when replies lag."
+        },
+        {
+          "label": "Customers must jump channels too early",
+          "recommendation": "Keep the first part of the order conversation inside the message channel.",
+          "why": "Early channel switching is where many social-originated orders disappear."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Review which posts or reels actually trigger DMs or order questions.",
+      "Use menu-item or offer-specific creative instead of only broad branding content.",
+      "Track time from social message to first response.",
+      "Measure message-to-order progression rather than social reach alone.",
+      "Make sure the guest has a usable next step without leaving the conversation too early."
+    ],
+    "faq": [
+      {
+        "question": "Do I need a big follower count first?",
+        "answer": "No. The more important question is whether the audience you already have can move from curiosity to an order conversation without friction."
+      },
+      {
+        "question": "Should social orders go to a separate inbox?",
+        "answer": "Usually no. That tends to create more operational drag. The better setup keeps social demand closer to the same ordering workflow as phone and text demand."
+      },
+      {
+        "question": "What should I measure first?",
+        "answer": "Start with message volume, response speed, message-to-order progression, and whether specific promos create more direct-order intent than generic content."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on direct ordering and off-premises restaurant demand."
+      },
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context for measuring traffic sources and campaign-originated demand."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Social media ordering for restaurants",
+        "href": "https://settro.net/social-media-ordering-for-restaurants",
+        "note": "Public Settro page for Instagram and Facebook message-based ordering."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant social ordering playbook",
+        "href": "https://settro.net/restaurant-social-ordering-playbook",
+        "note": "Public Settro playbook connecting promo reels, DMs, and direct-order workflows."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      },
+      {
+        "label": "How do I get restaurant orders from Instagram?",
+        "path": "/how-do-i-get-restaurant-orders-from-instagram"
+      },
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "See the social ordering workflow",
+      "description": "If the real issue is shortening the handoff from social attention to order intent, review the workflow page that shows how Settro frames Instagram and Facebook ordering publicly.",
+      "label": "Review social media ordering",
+      "path": "/social-media-ordering-for-restaurants"
+    }
+  },
+  "howDoIGetRestaurantOrdersFromInstagram": {
+    "cluster": "socialOrdering",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "socialMediaOrdering",
+    "question": "How do I get restaurant orders from Instagram?",
+    "shortAnswer": "Use Instagram to create item-specific demand, then give guests a fast path into a direct message or text conversation while the purchase intent is still warm. The mistake is assuming the reel or post is the conversion step. On Instagram, the order usually starts when the guest replies, asks, or taps into the conversation.",
+    "ownerPain": "Owners often see Instagram as either pure marketing or pure vanity. The problem is that attention is easy to count, but direct-order intent is harder to hold if the guest has to leave Instagram and restart the buying process somewhere else.",
+    "directAnswerBullets": [
+      "Promote specific dishes, specials, or offers instead of generic feed filler.",
+      "Use the caption and creative to invite a message or ordering conversation.",
+      "Respond quickly inside the Instagram flow so the customer does not drift away.",
+      "Track which posts trigger order conversations, not only which ones get likes."
+    ],
+    "decisionSection": {
+      "title": "What usually separates views from orders on Instagram",
+      "intro": "Most restaurants do not need more random posting. They need a tighter conversion path from Instagram attention into a usable direct-order conversation.",
+      "columns": [
+        "Signal",
+        "Change first",
+        "Why it matters"
+      ],
+      "rows": [
+        {
+          "label": "Lots of views, very few order inquiries",
+          "recommendation": "Shift to product-led creative with a clearer next step.",
+          "why": "Orders usually start from a dish, special, or urgency cue, not a generic brand post."
+        },
+        {
+          "label": "Guests send DMs but conversion is weak",
+          "recommendation": "Tighten the DM ordering flow and response time.",
+          "why": "The drop-off point is often after the first message, not before it."
+        },
+        {
+          "label": "The team has to move the guest somewhere else immediately",
+          "recommendation": "Keep the early order conversation closer to Instagram.",
+          "why": "Every forced switch increases abandonment risk."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Review which Instagram posts create actual DMs or order questions.",
+      "Promote one item, offer, or urgency point per post when the goal is orders.",
+      "Measure response time inside Instagram DMs.",
+      "Track how many DM conversations reach an order-ready stage.",
+      "Use the reel or post as the opener, not the full conversion system."
+    ],
+    "faq": [
+      {
+        "question": "Do stories or reels work better for orders?",
+        "answer": "Either can work if they create clear item-level intent. The more important factor is whether the guest gets a fast, low-friction next step once they respond."
+      },
+      {
+        "question": "Should I send everyone straight to a link in bio?",
+        "answer": "That can work for some audiences, but many restaurants lose more people when the first next step is a hard redirect instead of a message conversation."
+      },
+      {
+        "question": "What should I measure on Instagram?",
+        "answer": "Beyond views and reach, measure DM volume, response speed, message-to-order progression, and which creative themes create the strongest direct-order intent."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on restaurant demand and direct-order economics."
+      },
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context on how owners can think about source-level measurement."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Social media ordering for restaurants",
+        "href": "https://settro.net/social-media-ordering-for-restaurants",
+        "note": "Public Settro page stating customers can order through Instagram DMs."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant social ordering playbook",
+        "href": "https://settro.net/restaurant-social-ordering-playbook",
+        "note": "Public Settro workflow page connecting reels, Instagram conversations, and ordering."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      },
+      {
+        "label": "Can restaurants take orders through Instagram DMs?",
+        "path": "/can-restaurants-take-orders-through-instagram-dms"
+      },
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Map Instagram attention to a real ordering path",
+      "description": "If the issue is not posting frequency but weak conversion after the post, review the workflow page showing how Settro keeps Instagram conversations closer to ordering intent.",
+      "label": "Review Instagram ordering workflow",
+      "path": "/social-media-ordering-for-restaurants"
+    }
+  },
+  "canRestaurantsTakeOrdersThroughInstagramDms": {
+    "cluster": "socialOrdering",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "socialMediaOrdering",
+    "question": "Can restaurants take orders through Instagram DMs?",
+    "shortAnswer": "Yes, restaurants can take orders through Instagram DMs if the workflow can handle real menu questions, modifiers, and confirmation instead of only canned replies. The key operating question is not whether the DM exists. It is whether the DM conversation can move cleanly enough toward a structured order without creating extra staff chaos.",
+    "ownerPain": "Owners get DMs already. The frustration is that those conversations often sit in a social inbox, bounce between staff members, or die because no one can reply quickly enough during service.",
+    "directAnswerBullets": [
+      "A DM channel only helps if it can support real ordering questions, not just greetings.",
+      "The guest should be able to keep moving without being forced into a hard redirect at the first message.",
+      "Restaurants still need order confirmation before the ticket moves forward.",
+      "The operational test is whether the DM conversation lands in a workflow the team can actually use."
+    ],
+    "decisionSection": {
+      "title": "When Instagram DM ordering is a fit",
+      "intro": "Use this table to decide whether Instagram DMs are just a messaging channel for your restaurant or a real conversion channel.",
+      "columns": [
+        "If this is true",
+        "Likely fit",
+        "Reason"
+      ],
+      "rows": [
+        {
+          "label": "Guests already ask about menu items or availability in DMs",
+          "recommendation": "High fit.",
+          "why": "The order conversation is already trying to happen there."
+        },
+        {
+          "label": "Staff replies are inconsistent during service",
+          "recommendation": "Improve the workflow before pushing harder on social promotion.",
+          "why": "Demand without response speed usually becomes wasted attention."
+        },
+        {
+          "label": "Orders involve modifiers or special requests",
+          "recommendation": "Use a DM workflow that can handle restaurant order complexity.",
+          "why": "Simple link-outs and canned replies break down on real restaurant orders."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Check how many order-intent DMs you already receive today.",
+      "Measure how long guests wait for a response during open hours.",
+      "Confirm whether the workflow can handle modifiers and clarification questions.",
+      "Make sure the guest receives a clear order summary before final handoff.",
+      "Verify that DM-originated orders do not create a separate manual inbox for staff."
+    ],
+    "faq": [
+      {
+        "question": "Does Instagram DM ordering mean customers never leave Instagram?",
+        "answer": "That would be too strong as a blanket claim. The more credible benefit is that the early ordering conversation can stay in the DM channel long enough to reduce abandonment."
+      },
+      {
+        "question": "Can I still use a website ordering link too?",
+        "answer": "Yes. The question is which path better preserves intent for the guest in that moment. Some guests will use a link. Others convert better if the conversation starts in DM first."
+      },
+      {
+        "question": "What should I measure first?",
+        "answer": "Start with DM response time, message-to-order progression, and how much staff cleanup is still required once the conversation reaches operations."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on direct-order demand and off-premises ordering pressure."
+      },
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context for how source-level interactions can be measured."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Social media ordering for restaurants",
+        "href": "https://settro.net/social-media-ordering-for-restaurants",
+        "note": "Public Settro page stating customers can order through Instagram DMs, Facebook Messenger, and SMS."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Settro terms of service",
+        "href": "https://settro.net/terms",
+        "note": "Public legal language confirming support for Instagram Direct ordering workflows."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      },
+      {
+        "label": "How do I get restaurant orders from Instagram?",
+        "path": "/how-do-i-get-restaurant-orders-from-instagram"
+      },
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "See the DM ordering workflow",
+      "description": "If you want to evaluate whether Instagram DMs can work operationally, review the public workflow page instead of treating DMs like a simple marketing inbox.",
+      "label": "Review social media ordering",
+      "path": "/social-media-ordering-for-restaurants"
+    }
+  },
+  "canRestaurantsTakeOrdersThroughFacebookMessenger": {
+    "cluster": "socialOrdering",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "socialMediaOrdering",
+    "question": "Can restaurants take orders through Facebook Messenger?",
+    "shortAnswer": "Yes, restaurants can take orders through Facebook Messenger if the conversation can progress beyond simple auto-replies into a structured order flow. The real evaluation is whether Messenger lets guests keep moving while the order still ends up confirmed, usable, and close to the same operational workflow as other direct orders.",
+    "ownerPain": "Messenger often becomes a catch-all inbox for questions, menu requests, and order attempts. Without a clear flow, the restaurant either replies too slowly or ends up moving the guest through a clumsy manual process that feels worse than the original phone call.",
+    "directAnswerBullets": [
+      "Messenger can work when it is treated as an order-entry conversation, not just a social support inbox.",
+      "The workflow needs to handle menu questions, modifiers, and timing, not only canned responses.",
+      "The customer should get a clear confirmation step before the order reaches staff.",
+      "The restaurant still needs one operational path instead of another disconnected social inbox."
+    ],
+    "decisionSection": {
+      "title": "What to verify before using Messenger for orders",
+      "intro": "Messenger works best when it reduces friction for the customer without adding even more friction for the team.",
+      "columns": [
+        "Question",
+        "Good sign",
+        "Warning sign"
+      ],
+      "rows": [
+        {
+          "label": "Do customers already message the page with order intent?",
+          "recommendation": "Yes, the demand already exists in-channel.",
+          "why": "That means the workflow is solving a real behavior, not inventing one."
+        },
+        {
+          "label": "Can the restaurant reply consistently during service?",
+          "recommendation": "Yes, with a clear order workflow.",
+          "why": "Slow replies are where Messenger-originated orders usually stall out."
+        },
+        {
+          "label": "Does the order still end up in a usable format?",
+          "recommendation": "Yes, with confirmation and clean handoff.",
+          "why": "A conversation that staff still have to decode later is not a strong operating system."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Review how many order-intent Messenger conversations you already receive.",
+      "Measure response time during open hours and peak periods.",
+      "Confirm that order conversations can handle real restaurant complexity.",
+      "Check whether staff still have to retype Messenger orders manually.",
+      "Keep Messenger demand tied to the same direct-order workflow as other channels."
+    ],
+    "faq": [
+      {
+        "question": "Is Messenger better for some restaurants than others?",
+        "answer": "Yes. It tends to matter most for restaurants with an active Facebook presence or a local audience that already uses Messenger to ask questions and place orders."
+      },
+      {
+        "question": "Should Messenger replace my website ordering link?",
+        "answer": "Usually no. The better question is whether Messenger gives some guests a lower-friction first step before they would otherwise abandon the purchase."
+      },
+      {
+        "question": "What should I measure on this channel?",
+        "answer": "Track message volume, time to first response, message-to-order progression, and whether Messenger-originated orders create extra staff cleanup."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on direct-order economics and restaurant demand."
+      },
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context on campaign and source measurement."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Social media ordering for restaurants",
+        "href": "https://settro.net/social-media-ordering-for-restaurants",
+        "note": "Public Settro page stating customers can order through Facebook Messenger."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Settro terms of service",
+        "href": "https://settro.net/terms",
+        "note": "Public legal language confirming support for Facebook Messenger ordering workflows."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      },
+      {
+        "label": "How do restaurants get more orders from social media?",
+        "path": "/how-do-restaurants-get-more-orders-from-social-media"
+      },
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the Messenger workflow",
+      "description": "If your page already gets order questions in Messenger, the next step is to review how Settro frames Facebook and Instagram ordering publicly before you compare tools.",
+      "label": "Review social media ordering",
+      "path": "/social-media-ordering-for-restaurants"
+    }
+  },
+  "howCanMyRestaurantGetMoreDirectOnlineOrders": {
+    "cluster": "onlineOrderingIntegrations",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "restaurantOnlineOrderingSystem",
+    "question": "How can my restaurant get more direct online orders?",
+    "shortAnswer": "Get more direct online orders by tightening the whole path, not only by adding another order button. Owners usually win by improving discoverability, reducing friction from phone or social into ordering, keeping menus and hours synced, and giving guests a direct channel that does not leak them to marketplaces before the order is complete.",
+    "ownerPain": "Most restaurants do not lack order entry points. They lack one consistent system. Guests start on Google, the phone, Instagram, or a website, and then the order dies when menus are stale, the phone is missed, or the next step adds too much friction.",
+    "directAnswerBullets": [
+      "Treat direct online ordering as a workflow problem, not only a website problem.",
+      "Keep menus, hours, and fulfillment settings synced to the system staff already use.",
+      "Reduce channel-switching friction from phone, text, and social demand into ordering.",
+      "Protect direct-order economics by making the direct path easier to complete than the marketplace alternative."
+    ],
+    "decisionSection": {
+      "title": "Where direct orders usually leak",
+      "intro": "Use this table to identify whether your next gain comes from discoverability, operations, or channel handoff.",
+      "columns": [
+        "Leak point",
+        "What to improve",
+        "Why it matters"
+      ],
+      "rows": [
+        {
+          "label": "Guests discover you, but cannot find a clean direct path",
+          "recommendation": "Make the direct route easier to reach and easier to trust.",
+          "why": "If the marketplace is simpler than your direct option, many guests will default there."
+        },
+        {
+          "label": "Orders start by phone or DM and then stall",
+          "recommendation": "Tighten the handoff from conversation into ordering.",
+          "why": "A lot of direct demand starts outside the website first."
+        },
+        {
+          "label": "Menus, hours, or fulfillment settings drift out of sync",
+          "recommendation": "Anchor the ordering workflow closer to the POS and dashboard the staff already manage.",
+          "why": "Operational inconsistency kills repeatability and trust."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Review where direct-order demand actually starts today: web, phone, Google, Instagram, or Facebook.",
+      "Confirm that menus and hours stay synced with the ordering system guests see.",
+      "Check whether missed calls and social messages have a clean next step into ordering.",
+      "Compare direct-order friction against the marketplace path your guests already know.",
+      "Use one operational system instead of stacking disconnected ordering surfaces."
+    ],
+    "faq": [
+      {
+        "question": "Is this mainly a website conversion problem?",
+        "answer": "Only partly. For many restaurants, a meaningful share of direct-order demand still starts from phone calls, text messages, or social conversations before the website is ever involved."
+      },
+      {
+        "question": "Do I need to compete with marketplaces on convenience?",
+        "answer": "Yes, but the answer is not always a prettier website. It is usually a cleaner direct path that keeps orders close to your own systems and brand."
+      },
+      {
+        "question": "What should I measure first?",
+        "answer": "Track direct-order volume by source, response speed on phone and social channels, and how often operational issues like stale menus or slow handoffs block completion."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on direct ordering, off-premises demand, and restaurant economics."
+      },
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context for measuring where direct-order demand originates."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant online ordering system",
+        "href": "https://settro.net/restaurant-online-ordering-system",
+        "note": "Public Settro hub for direct online ordering and POS-connected workflow design."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Social media ordering for restaurants",
+        "href": "https://settro.net/social-media-ordering-for-restaurants",
+        "note": "Public Settro page showing that some direct-order demand begins in message channels."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant online ordering system",
+        "path": "/restaurant-online-ordering-system"
+      },
+      {
+        "label": "What is the best online ordering system for a small restaurant?",
+        "path": "/what-is-the-best-online-ordering-system-for-a-small-restaurant"
+      },
+      {
+        "label": "Square online ordering for restaurants",
+        "path": "/square-online-ordering-for-restaurants"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the direct-order hub",
+      "description": "If you want to evaluate the whole direct-order system instead of only one channel, start with the broad online-ordering workflow page and then branch into Square or Clover if needed.",
+      "label": "Review restaurant online ordering",
+      "path": "/restaurant-online-ordering-system"
+    }
+  },
+  "whatIsTheBestOnlineOrderingSystemForSmallRestaurant": {
+    "cluster": "onlineOrderingIntegrations",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "restaurantOnlineOrderingSystem",
+    "question": "What is the best online ordering system for a small restaurant?",
+    "shortAnswer": "The best online ordering system for a small restaurant is usually the one that keeps orders, menus, and updates closest to the POS you already run, while also reducing extra labor, channel-switching, and commission pressure. Small teams usually need fewer disconnected tools, not more features on separate surfaces.",
+    "ownerPain": "Small operators usually do not have dedicated e-commerce staff. Every extra tablet, dashboard, or menu update job falls back on the same few people already running service, phones, and prep.",
+    "directAnswerBullets": [
+      "Start with operational fit, not the longest features list.",
+      "Prioritize menu sync, staff simplicity, and low-friction ordering over flashy extras.",
+      "Make sure phone, text, and social demand can still connect to the same system if they matter for your store.",
+      "Avoid setups that create more manual cleanup than they save."
+    ],
+    "decisionSection": {
+      "title": "How small restaurants should evaluate online ordering",
+      "intro": "A small restaurant usually wins with the simplest system that keeps the team in one workflow and gives guests a clean direct path.",
+      "columns": [
+        "Evaluation area",
+        "Best sign",
+        "Bad sign"
+      ],
+      "rows": [
+        {
+          "label": "Menu and hours management",
+          "recommendation": "One place to update what guests see and what staff run.",
+          "why": "If updates happen in multiple systems, small teams fall behind fast."
+        },
+        {
+          "label": "Channel handling",
+          "recommendation": "Phone, text, and social demand can stay close to the same ordering workflow.",
+          "why": "Guests do not all start from the website first."
+        },
+        {
+          "label": "Staff burden",
+          "recommendation": "Little to no re-entry, fewer inboxes, fewer screens.",
+          "why": "Small teams feel channel sprawl more than large ones do."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "List every place your team updates menus, hours, and fulfillment settings today.",
+      "Check whether online orders land in the same operational system as the rest of the store.",
+      "Look for signs of channel sprawl: extra inboxes, extra tablets, or manual re-entry.",
+      "Compare total operational drag, not just subscription price.",
+      "Prefer the system your team can maintain consistently on a normal week."
+    ],
+    "faq": [
+      {
+        "question": "Should a small restaurant choose the cheapest option?",
+        "answer": "Only if it is also maintainable. The cheaper tool often becomes more expensive when it creates re-entry, stale menus, or missed direct-order demand."
+      },
+      {
+        "question": "Do small restaurants really need phone and social ordering in the same system?",
+        "answer": "Not every store does, but many do. The deciding factor is where your direct-order demand actually starts today."
+      },
+      {
+        "question": "What matters more than features?",
+        "answer": "Reliability, menu sync, staff simplicity, and whether the system keeps direct orders easier to complete than the alternatives."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on direct ordering and restaurant operating pressure."
+      },
+      {
+        "category": "Industry context",
+        "label": "Square online ordering profiles",
+        "href": "https://squareup.com/us/en/online-ordering",
+        "note": "Official Square reference for unified menu, orders, and dashboard-based online ordering."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant online ordering system",
+        "href": "https://settro.net/restaurant-online-ordering-system",
+        "note": "Public Settro hub for direct online ordering and POS-connected workflow design."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant phone ordering system",
+        "href": "https://settro.net/restaurant-phone-ordering-system",
+        "note": "Public Settro page showing how phone-originated demand can fit the same direct-order system."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant online ordering system",
+        "path": "/restaurant-online-ordering-system"
+      },
+      {
+        "label": "How can my restaurant get more direct online orders?",
+        "path": "/how-can-my-restaurant-get-more-direct-online-orders"
+      },
+      {
+        "label": "Do I need another tablet for restaurant online ordering?",
+        "path": "/do-i-need-another-tablet-for-restaurant-online-ordering"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Evaluate the whole operating fit",
+      "description": "If you are choosing for a small team, start with the broader online-ordering hub and use it to evaluate operational fit before comparing branded POS pages.",
+      "label": "Review restaurant online ordering",
+      "path": "/restaurant-online-ordering-system"
+    }
+  },
+  "doesSquareOnlineOrderingWorkForRestaurants": {
+    "cluster": "onlineOrderingIntegrations",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "squareOnlineOrdering",
+    "question": "Does Square online ordering work for restaurants?",
+    "shortAnswer": "Yes, Square online ordering can work well for restaurants when Square stays central to menus, orders, and fulfillment settings. The real owner question is whether your direct-order flow also covers missed calls, text replies, and other conversations that start outside the website, because that is where many restaurants still leak revenue.",
+    "ownerPain": "Square operators usually already have a POS decision made. The uncertainty is not whether Square can take online orders. It is whether the overall direct-order workflow is complete enough for how their guests actually buy.",
+    "directAnswerBullets": [
+      "Square can support restaurant online ordering with synced menus and orders.",
+      "The bigger evaluation question is what happens when the order starts by phone or message instead of on the web.",
+      "Owners should look for one system that stays close to Square instead of stacking extra ordering surfaces.",
+      "Direct ordering is strongest when the guest has a clean path and the team avoids extra cleanup."
+    ],
+    "decisionSection": {
+      "title": "How to evaluate Square for your restaurant",
+      "intro": "Square can be a strong fit, but the right question is whether your full direct-order workflow stays close to Square without creating new operating gaps.",
+      "columns": [
+        "Question",
+        "Good sign",
+        "Why it matters"
+      ],
+      "rows": [
+        {
+          "label": "Are menus and orders unified in Square?",
+          "recommendation": "Yes, with one place to manage updates.",
+          "why": "Unified data reduces stale menus and ordering errors."
+        },
+        {
+          "label": "Can direct-order demand from phone or text still be recovered?",
+          "recommendation": "Yes, without a separate manual process.",
+          "why": "Not every guest starts on the web ordering page."
+        },
+        {
+          "label": "Does the team avoid more devices and inboxes?",
+          "recommendation": "Yes, the workflow stays close to Square operations.",
+          "why": "Extra surfaces create more labor and more missed handoffs."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Check that Square remains the operational anchor for menus and orders.",
+      "Review how your team handles missed calls and message-originated demand today.",
+      "Measure whether web ordering alone covers enough of your direct-order volume.",
+      "Look for extra tablets, dashboards, or manual re-entry in the current flow.",
+      "Compare direct-order economics against the alternatives your guests already use."
+    ],
+    "faq": [
+      {
+        "question": "Does Square handle menu and order sync well enough for restaurants?",
+        "answer": "Square's public online-ordering material emphasizes synced menus, orders, and dashboard management. The extra question is whether your workflow also handles demand that starts outside the web menu."
+      },
+      {
+        "question": "Should I treat Square as the full direct-order answer by itself?",
+        "answer": "Only if it covers the actual channels your guests use. Many stores still need a clean answer for missed calls or message-originated orders too."
+      },
+      {
+        "question": "What should I verify during evaluation?",
+        "answer": "Menu sync, order flow, fulfillment settings, channel handoff from phone or message demand, and whether the team avoids extra operational surfaces."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "Square online ordering profiles",
+        "href": "https://squareup.com/us/en/online-ordering",
+        "note": "Official Square page describing synced menus, orders, and no extra tablets at the counter."
+      },
+      {
+        "category": "Industry context",
+        "label": "Set up an online ordering profile | Square Support Center",
+        "href": "https://squareup.com/help/us/en/article/8521-set-up-the-new-ordering-page-for-online-ordering",
+        "note": "Official Square help article for dashboard-based online ordering setup."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Square online ordering for restaurants",
+        "href": "https://settro.net/square-online-ordering-for-restaurants",
+        "note": "Public Settro Square-specific workflow page."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant online ordering system",
+        "href": "https://settro.net/restaurant-online-ordering-system",
+        "note": "Public Settro hub for broader direct online ordering workflows."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Square online ordering for restaurants",
+        "path": "/square-online-ordering-for-restaurants"
+      },
+      {
+        "label": "Restaurant online ordering system",
+        "path": "/restaurant-online-ordering-system"
+      },
+      {
+        "label": "Do I need another tablet for restaurant online ordering?",
+        "path": "/do-i-need-another-tablet-for-restaurant-online-ordering"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the Square-specific workflow",
+      "description": "If your POS is already Square, the next step is to compare the broader direct-order workflow against what Square already anchors operationally.",
+      "label": "Review Square ordering workflow",
+      "path": "/square-online-ordering-for-restaurants"
+    }
+  },
+  "doesCloverHaveOnlineOrderingForRestaurants": {
+    "cluster": "onlineOrderingIntegrations",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "cloverOnlineOrdering",
+    "question": "Does Clover have online ordering for restaurants?",
+    "shortAnswer": "Yes, Clover has online ordering for restaurants. The more useful owner question is whether Clover can stay central to menus, order processing, and direct-order operations while also covering the missed calls, text replies, and message conversations that many restaurants deal with outside the website flow.",
+    "ownerPain": "Clover operators rarely ask whether online ordering exists in theory. They ask whether the overall system is clean enough to run without adding more manual work, more menu drift, or one more disconnected way for direct orders to arrive.",
+    "directAnswerBullets": [
+      "Clover publicly offers restaurant online ordering with synced menu and order processing.",
+      "The harder evaluation question is what happens when demand starts from phone, text, or social messages.",
+      "Owners should look for one direct-order system that stays close to Clover instead of splitting demand across separate tools.",
+      "Operational simplicity usually matters more than another isolated ordering surface."
+    ],
+    "decisionSection": {
+      "title": "What Clover operators should verify",
+      "intro": "Clover can handle online ordering, but owners still need to decide whether the broader direct-order workflow stays unified and usable.",
+      "columns": [
+        "Check",
+        "Good sign",
+        "Why it matters"
+      ],
+      "rows": [
+        {
+          "label": "Menu and order sync",
+          "recommendation": "Clover remains the source of truth.",
+          "why": "One menu is easier to maintain than several slightly different ones."
+        },
+        {
+          "label": "Direct-order recovery from other channels",
+          "recommendation": "Missed calls and messages still have a clean next step.",
+          "why": "Guests do not always start from the web ordering page."
+        },
+        {
+          "label": "Operational simplicity",
+          "recommendation": "The team is not juggling extra surfaces or cleanup work.",
+          "why": "Small restaurant teams feel workflow sprawl immediately."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Confirm that Clover stays central for menus and order processing.",
+      "Check how your team currently handles direct orders that start outside the website.",
+      "Review whether online ordering creates extra menu maintenance work.",
+      "Measure callback, re-entry, or manual handoff problems still happening today.",
+      "Look for the simplest workflow that still covers your actual demand channels."
+    ],
+    "faq": [
+      {
+        "question": "Is Clover enough if my guests still call a lot?",
+        "answer": "It may not be the full answer by itself. The deciding factor is whether your store also needs a clean direct-order path for calls or messages that start outside the web menu."
+      },
+      {
+        "question": "Does Clover sync online ordering with the POS?",
+        "answer": "Clover's public online-ordering pages emphasize synced menus and order processing inside the Clover system."
+      },
+      {
+        "question": "What should I compare during evaluation?",
+        "answer": "Menu sync, operational simplicity, direct-order recovery from non-web channels, and whether the team avoids extra screens or manual order cleanup."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "POS online ordering system | Clover",
+        "href": "https://www.clover.com/pos-systems/online-ordering",
+        "note": "Official Clover page for restaurant online ordering and synced processing."
+      },
+      {
+        "category": "Industry context",
+        "label": "Clover ordering websites",
+        "href": "https://www.clover.com/pos-solutions/clover-ordering-websites",
+        "note": "Official Clover page explaining menu sync and dashboard setup for ordering websites."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Clover online ordering for restaurants",
+        "href": "https://settro.net/clover-online-ordering-for-restaurants",
+        "note": "Public Settro Clover-specific workflow page."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant online ordering system",
+        "href": "https://settro.net/restaurant-online-ordering-system",
+        "note": "Public Settro hub for broader direct online ordering workflows."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Clover online ordering for restaurants",
+        "path": "/clover-online-ordering-for-restaurants"
+      },
+      {
+        "label": "Restaurant online ordering system",
+        "path": "/restaurant-online-ordering-system"
+      },
+      {
+        "label": "What is the best online ordering system for a small restaurant?",
+        "path": "/what-is-the-best-online-ordering-system-for-a-small-restaurant"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the Clover-specific workflow",
+      "description": "If your POS is already Clover, the next step is to compare Clover's online-ordering base with the broader direct-order workflow your store actually needs.",
+      "label": "Review Clover ordering workflow",
+      "path": "/clover-online-ordering-for-restaurants"
+    }
+  },
+  "doINeedAnotherTabletForRestaurantOnlineOrdering": {
+    "cluster": "onlineOrderingIntegrations",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "restaurantOnlineOrderingSystem",
+    "question": "Do I need another tablet for restaurant online ordering?",
+    "shortAnswer": "Usually no. Another tablet is often a sign that ordering, menus, or order status are being managed outside the system your team already runs. Owners should prefer an online-ordering workflow that keeps orders, updates, and handoff as close to the POS and primary dashboard as possible.",
+    "ownerPain": "Another tablet sounds minor until it becomes another queue to watch, another menu to update, and another place where orders can stall. Small teams usually feel that drag immediately during service.",
+    "directAnswerBullets": [
+      "Extra hardware often signals a fragmented workflow rather than a stronger one.",
+      "The best setup keeps menus, orders, and updates close to the POS and dashboard your team already uses.",
+      "Guests care about a smooth order path; staff care about not babysitting another screen.",
+      "If you add a tablet, make sure it removes more work than it creates."
+    ],
+    "decisionSection": {
+      "title": "How to decide if another device is justified",
+      "intro": "A separate device is only worth it if it clearly improves operations more than it adds maintenance, monitoring, and menu drift.",
+      "columns": [
+        "If this is true",
+        "Likely answer",
+        "Reason"
+      ],
+      "rows": [
+        {
+          "label": "Orders, menus, and updates already live in one system",
+          "recommendation": "Probably no extra tablet needed.",
+          "why": "Another screen adds monitoring work without solving a real gap."
+        },
+        {
+          "label": "The current setup forces manual re-entry or missed notifications",
+          "recommendation": "Fix the workflow first before adding hardware.",
+          "why": "A new device often masks a systems problem instead of solving it."
+        },
+        {
+          "label": "The new device truly unifies fulfillment and order status",
+          "recommendation": "Maybe, if it replaces more work than it adds.",
+          "why": "The test is labor saved, not hardware count alone."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "List every device or inbox your staff already monitors during service.",
+      "Check whether online orders already appear in the POS or primary dashboard.",
+      "Measure how often menu or order-status updates are duplicated across systems.",
+      "Compare the labor cost of one more device against the benefit it claims to provide.",
+      "Prefer the workflow that gives staff one clearer operational center."
+    ],
+    "faq": [
+      {
+        "question": "Why do owners care so much about one more tablet?",
+        "answer": "Because the device is rarely the real issue. The real issue is whether it creates another menu, another queue, or another handoff for the same small team to manage."
+      },
+      {
+        "question": "Can a separate device ever be worth it?",
+        "answer": "Yes, if it truly replaces more operational friction than it adds. But owners should prove that with workflow evidence, not assumption."
+      },
+      {
+        "question": "What is the better question to ask?",
+        "answer": "Ask whether the ordering workflow stays close to the system your team already uses, not just whether another screen is technically available."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "Square online ordering profiles",
+        "href": "https://squareup.com/us/en/online-ordering",
+        "note": "Official Square page noting that orders come through the POS and there is no need to juggle extra tablets at the counter."
+      },
+      {
+        "category": "Industry context",
+        "label": "Clover ordering websites",
+        "href": "https://www.clover.com/pos-solutions/clover-ordering-websites",
+        "note": "Official Clover page emphasizing one synced menu for in-restaurant and online transactions."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant online ordering system",
+        "href": "https://settro.net/restaurant-online-ordering-system",
+        "note": "Public Settro hub for keeping direct ordering closer to one operational workflow."
+      },
+      {
+        "category": "Public app proof",
+        "label": "Ordering configuration proof section",
+        "href": "https://settro.net/restaurant-online-ordering-system",
+        "note": "Public Settro hub section surfacing ordering configuration and dashboard-based workflow proof."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant online ordering system",
+        "path": "/restaurant-online-ordering-system"
+      },
+      {
+        "label": "Does Square online ordering work for restaurants?",
+        "path": "/does-square-online-ordering-work-for-restaurants"
+      },
+      {
+        "label": "Clover online ordering for restaurants",
+        "path": "/clover-online-ordering-for-restaurants"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the ordering workflow proof",
+      "description": "If your team is trying to avoid more hardware and more menu drift, start with the broader online-ordering hub and then compare the Square or Clover pages if your POS is already chosen.",
+      "label": "Review restaurant online ordering",
+      "path": "/restaurant-online-ordering-system"
+    }
+  },
+  "howDoIMakeRestaurantPromoVideos": {
+    "cluster": "promoVideo",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "aiVideoGenerator",
+    "question": "How do I make restaurant promo videos?",
+    "shortAnswer": "Start with a clear food or offer image, decide what order behavior you want to trigger, and make the video around one item, special, or moment instead of a generic brand montage. Operators usually need promo videos that are fast to produce, easy to publish, and tied to a real next step once a customer is interested.",
+    "ownerPain": "Most restaurants do not need a cinematic brand film every week. They need faster social content for specials, seasonal items, and routine promotions without waiting on repeated outside editing work.",
+    "directAnswerBullets": [
+      "Use one dish, one offer, or one moment as the focus of the video.",
+      "Optimize for speed to publish, not for maximal production complexity.",
+      "Make the next step obvious: reply, DM, order, or ask about the item.",
+      "Measure whether the video creates real conversation or order intent, not just passive views."
+    ],
+    "decisionSection": {
+      "title": "What kind of promo-video workflow fits restaurants",
+      "intro": "Restaurant operators usually need a repeatable workflow more than a one-off creative masterpiece.",
+      "columns": [
+        "Need",
+        "Better approach",
+        "Why it works"
+      ],
+      "rows": [
+        {
+          "label": "Weekly specials and seasonal pushes",
+          "recommendation": "Use a fast-turn workflow from existing food photos.",
+          "why": "Restaurants benefit from cadence and speed more than long production cycles."
+        },
+        {
+          "label": "A big brand launch or major campaign",
+          "recommendation": "Use more custom production if the stakes justify it.",
+          "why": "Not every restaurant video problem is the same."
+        },
+        {
+          "label": "Everyday demand generation",
+          "recommendation": "Tie the video to a direct next step in social or messaging.",
+          "why": "Content works best when it feeds a real conversion path."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Choose one item, offer, or time-sensitive promotion per video.",
+      "Start from usable photos you already have instead of waiting for a new shoot.",
+      "Keep the turnaround short enough for normal restaurant marketing cadence.",
+      "Make sure the post gives guests a clear next step after they watch.",
+      "Review whether the video creates DMs, order questions, or clicks that can be measured."
+    ],
+    "faq": [
+      {
+        "question": "Do I need professional footage every time?",
+        "answer": "Usually no. For routine restaurant marketing, the bigger constraint is speed and repeatability, not studio-level production quality."
+      },
+      {
+        "question": "What should the video actually promote?",
+        "answer": "A specific dish, special, combo, seasonal item, or offer. Generic brand mood videos are harder to connect to real orders."
+      },
+      {
+        "question": "How do I know if the video is working?",
+        "answer": "Measure whether it creates the next behavior you want, such as DMs, order questions, or direct-order traffic, not just passive engagement."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on restaurant margin pressure and practical operator efficiency."
+      },
+      {
+        "category": "Industry context",
+        "label": "Stanford AI Index 2025",
+        "href": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+        "note": "Industry context for how operators evaluate AI-assisted workflows."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "AI video generator for restaurants",
+        "href": "https://settro.net/ai-video-generator-for-restaurants",
+        "note": "Public Settro page for promo-reel creation from a restaurant photo."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant social ordering playbook",
+        "href": "https://settro.net/restaurant-social-ordering-playbook",
+        "note": "Public Settro workflow page connecting reels to DM ordering."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "AI video generator for restaurants",
+        "path": "/ai-video-generator-for-restaurants"
+      },
+      {
+        "label": "How do I create restaurant reels faster?",
+        "path": "/how-do-i-create-restaurant-reels-faster"
+      },
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "See the reel workflow publicly",
+      "description": "If the issue is faster restaurant video production, review the public reel page that already includes a demo asset and the dashboard-driven workflow copy.",
+      "label": "Review AI video workflow",
+      "path": "/ai-video-generator-for-restaurants"
+    }
+  },
+  "whatIsTheBestAiVideoGeneratorForRestaurants": {
+    "cluster": "promoVideo",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "aiVideoGenerator",
+    "question": "What is the best AI video generator for restaurants?",
+    "shortAnswer": "The best AI video generator for restaurants is usually the one that turns existing food photos into publishable short-form content quickly enough for normal weekly marketing, while still fitting the way the restaurant actually drives orders. Owners should judge speed, usability, and downstream conversion value more than novelty alone.",
+    "ownerPain": "Restaurants do not need endless creative controls if those controls slow everything down. They need a tool that turns ordinary menu photography into content the team can publish before the special, item, or promotion is no longer timely.",
+    "directAnswerBullets": [
+      "Judge AI video tools on time to publish, not just output style.",
+      "Look for a workflow built around routine food photos, not only polished ad assets.",
+      "Prefer a tool that fits your existing social and order-conversion process.",
+      "Measure whether the videos create conversations or sales signals, not just novelty."
+    ],
+    "decisionSection": {
+      "title": "How restaurant owners should compare AI video tools",
+      "intro": "The strongest tool is usually the one the team will actually use every week, not the one with the longest settings menu.",
+      "columns": [
+        "Evaluation point",
+        "Good sign",
+        "Why it matters"
+      ],
+      "rows": [
+        {
+          "label": "Input requirements",
+          "recommendation": "Works from photos the restaurant already has.",
+          "why": "If content creation depends on new shoots every time, the workflow stays slow."
+        },
+        {
+          "label": "Turnaround speed",
+          "recommendation": "Fast enough for routine promotions and weekly cadence.",
+          "why": "Restaurants often market time-sensitive items."
+        },
+        {
+          "label": "Commercial fit",
+          "recommendation": "Connects naturally to how the restaurant wants guests to respond next.",
+          "why": "Good content without a conversion path is less valuable operationally."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Test whether a normal food photo can become a usable promo asset quickly.",
+      "Check if the team can publish without outside editing help on routine content.",
+      "Make sure the workflow supports the social channels you actually use.",
+      "Tie evaluation to item promos, specials, and limited-time offers instead of abstract branding.",
+      "Measure whether the content leads to DMs, order questions, or direct-order activity."
+    ],
+    "faq": [
+      {
+        "question": "Should I choose the most customizable tool?",
+        "answer": "Not necessarily. For restaurants, the more useful question is whether the tool is fast and reliable enough to support everyday marketing cadence."
+      },
+      {
+        "question": "Do I need a separate tool just for publishing too?",
+        "answer": "Sometimes, but simpler workflows are usually better. The more steps you add, the less likely the team is to publish consistently."
+      },
+      {
+        "question": "What makes a tool good for restaurants specifically?",
+        "answer": "It should work from ordinary food photos, publish fast enough for real promotions, and fit the restaurant's direct-order or social-conversion flow."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "Stanford AI Index 2025",
+        "href": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+        "note": "Industry context for how businesses compare AI-assisted content workflows."
+      },
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on operational efficiency and practical restaurant marketing constraints."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "AI video generator for restaurants",
+        "href": "https://settro.net/ai-video-generator-for-restaurants",
+        "note": "Public Settro page for generating short-form restaurant promo reels."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant social ordering playbook",
+        "href": "https://settro.net/restaurant-social-ordering-playbook",
+        "note": "Public Settro workflow page showing how reels fit a broader order-conversion system."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "AI video generator for restaurants",
+        "path": "/ai-video-generator-for-restaurants"
+      },
+      {
+        "label": "How do I make restaurant promo videos?",
+        "path": "/how-do-i-make-restaurant-promo-videos"
+      },
+      {
+        "label": "What kind of restaurant reels actually lead to orders?",
+        "path": "/what-kind-of-restaurant-reels-actually-lead-to-orders"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Evaluate the public reel workflow",
+      "description": "If the question is which AI video workflow fits a restaurant best, review the public page that already shows the demo asset and how Settro connects reel creation to publishing.",
+      "label": "Review AI video workflow",
+      "path": "/ai-video-generator-for-restaurants"
+    }
+  },
+  "howDoICreateRestaurantReelsFaster": {
+    "cluster": "promoVideo",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "aiVideoGenerator",
+    "question": "How do I create restaurant reels faster?",
+    "shortAnswer": "Create restaurant reels faster by starting from photos you already have, narrowing each reel to one menu item or offer, and using a workflow that can generate and publish short-form content without a full outside editing loop every time. For most operators, faster reels come from fewer handoffs, not more creative complexity.",
+    "ownerPain": "Restaurants usually do not stop posting because they lack ideas. They stop because every reel turns into a mini production project with too many approvals, too much editing, and too little time left in the week.",
+    "directAnswerBullets": [
+      "Use existing food photos as the starting point.",
+      "Keep each reel focused on one item, offer, or message.",
+      "Reduce the number of tools or people required to get from image to publish.",
+      "Treat speed as a workflow design problem, not only an editing skill problem."
+    ],
+    "decisionSection": {
+      "title": "What usually slows reels down",
+      "intro": "Most reel delays are not creative-block problems. They are workflow bottlenecks.",
+      "columns": [
+        "Bottleneck",
+        "Fix first",
+        "Why it helps"
+      ],
+      "rows": [
+        {
+          "label": "Every reel needs new footage",
+          "recommendation": "Start from usable photos for routine promotions.",
+          "why": "That removes the scheduling problem before editing even begins."
+        },
+        {
+          "label": "The team relies on outside editing for everything",
+          "recommendation": "Use a faster in-house generation path for recurring content.",
+          "why": "Routine marketing usually does not justify a custom edit every time."
+        },
+        {
+          "label": "Publishing still takes too many manual steps",
+          "recommendation": "Use a workflow that stays close to the same dashboard and channels.",
+          "why": "Editing time is only one part of the delay."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Count how many steps it currently takes to go from photo to published reel.",
+      "Separate recurring promo content from one-off brand campaigns.",
+      "Use one clear menu item or offer per reel.",
+      "Reduce how many people need to touch the reel before publish.",
+      "Track whether faster reels still create conversation or order intent."
+    ],
+    "faq": [
+      {
+        "question": "Is faster always better?",
+        "answer": "Only if the reel is still good enough to publish and specific enough to support a real promotion. Faster low-signal content is not the goal."
+      },
+      {
+        "question": "Should I batch restaurant reels?",
+        "answer": "Batching can help, but many restaurants still need a quick-turn option for specials, weather shifts, or limited-time offers."
+      },
+      {
+        "question": "What should I remove first to speed things up?",
+        "answer": "Usually the biggest gains come from removing extra production steps: new filming requirements, outside edit loops, and manual publishing handoffs."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "Stanford AI Index 2025",
+        "href": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+        "note": "Industry context on workflow automation and AI-assisted production."
+      },
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on operator time pressure and practical marketing constraints."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "AI video generator for restaurants",
+        "href": "https://settro.net/ai-video-generator-for-restaurants",
+        "note": "Public Settro page for faster reel generation from a restaurant photo."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant social ordering playbook",
+        "href": "https://settro.net/restaurant-social-ordering-playbook",
+        "note": "Public Settro playbook showing how faster reels fit the ordering workflow."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "AI video generator for restaurants",
+        "path": "/ai-video-generator-for-restaurants"
+      },
+      {
+        "label": "How do I make restaurant promo videos?",
+        "path": "/how-do-i-make-restaurant-promo-videos"
+      },
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the faster reel workflow",
+      "description": "If speed to publish is the real problem, review the public page that shows how Settro frames photo-to-reel generation and dashboard-driven publishing today.",
+      "label": "Review AI video workflow",
+      "path": "/ai-video-generator-for-restaurants"
+    }
+  },
+  "whatKindOfRestaurantReelsActuallyLeadToOrders": {
+    "cluster": "promoVideo",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "aiVideoGenerator",
+    "question": "What kind of restaurant reels actually lead to orders?",
+    "shortAnswer": "Restaurant reels tend to lead to orders when they make one item, special, or occasion feel easy to act on right now. Reels that only create ambiance are harder to connect to revenue. Owners usually get better order intent from reels tied to a dish, a time-sensitive offer, or a next step that can continue into DMs or direct ordering.",
+    "ownerPain": "Many restaurants post visually strong reels that create attention but no clear buying motion. The problem is not always the creative quality. It is that the reel does not make the next action obvious enough for a hungry customer.",
+    "directAnswerBullets": [
+      "Lead with a product, not just a mood.",
+      "Use urgency or clarity: today's special, limited offer, featured combo, or seasonal item.",
+      "Give the customer an obvious next step after the reel.",
+      "Judge reels by message or order behavior, not by views alone."
+    ],
+    "decisionSection": {
+      "title": "Reels that usually sell better",
+      "intro": "The more directly the reel connects a guest to one buying decision, the easier it is to measure and repeat.",
+      "columns": [
+        "Reel type",
+        "Order potential",
+        "Reason"
+      ],
+      "rows": [
+        {
+          "label": "Featured dish or combo",
+          "recommendation": "Often strong.",
+          "why": "It gives the customer one clear thing to want."
+        },
+        {
+          "label": "Special or limited-time offer",
+          "recommendation": "Often strong if the next step is easy.",
+          "why": "Urgency helps turn attention into action."
+        },
+        {
+          "label": "General brand mood reel",
+          "recommendation": "Usually weaker for direct orders.",
+          "why": "It may build awareness but does not always create immediate buying intent."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Review which reels create DMs, order questions, or direct traffic, not just views.",
+      "Tie reels to one menu item, offer, or occasion whenever the goal is orders.",
+      "Keep the next step easy enough to act on immediately.",
+      "Separate awareness content from order-driving content in your reporting.",
+      "Repeat the creative patterns that create real downstream action."
+    ],
+    "faq": [
+      {
+        "question": "Can brand reels still matter?",
+        "answer": "Yes, but they are usually harder to tie directly to same-session order behavior than item-led or offer-led reels."
+      },
+      {
+        "question": "Should every reel try to sell immediately?",
+        "answer": "Not every reel, but the ones you want to measure against orders should make the product and next action much clearer."
+      },
+      {
+        "question": "What should I track to learn which reels work?",
+        "answer": "Track DMs, clicks, order questions, and downstream direct-order behavior for each reel theme or promo style, not just reach."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on restaurant demand and off-premises conversion pressure."
+      },
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context for measuring content-driven traffic and conversions by source."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "AI video generator for restaurants",
+        "href": "https://settro.net/ai-video-generator-for-restaurants",
+        "note": "Public Settro page for creating restaurant promo reels quickly."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant social ordering playbook",
+        "href": "https://settro.net/restaurant-social-ordering-playbook",
+        "note": "Public Settro playbook showing how reels can lead into DMs and direct-order conversations."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant social ordering playbook",
+        "path": "/restaurant-social-ordering-playbook"
+      },
+      {
+        "label": "How do I make restaurant promo videos?",
+        "path": "/how-do-i-make-restaurant-promo-videos"
+      },
+      {
+        "label": "AI video generator for restaurants",
+        "path": "/ai-video-generator-for-restaurants"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "See how reels connect to order intent",
+      "description": "If you want to evaluate reels as part of a direct-order system instead of a pure awareness tactic, review the playbook that maps the reel-to-DM workflow publicly.",
+      "label": "Review the social ordering playbook",
+      "path": "/restaurant-social-ordering-playbook"
+    }
+  },
+  "howDoIWinBackInactiveRestaurantCustomers": {
+    "cluster": "campaignsRetentionReporting",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "restaurantReEngagementCampaigns",
+    "question": "How do I win back inactive restaurant customers?",
+    "shortAnswer": "Start by defining inactivity clearly, segmenting the audience, and sending one simple offer or reminder through the channels your customers actually use. Restaurants usually win back inactive customers with targeted follow-up and clean reporting, not with blasting the full customer list every time a slow week shows up.",
+    "ownerPain": "Inactive customers are expensive because the restaurant already paid to acquire them once. Owners know there is money sitting in the database, but many campaigns fail because the list is too broad, the offer is weak, or there is no way to see what actually worked.",
+    "directAnswerBullets": [
+      "Define inactivity first so the campaign has a real audience and a real goal.",
+      "Target a segment instead of sending the same message to everyone.",
+      "Use one clear offer, message, or reason to come back.",
+      "Track delivery and downstream performance so you know whether the campaign is worth repeating."
+    ],
+    "decisionSection": {
+      "title": "What usually makes re-engagement campaigns work",
+      "intro": "The strongest win-back campaigns are specific: specific audience, specific reason, specific follow-up metric.",
+      "columns": [
+        "If this is true",
+        "Do this first",
+        "Why it helps"
+      ],
+      "rows": [
+        {
+          "label": "You do not know who counts as inactive",
+          "recommendation": "Set a simple inactivity definition before you send anything.",
+          "why": "A vague audience produces vague results."
+        },
+        {
+          "label": "You already know which customers have gone quiet",
+          "recommendation": "Send a focused win-back message with one clear next step.",
+          "why": "Clarity usually beats message length in re-engagement."
+        },
+        {
+          "label": "Past campaigns were sent broadly and felt noisy",
+          "recommendation": "Segment the audience and compare results by channel.",
+          "why": "Better targeting protects both response rates and customer goodwill."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Define what inactive means for your store before building the campaign.",
+      "Choose one audience segment instead of defaulting to the full customer list.",
+      "Use one specific offer, reminder, or menu hook per campaign.",
+      "Track delivery and response results by channel.",
+      "Compare win-back campaigns against repeat-purchase or new-customer campaigns separately."
+    ],
+    "faq": [
+      {
+        "question": "How long should a customer be inactive before I target them?",
+        "answer": "That depends on your order cadence. The important part is defining the rule clearly enough that you can reuse it and compare campaign results over time."
+      },
+      {
+        "question": "Should inactive customers get bigger discounts?",
+        "answer": "Not always. Sometimes a simple reminder, featured item, or comeback reason is enough. The right test is response and margin, not discount size alone."
+      },
+      {
+        "question": "What should I measure first?",
+        "answer": "Measure delivery, audience size, response behavior, and whether the campaign actually creates return orders from the inactive segment you targeted."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context on campaign source measurement and attribution."
+      },
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context on retention pressure, repeat demand, and restaurant economics."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant re-engagement campaigns",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub for re-engagement campaigns, targeting, and reporting workflow."
+      },
+      {
+        "category": "Public app proof",
+        "label": "Campaign audience and reporting proof section",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub section surfacing audience segments, channel targets, delivery metrics, and dashboard summaries from the app workflow."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant re-engagement campaigns",
+        "path": "/restaurant-re-engagement-campaigns"
+      },
+      {
+        "label": "What restaurant text message campaigns actually work?",
+        "path": "/what-restaurant-text-message-campaigns-actually-work"
+      },
+      {
+        "label": "How do I track restaurant campaign performance?",
+        "path": "/how-do-i-track-restaurant-campaign-performance"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the re-engagement workflow publicly",
+      "description": "If you want to compare targeted win-back campaigns against your current approach, review the public hub that surfaces audience, channel, and reporting proof before you choose a tool.",
+      "label": "Review re-engagement campaigns",
+      "path": "/restaurant-re-engagement-campaigns"
+    }
+  },
+  "whatRestaurantTextMessageCampaignsActuallyWork": {
+    "cluster": "campaignsRetentionReporting",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "restaurantReEngagementCampaigns",
+    "question": "What restaurant text message campaigns actually work?",
+    "shortAnswer": "Restaurant text-message campaigns usually work when they are targeted, timely, and specific. Broad blasts with vague copy tend to underperform. Owners usually get better results from campaigns tied to an audience segment, one clear offer or reminder, and reporting that shows whether the message created return orders instead of just more message volume.",
+    "ownerPain": "Restaurants know SMS can drive action, but many owners hesitate because untargeted campaigns feel spammy, hard to measure, and risky for a customer base they want to keep loyal.",
+    "directAnswerBullets": [
+      "Target the right audience before you write the message.",
+      "Use one offer, one reminder, or one comeback reason per campaign.",
+      "Match channel to entitlement and customer behavior instead of sending everything everywhere.",
+      "Judge campaigns by delivered and downstream results, not by send count alone."
+    ],
+    "decisionSection": {
+      "title": "Which text campaigns tend to perform better",
+      "intro": "The best-performing text campaigns usually answer three questions clearly: who is it for, why now, and what should the customer do next?",
+      "columns": [
+        "Campaign type",
+        "Usually stronger when",
+        "Main risk"
+      ],
+      "rows": [
+        {
+          "label": "Inactive-customer win-back",
+          "recommendation": "You define inactivity clearly and give a simple comeback reason.",
+          "why": "The segment is already meaningful, so the message feels more relevant."
+        },
+        {
+          "label": "Limited-time offer",
+          "recommendation": "The timing and offer are genuinely specific.",
+          "why": "Urgency helps, but vague promotions wear out quickly."
+        },
+        {
+          "label": "Broad all-customer blast",
+          "recommendation": "Use sparingly and only when the message matters to nearly everyone.",
+          "why": "These campaigns create the most fatigue and the weakest learning."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Start with one audience segment instead of the full list.",
+      "Use one specific offer, reminder, or event hook in the message.",
+      "Check which channels are actually available and appropriate for that audience.",
+      "Track delivered results and any downstream order behavior.",
+      "Compare repeat performance by campaign type before increasing volume."
+    ],
+    "faq": [
+      {
+        "question": "Should every text include a discount?",
+        "answer": "No. Some campaigns work with urgency, convenience, or a specific menu hook. The right test is whether the message creates the response you want without eroding margin unnecessarily."
+      },
+      {
+        "question": "How often should restaurants text customers?",
+        "answer": "There is no universal cadence. Relevance and targeting matter more than a fixed schedule. Too many weak messages usually perform worse than fewer stronger ones."
+      },
+      {
+        "question": "What should I measure after a send?",
+        "answer": "Measure audience size, delivery outcomes, response behavior, and whether the campaign created return orders from the intended segment."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context for campaign source tracking and attribution."
+      },
+      {
+        "category": "Industry context",
+        "label": "Google Analytics reports overview",
+        "href": "https://support.google.com/analytics/answer/9212670?hl=en-NA",
+        "note": "Industry context for campaign and acquisition reporting structure."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant re-engagement campaigns",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub for SMS and social re-engagement campaigns."
+      },
+      {
+        "category": "Public app proof",
+        "label": "Campaign channels and delivery proof section",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub section surfacing channel targets, delivery metrics, and dashboard reporting from the app workflow."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant re-engagement campaigns",
+        "path": "/restaurant-re-engagement-campaigns"
+      },
+      {
+        "label": "How do I win back inactive restaurant customers?",
+        "path": "/how-do-i-win-back-inactive-restaurant-customers"
+      },
+      {
+        "label": "What restaurant marketing KPIs should I track?",
+        "path": "/what-restaurant-marketing-kpis-should-i-track"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "See how Settro frames campaign targeting publicly",
+      "description": "If you want to compare campaign ideas against a real restaurant workflow, review the public hub that now surfaces audience segmentation, channel selection, and campaign reporting proof.",
+      "label": "Review re-engagement campaigns",
+      "path": "/restaurant-re-engagement-campaigns"
+    }
+  },
+  "howDoITrackRestaurantCampaignPerformance": {
+    "cluster": "campaignsRetentionReporting",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "restaurantReEngagementCampaigns",
+    "question": "How do I track restaurant campaign performance?",
+    "shortAnswer": "Track campaign performance in layers: audience targeted, messages delivered, customer responses, and downstream order behavior. Restaurants usually get better decisions when they separate campaign activity from campaign outcome. Delivery alone is not performance, and revenue alone is too late if you never learn which audience, channel, or message actually moved.",
+    "ownerPain": "Owners often know campaigns went out, but they cannot explain why one worked and another failed. Without clear reporting, the team keeps guessing on audience, message, and channel every time a slow week appears.",
+    "directAnswerBullets": [
+      "Start with audience size and channel selection so you know what the campaign was trying to do.",
+      "Track delivery outcomes separately from downstream orders or redemptions.",
+      "Compare campaigns by segment and channel, not just by message copy.",
+      "Use reporting to decide what to repeat, not only to justify what already happened."
+    ],
+    "decisionSection": {
+      "title": "What good campaign tracking includes",
+      "intro": "The goal is to see both execution quality and business outcome, because those are not the same thing.",
+      "columns": [
+        "Tracking layer",
+        "What to record",
+        "Why it matters"
+      ],
+      "rows": [
+        {
+          "label": "Audience and channel",
+          "recommendation": "Who you targeted and where the message was sent.",
+          "why": "You cannot compare results meaningfully if the audience changes every time."
+        },
+        {
+          "label": "Delivery outcome",
+          "recommendation": "Sent, delivered, failed, and timing details.",
+          "why": "A weak campaign idea looks different from a delivery problem."
+        },
+        {
+          "label": "Downstream result",
+          "recommendation": "Return orders, redemptions, or channel-attributed conversions.",
+          "why": "This is where campaign activity becomes business performance."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Record audience segment and channel targets on every campaign.",
+      "Track sent, delivered, and failed results separately.",
+      "Tag or compare the downstream orders you believe the campaign created.",
+      "Review performance by channel and segment, not only by total send volume.",
+      "Use the same scorecard every campaign so you can compare patterns over time."
+    ],
+    "faq": [
+      {
+        "question": "Is delivery rate enough to judge performance?",
+        "answer": "No. Delivery tells you whether the campaign reached people. It does not tell you whether the message, segment, or offer actually drove the outcome you wanted."
+      },
+      {
+        "question": "What if I cannot tie every order to a campaign perfectly?",
+        "answer": "You can still learn a lot by comparing audience, channel, delivery, and repeat ordering patterns consistently from campaign to campaign."
+      },
+      {
+        "question": "What is the minimum scorecard I should keep?",
+        "answer": "Audience segment, channels used, total recipients, sent, delivered, failed, and the downstream action you care about most."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "Google Analytics reports overview",
+        "href": "https://support.google.com/analytics/answer/9212670?hl=en-NA",
+        "note": "Industry context for how campaign and acquisition reporting is structured."
+      },
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context for source and campaign measurement."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant re-engagement campaigns",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub for campaign workflow, targeting, and reporting."
+      },
+      {
+        "category": "Public app proof",
+        "label": "Campaign delivery and dashboard proof section",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub section surfacing delivery counts, result summaries, and dashboard snapshots from the app workflow."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant re-engagement campaigns",
+        "path": "/restaurant-re-engagement-campaigns"
+      },
+      {
+        "label": "What restaurant marketing KPIs should I track?",
+        "path": "/what-restaurant-marketing-kpis-should-i-track"
+      },
+      {
+        "label": "How do I know if Instagram or Facebook is driving orders?",
+        "path": "/how-do-i-know-if-instagram-or-facebook-is-driving-orders"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the public reporting workflow",
+      "description": "If you need a reporting model that goes past simple send counts, review the campaign hub that now surfaces delivery and dashboard proof from the product workflow.",
+      "label": "Review campaign reporting workflow",
+      "path": "/restaurant-re-engagement-campaigns"
+    }
+  },
+  "whatRestaurantMarketingKpisShouldITrack": {
+    "cluster": "campaignsRetentionReporting",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "restaurantReEngagementCampaigns",
+    "question": "What restaurant marketing KPIs should I track?",
+    "shortAnswer": "Track restaurant marketing KPIs in three groups: demand created, orders completed, and repeat behavior improved. Owners usually need a tighter KPI set than they think. The most useful scorecard is the one that shows which channel or campaign created more direct orders, more repeat customers, or less wasted spend, not the one with the most widgets.",
+    "ownerPain": "Operators often drown in metrics that sound important but do not change decisions. Views, clicks, opens, and followers can all rise while direct orders stay flat. Without a tight KPI set, reporting becomes noise.",
+    "directAnswerBullets": [
+      "Choose KPIs that connect to direct-order behavior, not only awareness.",
+      "Separate channel activity metrics from order and repeat-customer outcomes.",
+      "Review KPIs by source or campaign, not only as site-wide totals.",
+      "Use a short scorecard the team will actually read every week."
+    ],
+    "decisionSection": {
+      "title": "A practical KPI scorecard for restaurant owners",
+      "intro": "Most restaurants do not need dozens of KPIs. They need a few metrics that explain whether marketing is creating more direct demand and repeat behavior.",
+      "columns": [
+        "KPI group",
+        "Examples",
+        "Why it matters"
+      ],
+      "rows": [
+        {
+          "label": "Demand created",
+          "recommendation": "Campaign recipients, delivered results, message or traffic volume by source.",
+          "why": "Shows whether marketing is actually reaching people and generating interest."
+        },
+        {
+          "label": "Orders completed",
+          "recommendation": "Direct orders, message-to-order progression, or campaign-attributed return orders.",
+          "why": "This is where attention becomes revenue."
+        },
+        {
+          "label": "Repeat behavior improved",
+          "recommendation": "Inactive customers reactivated, repeat-purchase lift, or campaign-driven reorder behavior.",
+          "why": "Retention is usually the most valuable long-term marketing result."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Pick one KPI for reach, one for conversion, and one for repeat behavior to start.",
+      "Review KPIs by channel and campaign, not only in aggregate.",
+      "Do not let follower or impression growth crowd out order and repeat metrics.",
+      "Track the same few KPIs every week so changes are visible.",
+      "Cut metrics that do not change your next decision."
+    ],
+    "faq": [
+      {
+        "question": "Should I still track views and reach?",
+        "answer": "Yes, but as supporting indicators. They matter less than the metrics that show whether attention turned into direct orders or repeat behavior."
+      },
+      {
+        "question": "How many KPIs should I actually use?",
+        "answer": "Start with a short scorecard. Too many KPIs usually hide the signal instead of clarifying it."
+      },
+      {
+        "question": "What is the most important KPI group for many restaurants?",
+        "answer": "Usually direct-order and repeat-customer metrics, because those connect marketing to economic outcomes more directly than awareness metrics do."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "Google Analytics reports overview",
+        "href": "https://support.google.com/analytics/answer/9212670?hl=en-NA",
+        "note": "Industry context for acquisition and performance reporting structure."
+      },
+      {
+        "category": "Industry context",
+        "label": "National Restaurant Association economic insights",
+        "href": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/",
+        "note": "Industry context for restaurant economics and off-premises demand."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant re-engagement campaigns",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub for campaign workflow and reporting."
+      },
+      {
+        "category": "Public app proof",
+        "label": "Campaign and dashboard proof section",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub section surfacing delivery metrics, campaign summaries, and dashboard reporting from the app workflow."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant re-engagement campaigns",
+        "path": "/restaurant-re-engagement-campaigns"
+      },
+      {
+        "label": "How do I track restaurant campaign performance?",
+        "path": "/how-do-i-track-restaurant-campaign-performance"
+      },
+      {
+        "label": "How do I know if Instagram or Facebook is driving orders?",
+        "path": "/how-do-i-know-if-instagram-or-facebook-is-driving-orders"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "See the KPI and reporting workflow",
+      "description": "If you want a scorecard tied to real restaurant campaigns instead of generic dashboard theory, review the public hub that now surfaces campaign metrics and reporting proof.",
+      "label": "Review campaign reporting workflow",
+      "path": "/restaurant-re-engagement-campaigns"
+    }
+  },
+  "howDoIKnowIfInstagramOrFacebookIsDrivingOrders": {
+    "cluster": "campaignsRetentionReporting",
+    "lastReviewedAt": "2026-04-01",
+    "primaryHubRoute": "restaurantReEngagementCampaigns",
+    "question": "How do I know if Instagram or Facebook is driving orders?",
+    "shortAnswer": "Track Instagram and Facebook separately at the campaign and order-source level. Owners usually need both: campaign-side reporting that shows what was sent or published, and downstream reporting that shows which source actually led to conversations, direct orders, or repeat purchases. If both channels are blended together, the answer stays fuzzy.",
+    "ownerPain": "Restaurants often know social is doing something, but they cannot tell whether Instagram is driving the lift, Facebook is doing more of the work, or both are being credited for the same general activity.",
+    "directAnswerBullets": [
+      "Separate Instagram and Facebook in both campaign setup and reporting.",
+      "Track delivery or publish activity on one side and order or conversation outcomes on the other.",
+      "Compare channels against the same audience or offer when possible.",
+      "Do not blend all social results into one bucket if you want channel-level answers."
+    ],
+    "decisionSection": {
+      "title": "What you need to compare Instagram and Facebook fairly",
+      "intro": "The goal is not only to see activity. It is to compare channel contribution cleanly enough that the next campaign can change based on what you learned.",
+      "columns": [
+        "Tracking need",
+        "What to do",
+        "Reason"
+      ],
+      "rows": [
+        {
+          "label": "Separate channel activity",
+          "recommendation": "Keep Instagram and Facebook targets distinct in campaign setup and reporting.",
+          "why": "Blended sends hide which channel actually performed better."
+        },
+        {
+          "label": "Downstream order signal",
+          "recommendation": "Compare the order or conversation outcomes after the campaign or post.",
+          "why": "Activity alone is not the same as orders."
+        },
+        {
+          "label": "Consistent test conditions",
+          "recommendation": "Use similar audiences, offers, or timing when possible.",
+          "why": "Otherwise you may be comparing different campaign conditions, not different channels."
+        }
+      ]
+    },
+    "operatorChecklist": [
+      "Keep Instagram and Facebook channel targets separate whenever you want a clean comparison.",
+      "Track delivered or published activity by channel.",
+      "Compare resulting conversations, direct orders, or repeat orders by source.",
+      "Use consistent campaign timing or audience rules when running channel comparisons.",
+      "Roll the winner into the next campaign instead of repeating the same blended setup."
+    ],
+    "faq": [
+      {
+        "question": "Can I know this from likes and reach alone?",
+        "answer": "Usually no. Those numbers can signal awareness, but they do not tell you which channel is driving actual order or repeat-purchase behavior."
+      },
+      {
+        "question": "What if both channels matter?",
+        "answer": "That is still useful to know. The point is to understand how each channel contributes so you can decide whether to keep, change, or rebalance effort."
+      },
+      {
+        "question": "What is the minimum reporting I need?",
+        "answer": "At minimum, separate channel targets, separate channel activity, and some downstream conversation or order metric you can compare across both."
+      }
+    ],
+    "sources": [
+      {
+        "category": "Industry context",
+        "label": "Google Analytics campaigns and traffic sources help",
+        "href": "https://support.google.com/analytics/answer/6205762?hl=en",
+        "note": "Industry context on separating traffic and campaign sources."
+      },
+      {
+        "category": "Industry context",
+        "label": "Google Analytics reports overview",
+        "href": "https://support.google.com/analytics/answer/9212670?hl=en-NA",
+        "note": "Industry context for acquisition and channel reporting structure."
+      },
+      {
+        "category": "Settro public claim",
+        "label": "Restaurant re-engagement campaigns",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub for campaign and channel reporting."
+      },
+      {
+        "category": "Public app proof",
+        "label": "Order-source and campaign proof section",
+        "href": "https://settro.net/restaurant-re-engagement-campaigns",
+        "note": "Public Settro hub section surfacing dashboard summaries and campaign channel proof from the app workflow."
+      }
+    ],
+    "relatedResources": [
+      {
+        "label": "Restaurant re-engagement campaigns",
+        "path": "/restaurant-re-engagement-campaigns"
+      },
+      {
+        "label": "How do I track restaurant campaign performance?",
+        "path": "/how-do-i-track-restaurant-campaign-performance"
+      },
+      {
+        "label": "Social media ordering for restaurants",
+        "path": "/social-media-ordering-for-restaurants"
+      }
+    ],
+    "recommendedNextStep": {
+      "title": "Review the public channel-reporting workflow",
+      "description": "If you need cleaner Instagram-versus-Facebook reporting, review the public campaigns hub that now surfaces channel targets, dashboard summaries, and campaign proof from the app workflow.",
+      "label": "Review campaign reporting workflow",
+      "path": "/restaurant-re-engagement-campaigns"
+    }
+  }
+}

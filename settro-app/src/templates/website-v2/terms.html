@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service - {{BUSINESS_NAME}}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #5865F2;
+      --primary-dark: #4752C4;
+      --text-dark: #29293a;
+      --text-muted: #828590;
+      --bg-light: #FCF6FF;
+      --bg-white: #ffffff;
+      --border-color: #ddd;
+      --link-color: #155eef;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Roboto', 'Open Sans', sans-serif;
+      color: var(--text-dark);
+      background-color: #ffffff;
+      line-height: 1.8;
+    }
+
+    a { color: var(--link-color); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Navigation */
+    .navbar {
+      background: var(--bg-white);
+      padding: 1rem 2rem;
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 1170px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+    }
+
+    .nav-menu {
+      display: flex;
+      gap: 0.5rem;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      padding: 0.5rem 1rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      transition: color 0.3s;
+    }
+
+    .nav-menu a:hover { color: var(--primary); text-decoration: none; }
+
+    /* Content */
+    .page-header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      background: var(--bg-white);
+    }
+
+    .page-header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .effective-date {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+      background-color: #ffffff;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 2.5rem 0 1rem;
+      text-align: center;
+    }
+
+    .subsection-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 1.5rem 0 0.75rem;
+      text-align: center;
+    }
+
+    .content p {
+      margin-bottom: 0.75rem;
+      text-align: center;
+    }
+
+    .content strong {
+      font-weight: 600;
+    }
+
+    .carrier-list {
+      text-align: center;
+      margin: 0.5rem 0;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-white);
+      padding: 2.5rem 2rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .footer-container {
+      max-width: 1170px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .footer-logo img { max-width: 150px; }
+
+    .footer-social { text-align: center; }
+
+    .footer-social a {
+      display: inline-block;
+      margin: 0 0.5rem;
+      color: var(--text-muted);
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+
+    .footer-social a:hover { color: var(--primary); text-decoration: none; }
+
+    .footer-links { text-align: right; }
+
+    .footer-links a {
+      display: block;
+      color: var(--link-color);
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-copyright {
+      text-align: right;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .page-header h1 { font-size: 1.8rem; }
+      .nav-menu { flex-wrap: wrap; justify-content: center; }
+      .nav-menu a { font-size: 0.85rem; padding: 0.4rem 0.6rem; }
+      .footer-container { grid-template-columns: 1fr; text-align: center; }
+      .footer-logo, .footer-links { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="{{NAV_HOME}}">HOME</a></li>
+        <li><a href="{{NAV_PRIVACY}}">PRIVACY</a></li>
+        <li><a href="{{NAV_TERMS}}">TERMS OF SERVICE</a></li>
+        <li><a href="{{NAV_ABOUT}}">ABOUT US</a></li>
+        <li><a href="{{NAV_CONTACT}}">CONTACT US</a></li>
+        {{#if MENU_URL}}<li><a href="{{MENU_URL}}" target="_blank">MENU</a></li>{{/if}}
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="page-header">
+    <h1>Terms of Service - {{BUSINESS_NAME}}</h1>
+    <p class="effective-date">Effective Date:</p>
+    <p class="effective-date">{{EFFECTIVE_DATE}}</p>
+  </header>
+
+  <!-- Content -->
+  <main class="content">
+    <h2 class="section-title">SMS Messaging Terms & Compliance</h2>
+
+    <h3 class="subsection-title">1. Program Description & Consent</h3>
+    <p>{{BUSINESS_NAME}} ("we," "us," or "our") offers an SMS messaging program ("Text Program") to communicate with customers.</p>
+    <p>By opting in, you agree to receive text messages at the mobile number you provide.</p>
+    <p>Our Text Program may include messages such as:</p>
+    <p>Order confirmations and status updates</p>
+    <p>Pickup or delivery notifications</p>
+    <p>Customer service communications</p>
+    {{#if MARKETING_CONSENT_ENABLED}}<p>Occasional marketing or promotional messages related to our products or services (only with separate marketing consent)</p>{{/if}}
+    <p>You may opt in through:</p>
+    <p>Our website at <a href="{{WEBSITE_URL}}">{{WEBSITE_URL}}</a>, or</p>
+    <p>Any other clearly disclosed method that collects your explicit SMS consent</p>
+    <p>Opt-in is always voluntary and collected through a clear consent mechanism (such as an unchecked checkbox).</p>
+    <p><strong>Consent is not a condition of purchase.</strong></p>
+    <p>By opting in, you confirm that:</p>
+    <p>You are the mobile account holder or have permission from the account holder, and</p>
+    <p>You are at least 18 years old.</p>
+
+    <h3 class="subsection-title">2. Message Frequency</h3>
+    <p>{{SMS_CADENCE_LANGUAGE}}</p>
+
+    <h3 class="subsection-title">3. Opt-Out Instructions (STOP)</h3>
+    <p>You may opt out at any time by replying any of these keywords: <strong>{{OPT_OUT_KEYWORDS}}</strong>.</p>
+    <p>After opting out, you will receive one confirmation message:</p>
+    <p>"You have successfully opted out of {{BUSINESS_NAME}} SMS messages. No more messages will be sent. Reply HELP for help."</p>
+    <p>To re-enroll, you must opt in again through one of our approved methods.</p>
+
+    <h3 class="subsection-title">4. Support & HELP Instructions</h3>
+    <p>For help or support, you may:</p>
+    <p>Reply any help keyword: <strong>{{HELP_KEYWORDS}}</strong></p>
+    <p>Email {{CONTACT_EMAIL}}</p>
+    <p>Call <strong>{{PHONE_NUMBER}}</strong> during normal business hours</p>
+    <p>Example HELP response:</p>
+    <p>"{{BUSINESS_NAME}}: For help, reply to this message, email {{CONTACT_EMAIL}}, or call {{PHONE_NUMBER}}. Msg & data rates may apply. Reply STOP to cancel."</p>
+
+    <h3 class="subsection-title">5. Carrier & Delivery Disclaimer</h3>
+    <p>Mobile carriers are not responsible for delayed or undelivered messages. Message delivery depends on your carrier's network availability.</p>
+
+    <h3 class="subsection-title">6. Message & Data Rates</h3>
+    <p>Message and data rates may apply. Charges are determined by your mobile carrier and are your responsibility.</p>
+
+    <h3 class="subsection-title">7. Supported Carriers</h3>
+    <p>Our SMS program works with most major U.S. carriers, including but not limited to:</p>
+    <p class="carrier-list">AT&T</p>
+    <p class="carrier-list">T-Mobile (including Metro by T-Mobile)</p>
+    <p class="carrier-list">Verizon Wireless</p>
+    <p class="carrier-list">U.S. Cellular</p>
+    <p>Carrier support may vary by region and device.</p>
+
+    <h3 class="subsection-title">8. Age Restriction</h3>
+    <p>You must be at least <strong>18 years old</strong> to participate in our SMS program.</p>
+
+    <h3 class="subsection-title">9. Privacy & Data Use</h3>
+    <p>We respect your privacy and handle SMS-related data in accordance with our Privacy Policy:</p>
+    <p><a href="{{PRIVACY_POLICY_URL}}">{{PRIVACY_POLICY_URL}}</a></p>
+    <p>By enrolling, you acknowledge and agree to our data practices.</p>
+
+    <h3 class="subsection-title">10. Changes to These Terms</h3>
+    <p>We may update or modify these SMS Messaging Terms & Compliance from time to time. Any changes will be effective when posted or otherwise made available through {{WEBSITE_URL}}. Your continued participation in the SMS program after changes are made constitutes your acceptance of the revised terms.</p>
+    <p>Current compliance snapshot: <strong>{{COMPLIANCE_SNAPSHOT_VERSION}}</strong> ({{COMPLIANCE_SNAPSHOT_HASH}}).</p>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="{{LOGO_URL}}" alt="{{BUSINESS_NAME}}">
+      </div>
+      <div class="footer-social">
+        {{#if FACEBOOK_URL}}<a href="{{FACEBOOK_URL}}" target="_blank" rel="noopener"><i class="fab fa-facebook"></i></a>{{/if}}
+        {{#if INSTAGRAM_URL}}<a href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>{{/if}}
+        {{#if YELP_URL}}<a href="{{YELP_URL}}" target="_blank" rel="noopener"><i class="fab fa-yelp"></i></a>{{/if}}
+      </div>
+      <div class="footer-links">
+        <a href="{{NAV_TERMS}}">Terms of Service</a>
+        <a href="{{NAV_PRIVACY}}">Privacy Policy</a>
+        <p class="footer-copyright">&copy; Copyright {{CURRENT_YEAR}}. {{BUSINESS_NAME}}. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

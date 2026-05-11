@@ -1,0 +1,2 @@
+-- Add WAITING_SCHEDULING state to conversation_state enum
+ALTER TYPE conversation_state ADD VALUE IF NOT EXISTS 'WAITING_SCHEDULING' AFTER 'WAITING_PAYMENT';;

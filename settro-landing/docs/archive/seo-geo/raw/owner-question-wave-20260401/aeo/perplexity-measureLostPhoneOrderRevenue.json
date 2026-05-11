@@ -1,0 +1,17 @@
+{
+  "routeKey": "measureLostPhoneOrderRevenue",
+  "cluster": "phoneSms",
+  "prompt": "How do I measure lost phone-order revenue?",
+  "platform": "perplexity",
+  "cited": false,
+  "citedRoute": "",
+  "intendedRoute": "/how-to-measure-lost-phone-order-revenue",
+  "intendedRouteCited": false,
+  "topNonSettroSources": "www.perplexity.com",
+  "classification": "not_cited_but_extractable",
+  "screenshotPath": "<repo>/settro-landing/docs/seo-geo/raw/owner-question-wave-20260401/aeo/perplexity-measureLostPhoneOrderRevenue.png",
+  "aiSignal": true,
+  "resultUrl": "https://www.perplexity.ai/search/how-do-i-measure-lost-phone-or-zvVL21nvRcOZDxkc8jLDTg",
+  "pageTitle": "How do I measure lost phone-order revenue?",
+  "excerpt": "Search\n⌥⌘1\nComputer\n⌥⌘2\nNew thread\n⌘K\nHistory\nDiscover\nSpaces\nFinance\nHealth\nMore\nHistory\nHow do I measure lost phone-order revenue?\nAnswer\nLinks\nImages\nShare\nDownload Comet\nHow do I measure lost phone-order revenue?\n\nMeasure it as expected revenue from missed calls, not just the face value of the call. The simplest version is:\n\nLost phone-order revenue\n=\nMissed calls\n×\nOrder conversion rate\n×\nAverage order value\nLost phone-order revenue=Missed calls×Order conversion rate×Average order value\nWhat to track\n\nUse these inputs:\n\nMissed calls: calls you did not answer, abandoned calls, and calls that went to voicemail.\n\nOrder conversion rate: the share of answered calls that normally become orders.\n\nAverage order value: average revenue per phone order.\n\nExample\n\nIf you miss 20 calls in a week, 40% of answered calls usually turn into orders, and the average order is $30:\n\n20\n×\n0.40\n×\n30\n=\n$\n240\n20×0.40×30=$240 in lost weekly revenue.\n\nMake it more accurate\n\nIf you want a better estimate, add two more adjustments:\n\nCallback recovery rate: subtract orders you still recover by calling back.\n\nLifetime value: if phone orders lead to repeat purchases, include repeat revenue, not just the first order.\n\nA fuller formula is:\n\nLost revenue\n=\n(\nMissed calls\n×\nConversion rate\n×\nAverage order value\n)\n−\nRecovered revenue\nLost revenue=(Missed calls×Conversion rate×Average order value)−Recovered revenue\nPractical way to measure it\n\nPull call logs for answered, missed, abandoned, and voicemail calls.\n\nCompare missed-call volume against order volume by time of day and day of week.\n\nEstimate your conversion rate from answered calls.\n\nMultiply missed calls by that conversion rate and your average order value.\n\nTrack how many missed callers later place orders, so you can net out recovered revenue.\n\nIf your business takes a lot of repeat p\n\n\n\n\nAsk a follow-up\nModel\nSign up below to unlock the full potential of Perplexity\nBy continuing, you agree to our privacy policy.\nBack home\nContinue with Google\nContinue with Apple\nContinue with email\nSingle sign-on (SSO)"
+}

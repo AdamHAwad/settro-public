@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Settro - AI Ordering for Restaurants</title>
+  <desc id="desc">Settro automates missed-call recovery and turns conversations into paid restaurant orders.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1226" />
+      <stop offset="60%" stop-color="#11274d" />
+      <stop offset="100%" stop-color="#1f3f78" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="1020" cy="110" r="220" fill="#f97316" opacity="0.1" />
+  <circle cx="240" cy="560" r="260" fill="#38bdf8" opacity="0.1" />
+
+  <rect x="72" y="72" width="200" height="52" rx="26" fill="rgba(249,115,22,0.16)" stroke="rgba(249,115,22,0.55)" />
+  <text x="172" y="106" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="24" fill="#fed7aa" font-weight="700">SETTRO</text>
+
+  <text x="72" y="230" font-family="Outfit, Arial, sans-serif" font-size="74" fill="#f8fafc" font-weight="800">AI Ordering for</text>
+  <text x="72" y="312" font-family="Outfit, Arial, sans-serif" font-size="74" fill="#f8fafc" font-weight="800">Restaurants</text>
+
+  <rect x="72" y="352" width="636" height="4" fill="url(#accent)" />
+
+  <text x="72" y="420" font-family="Outfit, Arial, sans-serif" font-size="36" fill="#e2e8f0" font-weight="500">Turn every missed call into a paid order.</text>
+  <text x="72" y="478" font-family="Outfit, Arial, sans-serif" font-size="30" fill="#cbd5e1" font-weight="400">SMS, Instagram, Facebook and POS sync in one flow.</text>
+
+  <g transform="translate(862,336)">
+    <rect x="0" y="0" width="260" height="190" rx="26" fill="rgba(15,23,42,0.78)" stroke="rgba(148,163,184,0.45)" />
+    <rect x="22" y="24" width="216" height="38" rx="10" fill="#1e293b" />
+    <text x="34" y="49" font-family="Outfit, Arial, sans-serif" font-size="18" fill="#f8fafc">Missed call detected</text>
+    <rect x="22" y="78" width="148" height="30" rx="8" fill="#1d4ed8" />
+    <text x="34" y="99" font-family="Outfit, Arial, sans-serif" font-size="15" fill="#e2e8f0">SMS sent in seconds</text>
+    <rect x="22" y="120" width="194" height="30" rx="8" fill="#f97316" />
+    <text x="34" y="141" font-family="Outfit, Arial, sans-serif" font-size="15" fill="#fff7ed">Order synced to POS</text>
+  </g>
+</svg>

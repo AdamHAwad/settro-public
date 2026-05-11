@@ -1,0 +1,17 @@
+{
+  "routeKey": "stopLosingPhoneOrdersDuringRush",
+  "cluster": "phoneSms",
+  "prompt": "How do I stop losing phone orders during rush?",
+  "platform": "perplexity",
+  "cited": false,
+  "citedRoute": "",
+  "intendedRoute": "/stop-losing-phone-orders-during-rush",
+  "intendedRouteCited": false,
+  "topNonSettroSources": "www.perplexity.com",
+  "classification": "not_cited_but_extractable",
+  "screenshotPath": "<repo>/settro-landing/docs/seo-geo/raw/owner-question-wave-20260401/aeo/perplexity-stopLosingPhoneOrdersDuringRush.png",
+  "aiSignal": true,
+  "resultUrl": "https://www.perplexity.ai/search/how-do-i-stop-losing-phone-ord-QlFc5UezRfG5hm4k0lFAzA",
+  "pageTitle": "How do I stop losing phone orders during rush?",
+  "excerpt": "Search\n⌥⌘1\nComputer\n⌥⌘2\nNew thread\n⌘K\nHistory\nDiscover\nSpaces\nFinance\nHealth\nMore\nHistory\nHow do I stop losing phone orders during rush?\nAnswer\nLinks\nImages\nShare\nDownload Comet\nHow do I stop losing phone orders during rush?\n\nTo stop losing phone orders during rush, make it harder for calls to get missed and easier for someone to catch them fast.\n\nWhat helps most\n\nUse a shared call queue or routing so unanswered calls roll to the next available person instead of ringing out.\n\nSet one person to “phone lead” during peak times, even if it rotates every 15–30 minutes.\n\nKeep a short script for taking orders fast and accurately, including repeat-back of the order.\n\nMove repeat customers toward online or text ordering when possible, so the phones are less overloaded.\n\nUse voicemail-to-text or callback workflows so every missed call gets a quick response.\n\nTrack peak times and staff the phone based on when calls spike, not just on a fixed schedule. These tactics are consistent with current guidance on reducing missed orders and unanswered calls during busy periods.\nprokeep\n+3\n\nSimple rush setup\n\nOne person answers the phone first.\n\nIf they’re tied up, the call immediately rolls to another staff member.\n\nTake name, number, order, and pickup time in one pass.\n\nRepeat the order back before hanging up.\n\nIf nobody can answer, send a fast callback or text confirmation.\n\nA practical rule\n\nIf your team is losing calls because everyone is multitasking, the fix is usually not “work harder” but “separate roles during rush.” Centralizing inbound calls and using a backup route reduces drop-offs and missed orders.\nprokeep\n+2\n\nIf you want, I can turn this into a 1-page rush phone procedure for a restaurant, salon, or retail counter.\n\n10 sources\nFollow-ups\nWhat software like Prokeep works best for consolidating orders\nHow to implement call forwarding for rush hours\nStaff training tips to prioritize phone orders\nBest practices for order callbacks during peaks\nShould I throttle phone orders like online ones\n\n\n\n\nAsk a follow-up\nModel\nSign up below to unlock the full potential of Perplexity\nBy continuing, you agree to our privacy policy.\nBack home\nContinue with Google\nContinue with Apple\nContinue with email\nSingle sign-on (SSO)"
+}

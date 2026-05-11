@@ -1,0 +1,6 @@
+competitor_domain,query_cluster,observed_positioning,gap_for_settro,status,next_action
+owner.com,restaurant phone and ai automation,DataForSEO domain_intersection unavailable due 40100 auth on rerun,Need quantified keyword overlap and ranking deltas,blocked_auth_40100,Provide API-enabled DataForSEO credentials and re-run competitor_gap.py
+slicesolutions.com,restaurant ordering stack + integrations,DataForSEO domain_intersection unavailable due 40100 auth on rerun,Need measured domain overlap and difficulty values,blocked_auth_40100,Run competitor_gap.py after auth fix and rebuild this table
+myoperators.ai,restaurant ai voice/text ordering,DataForSEO domain_intersection unavailable due 40100 auth on rerun,Need measured shared keyword universe and position gaps,blocked_auth_40100,Run competitor_gap.py after auth fix and rebuild this table
+sauceapp.com,restaurant engagement and ordering workflows,DataForSEO domain_intersection unavailable due 40100 auth on rerun,Need measured long-tail ranking deltas,blocked_auth_40100,Run competitor_gap.py after auth fix and rebuild this table
+ringy.com,missed call text back workflows,DataForSEO domain_intersection unavailable due 40100 auth on rerun,Need measured comparison terms and traffic opportunity,blocked_auth_40100,Run competitor_gap.py after auth fix and rebuild this table

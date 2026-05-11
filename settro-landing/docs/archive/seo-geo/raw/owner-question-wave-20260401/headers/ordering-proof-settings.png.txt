@@ -1,0 +1,20 @@
+URL: https://settro.net/ordering-proof-settings.png
+Status: 200
+age: 42
+alt-svc: h3=":443"; ma=86400
+cache-control: max-age=14400
+cf-cache-status: HIT
+cf-ray: 9e5979b98f062e74-EWR
+connection: close
+content-type: image/png
+date: Wed, 01 Apr 2026 17:57:18 GMT
+last-modified: Wed, 01 Apr 2026 17:56:35 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Po5plGLz50XsmcCbt8vD9s9ZhQ9tNUSi1rfAmkbFtol%2BSWBiDkX%2BfndaPfZsZev0%2B0uS0rnyqhT8K6yvsZKxKeKe2nNIdkSTi6C4zaG6j3C%2BcT69BDq4EJWMSHyD"}]}
+server: cloudflare
+x-cache: MISS
+x-cache-hits: 0
+x-railway-cdn-edge: fastly/cache-lga21952-LGA
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: qZnQ-il0QZSFhPXGO8poTA
+x-served-by: cache-lga21952-LGA

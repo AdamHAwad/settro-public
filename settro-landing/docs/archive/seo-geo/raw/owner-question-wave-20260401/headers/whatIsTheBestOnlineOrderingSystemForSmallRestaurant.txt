@@ -1,0 +1,19 @@
+URL: https://settro.net/what-is-the-best-online-ordering-system-for-a-small-restaurant
+Status: 200
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+cf-ray: 9e5979b22a902e74-EWR
+connection: keep-alive
+content-encoding: br
+content-type: text/html; charset=utf-8
+date: Wed, 01 Apr 2026 17:57:17 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=q6YwAXMEiwn%2FvDQ3FRkdPkJDbTMoqsVCgVbRDywfvjNUFwfMZVvPp0UO6FziKWbtRxpFL%2FClTI4V1dTVCl8yvUsvwp6D6pwtImPGEXhuljAw3aMUOtZaLoJibvMt"}]}
+server: cloudflare
+transfer-encoding: chunked
+x-cache: MISS
+x-cache-hits: 0
+x-railway-cdn-edge: fastly/cache-lga21951-LGA
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: bt2geDAsS3Oj_c2-GbGh5g
+x-served-by: cache-lga21951-LGA

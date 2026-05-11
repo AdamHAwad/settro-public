@@ -1,0 +1,17 @@
+{
+  "routeKey": "missedCallTextBackVsVoicemail",
+  "cluster": "phoneSms",
+  "prompt": "Should I use missed-call text back, voicemail, or callbacks?",
+  "platform": "perplexity",
+  "cited": false,
+  "citedRoute": "",
+  "intendedRoute": "/missed-call-text-back-vs-voicemail",
+  "intendedRouteCited": false,
+  "topNonSettroSources": "telecloud.net|ghl-services-playbooks-automation-crm-marketing.ghost.io|www.perplexity.com",
+  "classification": "not_cited_but_extractable",
+  "screenshotPath": "<repo>/settro-landing/docs/seo-geo/raw/owner-question-wave-20260401/aeo/perplexity-missedCallTextBackVsVoicemail.png",
+  "aiSignal": true,
+  "resultUrl": "https://www.perplexity.ai/search/should-i-use-missed-call-text-mWm3mbj4QquY7Jo7lFU8mA",
+  "pageTitle": "Should I use missed-call text back, voicemail, or callbacks?",
+  "excerpt": "Search\n⌥⌘1\nComputer\n⌥⌘2\nNew thread\n⌘K\nHistory\nDiscover\nSpaces\nFinance\nHealth\nMore\nHistory\nShould I use missed-call text back, voicemail, or callbacks?\nAnswer\nLinks\nImages\nShare\nDownload Comet\nShould I use missed-call text back, voicemail, or callbacks?\n\nFor most businesses, missed-call text back is the best first response, voicemail is a backup, and callbacks are the follow-up. Missed-call text back tends to win because it reaches people fast, and callers are less likely to leave a voicemail or answer an unknown callback later.\nghl-services-playbooks-automation-crm-marketing.ghost\n+1\n\nWhen to use each\n\nMissed-call text back: Best for lead capture, service businesses, and after-hours inquiries. It gives the caller an immediate reply and keeps the conversation alive while they’re still engaged.\nfirstdirect360\n+2\n\nVoicemail: Best as a safety net, not your main strategy. Many callers do not leave messages, so it often misses the chance to convert them.\ntelecloud\n\nCallbacks: Best when the issue needs a real person, a complex explanation, or you already know the caller is high-intent. But callbacks are slower and often less effective than an immediate text for first contact.\ngetcharlie\n+1\n\nPractical setup\n\nA strong setup is: send an automatic text right after the missed call, keep voicemail on, and have a staff callback for people who reply or leave a message. That way you cover quick response, detailed follow-up, and urgent situations without relying on just one channel.\nghl-services-playbooks-automation-crm-marketing.ghost\n+1\n\nSimple rule\n\nIf your goal is more leads and faster response, start with missed-call text back. If your goal is customer support or sensitive issues, use callbacks sooner and keep voicemail as a backup.\netiquetteschoolofamerica\n+1\n\nA good default message is: “Sorry we missed your call — how can we help?”\nghl-services-playbooks-automation-crm-marketing.ghost\n\n10 sources\nFollow-ups\nBest missed call text back software 2026\nMissed call text back vs answering service\nSample text messages for missed calls\nMissed call text back for contractors\nHow to set up GoHighLevel missed call texting\n\n\n\n\nAsk a follow-up\nModel\nSign up below to unlock the full potential of Perplexity\nBy continuing, you agree to our privacy policy.\nBack home\nContinue with Google\nContinue with Apple\nContinue with email\nSingle sign-on (SSO)"
+}

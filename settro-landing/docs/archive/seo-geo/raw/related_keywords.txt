@@ -1,0 +1,8 @@
+keyword: restaurant ai ordering
+location: 2840
+depth: 2
+
+No related keywords found
+
+Tip: Higher depth finds more keywords but costs more API credits
+  Depth 1: ~10 keywords, Depth 2: ~100, Depth 3: ~1,000+
