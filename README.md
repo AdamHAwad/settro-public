@@ -128,18 +128,6 @@ Project-specific documentation lives beside each project:
 - [`settro-mobile/docs/`](settro-mobile/docs/)
 - [`settro-mcp/README.md`](settro-mcp/README.md)
 
-## Security And Hygiene
-
-This repository is meant to be safe to inspect publicly. Keep it that way:
-
-- Do not commit real `.env` files, private keys, exports, credentials, or legal documents.
-- Keep generated output, reports, local agent state, build products, and simulator `DerivedData` out of version control.
-- Archive outdated planning material instead of mixing it into current docs.
-- Update docs in the same change when behavior, setup, or verification changes.
-
-Report sensitive findings privately to the maintainers rather than opening a
-public issue with secrets or exploit details.
-
 ## Open Source Status
 
 This public repository does not currently declare an open-source license. Until
